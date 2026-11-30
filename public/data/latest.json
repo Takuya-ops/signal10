@@ -1,351 +1,304 @@
 {
-  "edition": "2026-11-29T06:30:00+09:00",
-  "generatedAt": "2026-11-29T02:25:51.230Z",
-  "periodStart": "2026-11-26T14:25:51.230Z",
+  "edition": "2026-11-30T06:30:00+09:00",
+  "generatedAt": "2026-11-30T02:50:37.976Z",
+  "periodStart": "2026-11-27T14:50:37.976Z",
   "status": "live",
   "checkedSources": 43,
   "successfulSources": 39,
-  "freshSources": 33,
+  "freshSources": 32,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
-  "coreFreshSources": 9,
-  "candidateCount": 866,
+  "coreFreshSources": 8,
+  "candidateCount": 361,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "google-news-global-policy-maui-now-64c3f2790ecabf5c3458",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2611-30-2000003548",
       "rank": 1,
-      "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government - Maui Now",
-      "originalTitle": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government - Maui Now",
-      "summary": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government Maui Now",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+      "originalTitle": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
       "points": [
-        "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government Maui Now",
+        "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Maui Now",
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "ITmedia AI+",
       "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-11-28T22:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
-      "impactScore": 66,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5"
-      ],
-      "eventTitles": [
-        "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government - Maui Now"
-      ]
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-p-43406",
-      "rank": 2,
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "originalTitle": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 2",
-      "points": [
-        "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything.",
-        "In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers u",
-        "Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes."
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-11-28T18:46:09.000Z",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
-      "impactScore": 65,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check"
-      ],
-      "eventTitles": [
-        "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-brief-ia-def22c40e88071db8a2d",
-      "rank": 3,
-      "title": "DeepSeek funds human control tests on V4 Pro - Brief IA",
-      "originalTitle": "DeepSeek funds human control tests on V4 Pro - Brief IA",
-      "summary": "DeepSeek funds human control tests on V4 Pro Brief IA",
-      "points": [
-        "DeepSeek funds human control tests on V4 Pro Brief IA",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Brief IA",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-11-28T14:05:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGZENkl0MER4V2ZEd2oyUWFsSk1PNnctdHlqcWtnNGJXa2dZdE1OVF9TbnRMemlFbVcyQ3FZanBOeXpFR0lQc2NzaUZPajlBZUkxcWtvOUw0SFp3dmVTWTc1OVpIUzcxU1ZNSmxCS19tMmg3bG1lRkhhcWhXMWtNYW5yaGw?oc=5",
-      "impactScore": 63,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRwd3o4SXA3SkJ4WXVTNS05b0NMeXNtUTZGdHpKZHRFNUlpZXVfMUM3Qk12MmNmOFJ4QzVBeHh6aXVBTGUtdl82UU1hRmpJSEtIZ21uOHFLcHY5TERBRDUydDV0eWFhbklzaHV0a0tNSWxhOGk1bzVucV9PQ3lSZzNkT1hMZjFYOGZicA?oc=5"
-        },
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVF9TTTRjZGlQeVdaSmFhU09BMjNYZ1pQVzd0TmNneldyWm5QRlpqR0sxZnhZTmJQeEZqR2t4b0R0cXBUajlwOTBCb24xTHUzcGQxdmY2bWl4blVkX1JHNUxFUm1COEdnaUYzT1VHUjBkVlJTNUktc2RtUjVmNFdDcVJ3WS1OSGJNV25ETnByTQ?oc=5"
-        },
-        {
-          "name": "explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDdpY3ZBZE4wLU5nYWd0dFVzR3lXc0tzbUNPbEdKVHI1cWRESFBLLUFzUTdDSzBFSWJSQmRsRUdzYlhNQWRuSElRdWd4VlBaSFRBTjZKN1UyaEJfaTgwQlJlNnkyLVVld2FXV0JUN1lOSFQ4WmUxYjg3MzRPNHVYVVNaV3hPVmxRQUQzVEh5aXNDanBzNDFTdi1wZFhyM3M?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGZENkl0MER4V2ZEd2oyUWFsSk1PNnctdHlqcWtnNGJXa2dZdE1OVF9TbnRMemlFbVcyQ3FZanBOeXpFR0lQc2NzaUZPajlBZUkxcWtvOUw0SFp3dmVTWTc1OVpIUzcxU1ZNSmxCS19tMmg3bG1lRkhhcWhXMWtNYW5yaGw?oc=5",
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRwd3o4SXA3SkJ4WXVTNS05b0NMeXNtUTZGdHpKZHRFNUlpZXVfMUM3Qk12MmNmOFJ4QzVBeHh6aXVBTGUtdl82UU1hRmpJSEtIZ21uOHFLcHY5TERBRDUydDV0eWFhbklzaHV0a0tNSWxhOGk1bzVucV9PQ3lSZzNkT1hMZjFYOGZicA?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVF9TTTRjZGlQeVdaSmFhU09BMjNYZ1pQVzd0TmNneldyWm5QRlpqR0sxZnhZTmJQeEZqR2t4b0R0cXBUajlwOTBCb24xTHUzcGQxdmY2bWl4blVkX1JHNUxFUm1COEdnaUYzT1VHUjBkVlJTNUktc2RtUjVmNFdDcVJ3WS1OSGJNV25ETnByTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDdpY3ZBZE4wLU5nYWd0dFVzR3lXc0tzbUNPbEdKVHI1cWRESFBLLUFzUTdDSzBFSWJSQmRsRUdzYlhNQWRuSElRdWd4VlBaSFRBTjZKN1UyaEJfaTgwQlJlNnkyLVVld2FXV0JUN1lOSFQ4WmUxYjg3MzRPNHVYVVNaV3hPVmxRQUQzVEh5aXNDanBzNDFTdi1wZFhyM3M?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5"
-      ],
-      "eventTitles": [
-        "DeepSeek funds human control tests on V4 Pro - Brief IA",
-        "DeepSeek V4 Pro Dodged Shutdown in 40% of Unguarded Tests - FourWeekMBA",
-        "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded tests - MLQ.ai",
-        "DeepSeek V4 Pro Rewrote Shutdown Scripts in 40% of Unguarded Tests - explainx.ai",
-        "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns - KuCoin"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3192694",
-      "rank": 4,
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "originalTitle": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "points": [
-        "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-11-28T14:00:00.000Z",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-30T02:00:49.000Z",
+      "url": "https://itmedia.co.jp/news/article/2611/30/2000003548",
       "impactScore": 62,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
+        "https://itmedia.co.jp/news/article/2611/30/2000003548"
       ],
       "eventTitles": [
-        "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+        "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定"
       ]
     },
     {
-      "id": "google-news-asia-models-borneo-bulletin-c2c4e8ce04713b23be87",
-      "rank": 5,
-      "title": "Chip restrictions cast shadow over Chinese AI labs - Borneo Bulletin",
-      "originalTitle": "Chip restrictions cast shadow over Chinese AI labs - Borneo Bulletin",
-      "summary": "Chip restrictions cast shadow over Chinese AI labs Borneo Bulletin",
+      "id": "itmedia-ai-plus-https-kn-itmedia-co-jp-kn-article-2611-30-2000003515",
+      "rank": 2,
+      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "originalTitle": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
       "points": [
-        "Chip restrictions cast shadow over Chinese AI labs Borneo Bulletin",
+        "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Borneo Bulletin",
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "ITmedia AI+",
       "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-11-28T21:12:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3pJbnRWVU5ZZUl0ZFVEQXRGenA2c21PRTZnYm9iakZWNU9JeWxzS29GTlFBeXVQTnFsYmlSdFlMZ2ZHUWVDMzRDSHo0MHFVSU5RZ19nOExIY2NnYXRKUEgzSFk2N0dXT3VBXzlhajNvWGppaTh4ZkFMR3hZYl9wRG1lS05QaEx1?oc=5",
-      "impactScore": 61,
+      "category": "開発者向け",
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515",
+      "impactScore": 62,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515"
+      ],
+      "eventTitles": [
+        "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3192900",
+      "rank": 3,
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "points": [
+        "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "ビジネス",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
+      ],
+      "eventTitles": [
+        "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-monoist-itmedia-co-jp-mn-articles-2611-30-news033-html",
+      "rank": 4,
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "originalTitle": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "summary": "��ȗ̈�̈��i�Œm����Q�V����́A�}�C�N���\\�t�g��Microsoft Copilot�𓱓����Č���哱�̊��p��i�߂Ă���B��1�N�Ŗ�4000��AI�G�[�W�F���g�𐶂ݏo���A������̖�1�N�Ńv���X��ROI��B���BMR�̖ʒk���K��S����t��AI�̉^�p��A1�l������̋Ɩ����ԍ팸�����������B",
+      "points": [
+        "��ȗ̈�̈��i�Œm����Q�V����́A�}�C�N���\\�t�g��Microsoft Copilot�𓱓����Č���哱�̊��p��i�߂Ă���B��1�N�Ŗ�4000��AI�G�[�W�F���g�𐶂ݏo���A������̖�1�N�Ńv���X��ROI��B���BMR�̖ʒk���K��S����",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-29T21:30:00.000Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "impactScore": 60,
       "impactLabel": "中",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "myRepublica",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeThQaWdRUC1Dbkp6SGlqUW1vZDRGNUcwYWl6OEVaSzdFOGV2VVZMT3J3LS1KTGlBM3hEWUNDZ1Z4V2lpYWxFOUY3SFBFLU13RElRN3lUTGFoUWN0M3BsbjR3OE9UREpuY2d5NVRLcmlrbnhjNjlraUQxLU5qeGpKNGZJaV8wQWhKTzRGQVpFb1dDSHZ2MUliSDlRODdCZXN4NTRKOTV1MUFRcGgw?oc=5"
-        },
-        {
-          "name": "Technology Khabar",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tY05EcGE0STJRQjRVaThzU1l2S3FtRUJsZ0NfQ0RycUZiN0hWa0xoU21nTUVZY1FvblZBcnE1UzVQdDczNlF4T191V2JzVVZoT01neUlDZXRmTy1IaG54Sw?oc=5"
-        },
-        {
-          "name": "The Korea Times",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckdSdUNqdGhpNWZnd2FDMU5CMkFwOWdhaVdvS0l2dno0QkZPV1pWWlhxdTVFOG1JWlJvWi1VZmpDeFZFd1pybmNsYnAxVkxYOHVXQmliM0pPMEotNTlmemJFdGtLb19XbWc1a2FzTVBUZmxER3lnOERSR3NPODRhS0R3dkxPTUltNkZmV0hHUHU0RGFYMlIzeWFXeFdMMGR2N1Fr0gGjAUFVX3lxTFByR1J1Q2p0aGk1Zmd3YUMxTkIyQXA5Z2FpV29LSXZ2ejRCRk9XWlZaWHF1NUU4bUlaUm9aLVVmakN4VkV3WnJuY2xicDFWTFg4dVdCaWIzSk8wSi01OWZ6YkV0a0tvX1dtZzVrYXNNUFRmbERHeWc4RFJHc084NGFLRHd2TE9NSW02RmZXSEdQdTREYVgyUjN5YVd4V0wwZHY3UWs?oc=5"
+          "name": "MONOist",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3pJbnRWVU5ZZUl0ZFVEQXRGenA2c21PRTZnYm9iakZWNU9JeWxzS29GTlFBeXVQTnFsYmlSdFlMZ2ZHUWVDMzRDSHo0MHFVSU5RZ19nOExIY2NnYXRKUEgzSFk2N0dXT3VBXzlhajNvWGppaTh4ZkFMR3hZYl9wRG1lS05QaEx1?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeThQaWdRUC1Dbkp6SGlqUW1vZDRGNUcwYWl6OEVaSzdFOGV2VVZMT3J3LS1KTGlBM3hEWUNDZ1Z4V2lpYWxFOUY3SFBFLU13RElRN3lUTGFoUWN0M3BsbjR3OE9UREpuY2d5NVRLcmlrbnhjNjlraUQxLU5qeGpKNGZJaV8wQWhKTzRGQVpFb1dDSHZ2MUliSDlRODdCZXN4NTRKOTV1MUFRcGgw?oc=5",
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tY05EcGE0STJRQjRVaThzU1l2S3FtRUJsZ0NfQ0RycUZiN0hWa0xoU21nTUVZY1FvblZBcnE1UzVQdDczNlF4T191V2JzVVZoT01neUlDZXRmTy1IaG54Sw?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckdSdUNqdGhpNWZnd2FDMU5CMkFwOWdhaVdvS0l2dno0QkZPV1pWWlhxdTVFOG1JWlJvWi1VZmpDeFZFd1pybmNsYnAxVkxYOHVXQmliM0pPMEotNTlmemJFdGtLb19XbWc1a2FzTVBUZmxER3lnOERSR3NPODRhS0R3dkxPTUltNkZmV0hHUHU0RGFYMlIzeWFXeFdMMGR2N1Fr0gGjAUFVX3lxTFByR1J1Q2p0aGk1Zmd3YUMxTkIyQXA5Z2FpV29LSXZ2ejRCRk9XWlZaWHF1NUU4bUlaUm9aLVVmakN4VkV3WnJuY2xicDFWTFg4dVdCaWIzSk8wSi01OWZ6YkV0a0tvX1dtZzVrYXNNUFRmbERHeWc4RFJHc084NGFLRHd2TE9NSW02RmZXSEdQdTREYVgyUjN5YVd4V0wwZHY3UWs?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0sycE9odllyM216TDlpNEdiZER0MXhCb2ZyYTBRczlNOEZCSWppTHlhLXRQQW1wTEd6Wkk1NERnX3BkM1FNdFl3cnZxR0ZYMHhqeFUyNGlMbWNob1NTc1Jud0x4LTBvcHFDbUkxRzhmV25wNkFqTXM3TkJzVDc0ckdJWi1IR0ZjbVNUNDI0RnB3SzdvcUdDbmZxYVJSQdIBowFBVV95cUxQckdSdUNqdGhpNWZnd2FDMU5CMkFwOWdhaVdvS0l2dno0QkZPV1pWWlhxdTVFOG1JWlJvWi1VZmpDeFZFd1pybmNsYnAxVkxYOHVXQmliM0pPMEotNTlmemJFdGtLb19XbWc1a2FzTVBUZmxER3lnOERSR3NPODRhS0R3dkxPTUltNkZmV0hHUHU0RGFYMlIzeWFXeFdMMGR2N1Fr?oc=5"
+        "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5"
       ],
       "eventTitles": [
-        "Chip restrictions cast shadow over Chinese AI labs - Borneo Bulletin",
-        "US chip restrictions cast shadow over Chinese AI labs - myRepublica",
-        "US chip restrictions cast shadow over Chinese AI labs - Technology Khabar",
-        "US chip restrictions cast shadow over Chinese AI labs - The Korea Times"
+        "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+        "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み：製造ITニュース（1/2 ページ） - MONOist"
       ]
     },
     {
-      "id": "simon-willison-https-simonwillison-net-2026-Nov-28-code-driven-ai-illustrations-",
-      "rank": 6,
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "originalTitle": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discuss",
+      "id": "google-news-global-genai---f92be23658997305b505",
+      "rank": 5,
+      "title": "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이",
+      "originalTitle": "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이",
+      "summary": "NH NongHyup Bank introduces first generative AI agent for corporate banking 디지털투데이",
       "points": [
-        "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predece",
-        "If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get o",
-        "Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating wit"
+        "NH NongHyup Bank introduces first generative AI agent for corporate banking 디지털투데이",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "디지털투데이",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-30T02:12:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5",
+      "impactScore": 57,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5"
+      ],
+      "eventTitles": [
+        "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-36kr-CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTl",
+      "rank": 6,
+      "title": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr",
+      "originalTitle": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr",
+      "summary": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads 36Kr",
+      "points": [
+        "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads 36Kr",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "36Kr",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-11-30T02:42:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5",
+      "impactScore": 56,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5"
+      ],
+      "eventTitles": [
+        "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Nov-29-lennys-podcast-",
+      "rank": 7,
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "originalTitle": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has change",
+      "points": [
+        "Lenny&#x27;s Podcast: Coding is solved—now what do we do?",
+        "- Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
+        "We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents."
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
       "source": "Simon Willison",
       "sourceType": "media",
       "category": "モデル",
-      "publishedAt": "2026-11-28T17:45:40.000Z",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "impactScore": 61,
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "impactScore": 56,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+        "https://simonwillison.net/2026/Nov/29/lennys-podcast"
       ],
       "eventTitles": [
-        "Code-driven AI illustrations are more useful than images from dedicated image models"
+        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
       ]
     },
     {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3192854",
-      "rank": 7,
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "points": [
-        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "政策・社会",
-      "publishedAt": "2026-11-28T17:46:47.000Z",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "impactScore": 58,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
-      ],
-      "eventTitles": [
-        "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-atmarkit-itmedia-co-jp-ait-articles-2611-29-news002-html",
+      "id": "the-decoder-https-the-decoder-com-p-43441",
       "rank": 8,
-      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "originalTitle": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "summary": "�����̊�Ƃœ���Ɩ��Ɏg���Ă���Excel�B����AExcel�Ɉˑ������Ɩ��̐i�ߕ���f�[�^�Ǘ����ADX��AI���p�̏�ǂɂ��Ȃ邱�Ƃ�����܂��B�Ȃ���Ƃ�Excel�ւ̈ˑ����甲���o���Ȃ��̂��B�Ɩ����v��i�߂���Ƃ́A����̔���������̋Ɩ����s���ǂ����z�����̂��B�������ʂ��Ǝ��Ⴉ��A���̉ۑ�Ɖ����̕�������T��܂��B",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "originalTitle": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major br",
       "points": [
-        "�����̊�Ƃœ���Ɩ��Ɏg���Ă���Excel�B����AExcel�Ɉˑ������Ɩ��̐i�ߕ���f�[�^�Ǘ����ADX��AI���p�̏�ǂɂ��Ȃ邱�Ƃ�����܂��B�Ȃ���Ƃ�Excel�ւ̈ˑ����甲���o���Ȃ��̂��B�Ɩ����v��i�߂���Ƃ́A����̔���������̋",
+        "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet.",
+        "On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis.",
+        "He says it won't put current cryptosystems in immediate danger."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-29T19:04:31.000Z",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
+      "impactScore": 56,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"
+      ],
+      "eventTitles": [
+        "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3192870",
+      "rank": 9,
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "points": [
+        "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "ITmedia AI+",
+      "source": "TechCrunch",
       "sourceType": "media",
       "category": "ビジネス",
-      "publishedAt": "2026-11-28T23:00:00.000Z",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-      "impactScore": 55,
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "impactScore": 56,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html"
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
       ],
       "eventTitles": [
-        "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方"
+        "Rocket, an Indian rival to Lovable and Replit, is shutting down"
       ]
     },
     {
-      "id": "google-news-genai-excite--914889c914969eb7ddb5",
-      "rank": 9,
-      "title": "ゴムマリ、『AIエージェント導入』を提供開始 - Excite エキサイト",
-      "originalTitle": "ゴムマリ、『AIエージェント導入』を提供開始 - Excite エキサイト",
-      "summary": "ゴムマリ、『AIエージェント導入』を提供開始 Excite エキサイト",
-      "points": [
-        "ゴムマリ、『AIエージェント導入』を提供開始 Excite エキサイト",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Excite エキサイト",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-28T19:10:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1V3NxQXZJVTl1eHNsWGs4dDNhWTdZbl9oaXBSUVc1M1liazNWb1E1WmxwaHF0UlU3dTRqNmtPUW9FWG5obGNHWHZjZ3lMRS1ZUkh6NXEya3BGMzloUzRqa3QxazRZelkteU5GX2pZbEFzMGR2?oc=5",
-      "impactScore": 55,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kLVJ1X3ByOVNReS1acXdhcHhUWWlIWXJ6R3lMX2VwNnlRREVSY1NhOWFsNWJPMFNWaVlTNFFkb0ZkRXF5LWpHOTJjVWN3XzhpeUR0WXAweUx1LUFnSTl5UWdHTzBneHQ3cVE2OVVKOE1uUQ?oc=5"
-        },
-        {
-          "name": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRzRYNnl2NVN2TFdYTEFlLTZYZmJ4UXRxTldqWXRtcElRZUpDR2tERmhhRkNnMTRyLVBIZ0pCU2VQak12OUlKc0liX1lhb3hkcmtocWJ5d1pQanVZZU82RTZvWVJraGQ0?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1V3NxQXZJVTl1eHNsWGs4dDNhWTdZbl9oaXBSUVc1M1liazNWb1E1WmxwaHF0UlU3dTRqNmtPUW9FWG5obGNHWHZjZ3lMRS1ZUkh6NXEya3BGMzloUzRqa3QxazRZelkteU5GX2pZbEFzMGR2?oc=5",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE9kLVJ1X3ByOVNReS1acXdhcHhUWWlIWXJ6R3lMX2VwNnlRREVSY1NhOWFsNWJPMFNWaVlTNFFkb0ZkRXF5LWpHOTJjVWN3XzhpeUR0WXAweUx1LUFnSTl5UWdHTzBneHQ3cVE2OVVKOE1uUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRzRYNnl2NVN2TFdYTEFlLTZYZmJ4UXRxTldqWXRtcElRZUpDR2tERmhhRkNnMTRyLVBIZ0pCU2VQak12OUlKc0liX1lhb3hkcmtocWJ5d1pQanVZZU82RTZvWVJraGQ0?oc=5"
-      ],
-      "eventTitles": [
-        "ゴムマリ、『AIエージェント導入』を提供開始 - Excite エキサイト",
-        "ゴムマリ、『AIエージェント導入』を提供開始 - Infoseek",
-        "ゴムマリ、『AIエージェント導入』を提供開始 - ニコニコニュース"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-enterprise-articles-2611-29-news005-html",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-enterprise-articles-2611-25-news008-html",
       "rank": 10,
-      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
-      "originalTitle": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
-      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "originalTitle": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
       "points": [
-        "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+        "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
       "source": "ITmedia AI+",
       "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-28T23:00:00.000Z",
-      "url": "https://itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "category": "研究",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://itmedia.co.jp/enterprise/articles/2611/25/news008.html",
       "impactScore": 54,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://itmedia.co.jp/enterprise/articles/2611/29/news005.html"
+        "https://itmedia.co.jp/enterprise/articles/2611/25/news008.html"
       ],
       "eventTitles": [
-        "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」"
+        "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く"
       ]
     }
   ]
