@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:27:36.383Z",
+  "generatedAt": "2026-11-30T15:27:55.463Z",
   "sources": [
     {
       "id": "openai",
@@ -9,27 +9,17 @@
       "status": "ok",
       "newestAt": "2026-11-24T13:00:00.000Z",
       "items": 1430,
-      "durationMs": 272
+      "durationMs": 247
     },
     {
       "id": "mistral",
       "name": "Mistral AI",
       "ok": true,
-      "stale": true,
-      "status": "not-modified",
-      "newestAt": "2026-11-05T12:00:14.000Z",
-      "items": 0,
-      "durationMs": 271
-    },
-    {
-      "id": "hugging-face",
-      "name": "Hugging Face",
-      "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-27T00:00:00.000Z",
-      "items": 919,
-      "durationMs": 340
+      "newestAt": "2026-11-30T12:00:18.000Z",
+      "items": 95,
+      "durationMs": 253
     },
     {
       "id": "google-ai",
@@ -37,9 +27,9 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-24T16:00:00.000Z",
+      "newestAt": "2026-11-30T15:00:00.000Z",
       "items": 20,
-      "durationMs": 386
+      "durationMs": 263
     },
     {
       "id": "nvidia-generative-ai",
@@ -49,17 +39,17 @@
       "status": "not-modified",
       "newestAt": "2026-11-23T17:00:08.000Z",
       "items": 0,
-      "durationMs": 405
+      "durationMs": 325
     },
     {
-      "id": "world-labs-sitemap",
-      "name": "World Labs",
+      "id": "hugging-face",
+      "name": "Hugging Face",
       "ok": true,
       "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-21T19:15:22.255Z",
-      "items": 0,
-      "durationMs": 203
+      "status": "ok",
+      "newestAt": "2026-11-30T15:10:01.000Z",
+      "items": 921,
+      "durationMs": 416
     },
     {
       "id": "cohere-sitemap",
@@ -69,7 +59,7 @@
       "status": "not-modified",
       "newestAt": "2026-11-16T15:32:57.801Z",
       "items": 0,
-      "durationMs": 105
+      "durationMs": 136
     },
     {
       "id": "stability-ai",
@@ -79,27 +69,17 @@
       "status": "not-modified",
       "newestAt": "2026-08-25T14:59:22.000Z",
       "items": 0,
-      "durationMs": 538
-    },
-    {
-      "id": "mit-tech-review-ai",
-      "name": "MIT Technology Review",
-      "ok": true,
-      "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-25T10:00:00.000Z",
-      "items": 0,
-      "durationMs": 57
+      "durationMs": 503
     },
     {
       "id": "techcrunch-ai",
       "name": "TechCrunch",
       "ok": true,
       "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-29T21:54:57.000Z",
-      "items": 0,
-      "durationMs": 106
+      "status": "ok",
+      "newestAt": "2026-11-30T15:05:53.000Z",
+      "items": 20,
+      "durationMs": 87
     },
     {
       "id": "google-deepmind",
@@ -109,7 +89,7 @@
       "status": "ok",
       "newestAt": "2026-11-24T13:07:53.000Z",
       "items": 100,
-      "durationMs": 592
+      "durationMs": 566
     },
     {
       "id": "meta-ai-research-sitemap",
@@ -119,7 +99,17 @@
       "status": "not-modified",
       "newestAt": "2026-11-09T00:00:00.000Z",
       "items": 0,
-      "durationMs": 328
+      "durationMs": 315
+    },
+    {
+      "id": "mit-tech-review-ai",
+      "name": "MIT Technology Review",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T13:00:00.000Z",
+      "items": 10,
+      "durationMs": 143
     },
     {
       "id": "wired-ai",
@@ -127,19 +117,29 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-27T07:00:00.000Z",
+      "newestAt": "2026-11-30T08:00:00.000Z",
       "items": 10,
-      "durationMs": 100
+      "durationMs": 102
+    },
+    {
+      "id": "world-labs-sitemap",
+      "name": "World Labs",
+      "ok": true,
+      "stale": false,
+      "status": "not-modified",
+      "newestAt": "2026-11-21T19:15:22.255Z",
+      "items": 0,
+      "durationMs": 416
     },
     {
       "id": "aws-machine-learning",
       "name": "AWS Machine Learning",
       "ok": true,
       "stale": false,
-      "status": "not-modified",
+      "status": "ok",
       "newestAt": "2026-11-24T05:01:14.000Z",
-      "items": 0,
-      "durationMs": 107
+      "items": 20,
+      "durationMs": 228
     },
     {
       "id": "github-ai-ml",
@@ -149,7 +149,17 @@
       "status": "not-modified",
       "newestAt": "2026-11-25T15:00:00.000Z",
       "items": 0,
-      "durationMs": 91
+      "durationMs": 183
+    },
+    {
+      "id": "ars-technica-ai",
+      "name": "Ars Technica",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T14:40:03.000Z",
+      "items": 20,
+      "durationMs": 448
     },
     {
       "id": "apple-ml-research",
@@ -159,17 +169,7 @@
       "status": "not-modified",
       "newestAt": "2026-11-20T00:00:00.000Z",
       "items": 0,
-      "durationMs": 53
-    },
-    {
-      "id": "meta-engineering-ai",
-      "name": "Meta Engineering AI Research",
-      "ok": true,
-      "stale": true,
-      "status": "not-modified",
-      "newestAt": "2026-10-29T16:00:12.000Z",
-      "items": 0,
-      "durationMs": 105
+      "durationMs": 215
     },
     {
       "id": "cloudflare-ai",
@@ -179,37 +179,27 @@
       "status": "ok",
       "newestAt": "2026-11-25T14:00:00.000Z",
       "items": 20,
-      "durationMs": 127
+      "durationMs": 81
     },
     {
-      "id": "ars-technica-ai",
-      "name": "Ars Technica",
+      "id": "meta-engineering-ai",
+      "name": "Meta Engineering AI Research",
       "ok": true,
-      "stale": false,
-      "status": "ok",
-      "newestAt": "2026-11-25T16:47:14.000Z",
-      "items": 20,
-      "durationMs": 433
-    },
-    {
-      "id": "azure-ai-ml",
-      "name": "Microsoft Azure AI",
-      "ok": true,
-      "stale": false,
+      "stale": true,
       "status": "not-modified",
-      "newestAt": "2026-11-17T18:35:00.000Z",
+      "newestAt": "2026-10-29T16:00:12.000Z",
       "items": 0,
-      "durationMs": 277
+      "durationMs": 155
     },
     {
       "id": "ieee-spectrum-ai",
       "name": "IEEE Spectrum",
       "ok": true,
       "stale": false,
-      "status": "not-modified",
+      "status": "ok",
       "newestAt": "2026-11-28T14:00:01.000Z",
-      "items": 0,
-      "durationMs": 100
+      "items": 30,
+      "durationMs": 119
     },
     {
       "id": "simon-willison",
@@ -219,17 +209,7 @@
       "status": "not-modified",
       "newestAt": "2026-11-29T23:58:09.000Z",
       "items": 0,
-      "durationMs": 125
-    },
-    {
-      "id": "import-ai",
-      "name": "Import AI",
-      "ok": true,
-      "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-23T14:11:17.000Z",
-      "items": 0,
-      "durationMs": 138
+      "durationMs": 107
     },
     {
       "id": "itmedia-ai-plus",
@@ -237,9 +217,19 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-30T02:00:49.000Z",
+      "newestAt": "2026-11-30T12:07:52.000Z",
       "items": 20,
-      "durationMs": 551
+      "durationMs": 565
+    },
+    {
+      "id": "azure-ai-ml",
+      "name": "Microsoft Azure AI",
+      "ok": true,
+      "stale": false,
+      "status": "not-modified",
+      "newestAt": "2026-11-17T18:35:00.000Z",
+      "items": 0,
+      "durationMs": 485
     },
     {
       "id": "google-research",
@@ -249,25 +239,17 @@
       "status": "ok",
       "newestAt": "2026-11-25T17:10:27.000Z",
       "items": 100,
-      "durationMs": 435
+      "durationMs": 428
     },
     {
-      "id": "ml-safety-newsletter",
-      "name": "ML Safety Newsletter",
+      "id": "import-ai",
+      "name": "Import AI",
       "ok": true,
-      "stale": true,
-      "status": "not-modified",
-      "newestAt": "2026-08-26T18:57:43.000Z",
-      "items": 0,
-      "durationMs": 142
-    },
-    {
-      "id": "arxiv-cs-cl",
-      "name": "arXiv cs.CL",
-      "ok": false,
-      "status": "failed",
-      "error": "Feed contains no valid entries",
-      "durationMs": 17
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T13:31:36.000Z",
+      "items": 10,
+      "durationMs": 231
     },
     {
       "id": "arxiv-cs-ai",
@@ -275,7 +257,25 @@
       "ok": false,
       "status": "failed",
       "error": "Feed contains no valid entries",
-      "durationMs": 55
+      "durationMs": 74
+    },
+    {
+      "id": "ml-safety-newsletter",
+      "name": "ML Safety Newsletter",
+      "ok": true,
+      "stale": true,
+      "status": "stale",
+      "newestAt": "2026-08-26T18:57:43.000Z",
+      "items": 20,
+      "durationMs": 287
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "ok": false,
+      "status": "failed",
+      "error": "Feed contains no valid entries",
+      "durationMs": 38
     },
     {
       "id": "arxiv-cs-lg",
@@ -283,57 +283,7 @@
       "ok": false,
       "status": "failed",
       "error": "Feed contains no valid entries",
-      "durationMs": 12
-    },
-    {
-      "id": "the-verge",
-      "name": "The Verge",
-      "ok": true,
-      "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-29T22:21:43.000Z",
-      "items": 0,
-      "durationMs": 90
-    },
-    {
-      "id": "publickey",
-      "name": "Publickey",
-      "ok": true,
-      "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-29T15:08:08.000Z",
-      "items": 0,
-      "durationMs": 145
-    },
-    {
-      "id": "alignment-forum",
-      "name": "Alignment Forum",
-      "ok": true,
-      "stale": false,
-      "status": "ok",
-      "newestAt": "2026-11-27T12:44:01.000Z",
-      "items": 10,
-      "durationMs": 87
-    },
-    {
-      "id": "google-security",
-      "name": "Google Security Blog",
-      "ok": true,
-      "stale": true,
-      "status": "stale",
-      "newestAt": "2026-04-23T21:38:00.001Z",
-      "items": 25,
-      "durationMs": 369
-    },
-    {
-      "id": "the-decoder",
-      "name": "The Decoder",
-      "ok": true,
-      "stale": false,
-      "status": "not-modified",
-      "newestAt": "2026-11-29T19:04:31.000Z",
-      "items": 0,
-      "durationMs": 809
+      "durationMs": 21
     },
     {
       "id": "uk-ai-security-institute",
@@ -343,7 +293,47 @@
       "status": "not-modified",
       "newestAt": "2026-10-12T10:14:00.000Z",
       "items": 0,
-      "durationMs": 656
+      "durationMs": 328
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T15:15:41.000Z",
+      "items": 10,
+      "durationMs": 61
+    },
+    {
+      "id": "publickey",
+      "name": "Publickey",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T15:38:48.000Z",
+      "items": 15,
+      "durationMs": 256
+    },
+    {
+      "id": "alignment-forum",
+      "name": "Alignment Forum",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-27T12:44:01.000Z",
+      "items": 10,
+      "durationMs": 275
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T14:55:18.000Z",
+      "items": 10,
+      "durationMs": 834
     },
     {
       "id": "google-news-labs",
@@ -351,29 +341,9 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-30T03:05:00.000Z",
-      "items": 90,
-      "durationMs": 485
-    },
-    {
-      "id": "google-news-genai",
-      "name": "Google News — 生成AI",
-      "ok": true,
-      "stale": false,
-      "status": "ok",
-      "newestAt": "2026-11-30T03:12:23.000Z",
-      "items": 100,
-      "durationMs": 510
-    },
-    {
-      "id": "google-news-global-policy",
-      "name": "Google News — Global AI Policy",
-      "ok": true,
-      "stale": false,
-      "status": "ok",
-      "newestAt": "2026-11-30T02:56:00.000Z",
-      "items": 32,
-      "durationMs": 351
+      "newestAt": "2026-11-30T14:20:04.000Z",
+      "items": 83,
+      "durationMs": 376
     },
     {
       "id": "google-news-global-genai",
@@ -381,19 +351,39 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-30T02:12:14.000Z",
-      "items": 61,
-      "durationMs": 420
+      "newestAt": "2026-11-30T14:11:22.000Z",
+      "items": 43,
+      "durationMs": 330
     },
     {
-      "id": "anthropic-sitemap",
-      "name": "Anthropic",
+      "id": "google-security",
+      "name": "Google Security Blog",
+      "ok": true,
+      "stale": true,
+      "status": "stale",
+      "newestAt": "2026-04-23T21:38:00.001Z",
+      "items": 25,
+      "durationMs": 911
+    },
+    {
+      "id": "google-news-genai",
+      "name": "Google News — 生成AI",
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-25T00:00:00.000Z",
-      "items": 24,
-      "durationMs": 1836
+      "newestAt": "2026-11-30T14:53:32.000Z",
+      "items": 100,
+      "durationMs": 451
+    },
+    {
+      "id": "google-news-global-policy",
+      "name": "Google News — Global AI Policy",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-30T13:54:26.000Z",
+      "items": 33,
+      "durationMs": 274
     },
     {
       "id": "ainow",
@@ -403,15 +393,7 @@
       "status": "ok",
       "newestAt": "2026-11-28T18:05:42.000Z",
       "items": 10,
-      "durationMs": 960
-    },
-    {
-      "id": "venturebeat-ai",
-      "name": "VentureBeat AI",
-      "ok": false,
-      "status": "failed",
-      "error": "HTTP 429",
-      "durationMs": 1442
+      "durationMs": 956
     },
     {
       "id": "google-news-asia-models",
@@ -419,9 +401,27 @@
       "ok": true,
       "stale": false,
       "status": "ok",
-      "newestAt": "2026-11-30T02:42:08.000Z",
-      "items": 68,
-      "durationMs": 404
+      "newestAt": "2026-11-30T14:38:25.000Z",
+      "items": 61,
+      "durationMs": 393
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
+      "ok": false,
+      "status": "failed",
+      "error": "HTTP 429",
+      "durationMs": 1584
+    },
+    {
+      "id": "anthropic-sitemap",
+      "name": "Anthropic",
+      "ok": true,
+      "stale": false,
+      "status": "ok",
+      "newestAt": "2026-11-25T00:00:00.000Z",
+      "items": 24,
+      "durationMs": 3222
     }
   ]
 }
