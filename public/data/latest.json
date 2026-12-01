@@ -1,304 +1,340 @@
 {
-  "edition": "2026-11-30T06:30:00+09:00",
-  "generatedAt": "2026-11-30T02:50:37.976Z",
-  "periodStart": "2026-11-27T14:50:37.976Z",
+  "edition": "2026-12-01T06:30:00+09:00",
+  "generatedAt": "2026-12-01T10:04:30.596Z",
+  "periodStart": "2026-11-28T22:04:30.596Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 39,
-  "freshSources": 32,
+  "successfulSources": 40,
+  "freshSources": 34,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
-  "coreFreshSources": 8,
-  "candidateCount": 361,
+  "coreFreshSources": 9,
+  "candidateCount": 1225,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2611-30-2000003548",
+      "id": "google-news-asia-models-pasquale-pillitteri-a3dbd8453b1cc30c4161",
       "rank": 1,
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-      "originalTitle": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+      "title": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
+      "originalTitle": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
+      "summary": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works Pasquale Pillitteri",
       "points": [
-        "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+        "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works Pasquale Pillitteri",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "ITmedia AI+",
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Pasquale Pillitteri",
       "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-30T02:00:49.000Z",
-      "url": "https://itmedia.co.jp/news/article/2611/30/2000003548",
-      "impactScore": 62,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://itmedia.co.jp/news/article/2611/30/2000003548"
-      ],
-      "eventTitles": [
-        "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-kn-itmedia-co-jp-kn-article-2611-30-2000003515",
-      "rank": 2,
-      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
-      "originalTitle": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
-      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
-      "points": [
-        "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "開発者向け",
-      "publishedAt": "2026-11-29T22:00:00.000Z",
-      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515",
-      "impactScore": 62,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515"
-      ],
-      "eventTitles": [
-        "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3192900",
-      "rank": 3,
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "points": [
-        "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-11-29T21:54:57.000Z",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
-      "impactScore": 60,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
-      ],
-      "eventTitles": [
-        "From smart contact lenses to smart bandages, tech is getting closer to the human body"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-monoist-itmedia-co-jp-mn-articles-2611-30-news033-html",
-      "rank": 4,
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "originalTitle": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "summary": "��ȗ̈�̈��i�Œm����Q�V����́A�}�C�N���\\�t�g��Microsoft Copilot�𓱓����Č���哱�̊��p��i�߂Ă���B��1�N�Ŗ�4000��AI�G�[�W�F���g�𐶂ݏo���A������̖�1�N�Ńv���X��ROI��B���BMR�̖ʒk���K��S����t��AI�̉^�p��A1�l������̋Ɩ����ԍ팸�����������B",
-      "points": [
-        "��ȗ̈�̈��i�Œm����Q�V����́A�}�C�N���\\�t�g��Microsoft Copilot�𓱓����Č���哱�̊��p��i�߂Ă���B��1�N�Ŗ�4000��AI�G�[�W�F���g�𐶂ݏo���A������̖�1�N�Ńv���X��ROI��B���BMR�̖ʒk���K��S����",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-29T21:30:00.000Z",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "impactScore": 60,
-      "impactLabel": "中",
+      "category": "モデル",
+      "publishedAt": "2026-11-30T17:07:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1IwdjRWS3RKMDVuSjRhQkk5TW5vZFNPckJPcTNhSFg2TFJtRXFWQlBySFUtOExLckN6cjJ6M2RyR3pQZ2lFWHBJSEZVcHNldzlHdEVsSGFodTRWOFR4ajkyUUhMQ3Uwc3A3TW0xZ01CYmc2dmQwd3ZlRlVvUWxOUnQzX1NZU2loLU9DWmZha20?oc=5",
+      "impactScore": 77,
+      "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "MONOist",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5"
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3pNSWJ4QlVLY1dmUHlESzFBaVdialVNa194RTFVNmdvR0NaQTZMemcybUFpcFB3MFN6dUVuaEExNGM2ZFQ0NUNNMW11Y1BJVzlhWHBnSjR0MXhSZllZaTk0NmpFN3hGRGlJam9xVFZLaG9NWURhZEVUdzE2TW1PSmdZQmRmUHBBcnBWUjU4QUNaWFhGX0E?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15R3JXUkVsUm5odnNHd3V5cDV1VDRZVHAyOHllY1pMWVRnWTlTeHdXYmtUM3QzeWViVk80V21FWFpKV09fck9VcC02X1UyNllzS0tEcjFsVVhhSHBSeHpWZ2ZWMjJyaFdaaTdZZEZYZGZBVFRXZ2JQcG1pRQ?oc=5"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93R1I0Y0g3SXZzbC1mbzRCVC05V3ZPTEtqRENWVXI4dl9yMGRRUXRfand6bklfbzdJUjBoeGRFdVUySFFXd1MzMG9NcnNibHlaMzFwbVotWTRKcE9wZ21wYm1CY1pMcU1SZmlGV0hmTEFwQ1RMUHBF?oc=5"
         }
       ],
       "eventUrls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1IwdjRWS3RKMDVuSjRhQkk5TW5vZFNPckJPcTNhSFg2TFJtRXFWQlBySFUtOExLckN6cjJ6M2RyR3pQZ2lFWHBJSEZVcHNldzlHdEVsSGFodTRWOFR4ajkyUUhMQ3Uwc3A3TW0xZ01CYmc2dmQwd3ZlRlVvUWxOUnQzX1NZU2loLU9DWmZha20?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3pNSWJ4QlVLY1dmUHlESzFBaVdialVNa194RTFVNmdvR0NaQTZMemcybUFpcFB3MFN6dUVuaEExNGM2ZFQ0NUNNMW11Y1BJVzlhWHBnSjR0MXhSZllZaTk0NmpFN3hGRGlJam9xVFZLaG9NWURhZEVUdzE2TW1PSmdZQmRmUHBBcnBWUjU4QUNaWFhGX0E?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE15R3JXUkVsUm5odnNHd3V5cDV1VDRZVHAyOHllY1pMWVRnWTlTeHdXYmtUM3QzeWViVk80V21FWFpKV09fck9VcC02X1UyNllzS0tEcjFsVVhhSHBSeHpWZ2ZWMjJyaFdaaTdZZEZYZGZBVFRXZ2JQcG1pRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE93R1I0Y0g3SXZzbC1mbzRCVC05V3ZPTEtqRENWVXI4dl9yMGRRUXRfand6bklfbzdJUjBoeGRFdVUySFFXd1MzMG9NcnNibHlaMzFwbVotWTRKcE9wZ21wYm1CY1pMcU1SZmlGV0hmTEFwQ1RMUHBF?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nWno3dGt3M01uYms2bXZUWVh5cHU5VWlRQjUzRTZpOHcwbHJKelNkRXpDcXBMRkI1S3hqU2lUU2M0VW96bWpMWTFZTkhTclRNNUktXzZJczl6bGpkS3I2SGlqVUpzbGxt?oc=5",
+        "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PMDhjWjFWTDhQSnAzN2x2dXdKZ0c0ZWpZWU9PQVVySXJEWEltQzRkWWxPamotVlRsWnVncHA2cGJ1bk5Mc3RFMDh3?oc=5"
       ],
       "eventTitles": [
-        "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-        "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み：製造ITニュース（1/2 ページ） - MONOist"
+        "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
+        "Alibaba's Qwen-Audio-3.1-Live keeps talking while background agents work - MLQ.ai",
+        "Alibaba unveils Qwen-Audio-3.1-Live, a voice AI that talks while it works - Crypto Briefing",
+        "Qwen-Audio-3.1-Live vs Qwen-Audio-3.1: Which to Pick - OrcaRouter",
+        "Qwen-Audio-3.1-Live: $0.0426 a Minute, 5-Socket Cap - OrcaRouter",
+        "Qwen Releases Qwen-Audio-3.1-Live: Voice Assistants Achieve Listening, Speaking, and Handling Tasks Simultaneously for the First Time - AIBase"
       ]
     },
     {
-      "id": "google-news-global-genai---f92be23658997305b505",
-      "rank": 5,
-      "title": "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이",
-      "originalTitle": "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이",
-      "summary": "NH NongHyup Bank introduces first generative AI agent for corporate banking 디지털투데이",
+      "id": "ars-technica-ai-https-arstechnica-com-tech-policy-2026-11-openai-says-apple-is-trying-to-crush-its-h",
+      "rank": 2,
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "originalTitle": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effort to “compete unfairly by any means available.” The ChatGPT maker filed the lawsuit in a C",
       "points": [
-        "NH NongHyup Bank introduces first generative AI agent for corporate banking 디지털투데이",
+        "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effor",
+        "The escalating legal battle will further sour the relationship between the two Silicon Valley companies, which just two years ago struck a partnership to embed ChatGPT in",
+        "Read full article Comments"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+      ],
+      "eventTitles": [
+        "OpenAI says Apple is trying to crush its hardware ambitions"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-11-anthropic-delays-ai-model-training-to-address-safet",
+      "rank": 3,
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "originalTitle": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns. In a follow-up blog post this morning , Amodei expanded on those ideas and expla",
+      "points": [
+        "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" ",
+        "In a follow-up blog post this morning , Amodei expanded on those ideas and explained the reasoning behind a newly announced six-week delay in the pretraining of the compa",
+        "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-11-30T17:22:08.000Z",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+      ],
+      "eventTitles": [
+        "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-monoist-itmedia-co-jp-mn-articles-2612-01-news067-html",
+      "rank": 4,
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "originalTitle": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "summary": "�������쏊��HMAX Industry�̐V���i�u�݌v�����i���b�W�v���b�g�t�H�[���v��񋟊J�n�����B���傲�Ƃɕ��U�������m�Â���̒m���𓝍��I���g���W�[�Ɛ���AI�ňꌳ�Ǘ����A�ӎv��������x������B�����n�C�e�N�ł̎��؂ł́A�������Ԃ̌�14���ԍ팸�Ȃǂ��m�F�����B",
+      "points": [
+        "�������쏊��HMAX Industry�̐V���i�u�݌v�����i���b�W�v���b�g�t�H�[���v��񋟊J�n�����B���傲�Ƃɕ��U�������m�Â���̒m���𓝍��I���g���W�[�Ɛ���AI�ňꌳ�Ǘ����A�ӎv��������x������B�����n�C�e�N�",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "디지털투데이",
+      "source": "ITmedia AI+",
       "sourceType": "media",
       "category": "プロダクト",
-      "publishedAt": "2026-11-30T02:12:14.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5",
-      "impactScore": 57,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
+      "publishedAt": "2026-12-01T07:00:00.000Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "impactScore": 74,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZEhUY2c1ekxveVFaMUxCUVlqbVJCWkM5dzNpUkwzclZSZkVJLUpqWmY3TWZNRVlCNzFWbVNmb2RObmZ1aXAwcDlFN1ZMUG9SQWJfZGdrTmNhU3BMSFgzREh0aU5WWkdHN3RYbEFBeUNQelNmLUJaQnRnMHVhTVU?oc=5"
+        },
+        {
+          "name": "MONOist",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5"
+        }
+      ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5"
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZEhUY2c1ekxveVFaMUxCUVlqbVJCWkM5dzNpUkwzclZSZkVJLUpqWmY3TWZNRVlCNzFWbVNmb2RObmZ1aXAwcDlFN1ZMUG9SQWJfZGdrTmNhU3BMSFgzREh0aU5WWkdHN3RYbEFBeUNQelNmLUJaQnRnMHVhTVU?oc=5",
+        "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5"
       ],
       "eventTitles": [
-        "NH NongHyup Bank introduces first generative AI agent for corporate banking - 디지털투데이"
+        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減（MONOist） - Yahoo!ニュース",
+        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース - MONOist"
       ]
     },
     {
-      "id": "google-news-asia-models-36kr-CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTl",
-      "rank": 6,
-      "title": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr",
-      "originalTitle": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr",
-      "summary": "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads 36Kr",
+      "id": "ars-technica-ai-https-arstechnica-com-information-technology-2026-11-amazon-takes-another-shot-at-pr",
+      "rank": 5,
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "originalTitle": "Amazon takes another shot at productivity software, this time with AI agents",
+      "summary": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, ",
       "points": [
-        "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads 36Kr",
+        "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.",
+        "Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automat",
+        "Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
+      ],
+      "eventTitles": [
+        "Amazon takes another shot at productivity software, this time with AI agents"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-tech-times-c514c43de09611242b6e",
+      "rank": 6,
+      "title": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
+      "originalTitle": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
+      "summary": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels Tech Times",
+      "points": [
+        "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels Tech Times",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "36Kr",
+      "source": "Tech Times",
       "sourceType": "media",
       "category": "モデル",
-      "publishedAt": "2026-11-30T02:42:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5",
-      "impactScore": 56,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
+      "publishedAt": "2026-12-01T07:25:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGhxQnBoUnVrZlNXWjd4RzJPWmkwelBfMndCVFp5c0N1a201YXRrbE85bS1aSlNmTDJoR3hUd2Y4WEg3TmVPaHBmc3oxdkxEQ216N1NwOWdQMVlCTkJrVTVVa1Y1bzhrdGZlbm5XYl9oUENoV2FjYkt6ci1FUGNmV1Y2OW1ISVhfdW5YNkRpN19DcHJWYVdNNWdUNDBtOW1aRFZaQi1MNDhIRXRNdVAwNXQ0aG9nc21qZmw4ek42MzVrdjlzSFZlMWFFLUdMN3lmNFZ6ZURqRlNyY1duaEE?oc=5",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmJpekFTSk5xRFZ4cUFCOVhZbUhZd1NNc3l2ejM2WTEyWjFxNzhQei1CU3A0YmhrbklDM1FnQUdWSGNxTVpBbmt4cHJkMWVpa0ZqeWxMYUQyLW9wbExibGozNmlfWGdFM25WbGxrUXFBZVZvMTExU0tUSG83bEVsRmdiMXk2U1V3MlpxTk9oWF9jQUVfakE?oc=5"
+        }
+      ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5"
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGhxQnBoUnVrZlNXWjd4RzJPWmkwelBfMndCVFp5c0N1a201YXRrbE85bS1aSlNmTDJoR3hUd2Y4WEg3TmVPaHBmc3oxdkxEQ216N1NwOWdQMVlCTkJrVTVVa1Y1bzhrdGZlbm5XYl9oUENoV2FjYkt6ci1FUGNmV1Y2OW1ISVhfdW5YNkRpN19DcHJWYVdNNWdUNDBtOW1aRFZaQi1MNDhIRXRNdVAwNXQ0aG9nc21qZmw4ek42MzVrdjlzSFZlMWFFLUdMN3lmNFZ6ZURqRlNyY1duaEE?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmJpekFTSk5xRFZ4cUFCOVhZbUhZd1NNc3l2ejM2WTEyWjFxNzhQei1CU3A0YmhrbklDM1FnQUdWSGNxTVpBbmt4cHJkMWVpa0ZqeWxMYUQyLW9wbExibGozNmlfWGdFM25WbGxrUXFBZVZvMTExU0tUSG83bEVsRmdiMXk2U1V3MlpxTk9oWF9jQUVfakE?oc=5"
       ],
       "eventTitles": [
-        "DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr"
+        "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
+        "Mistralが公開モデルClipstralを発表、写真や動画を言葉で検索 - Pasquale Pillitteri"
       ]
     },
     {
-      "id": "simon-willison-https-simonwillison-net-2026-Nov-29-lennys-podcast-",
+      "id": "anthropic-sitemap-https-anthropic-com-research-server-firmware-vulnerability",
       "rank": 7,
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "originalTitle": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has change",
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "originalTitle": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months",
       "points": [
-        "Lenny&#x27;s Podcast: Coding is solved—now what do we do?",
-        "- Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
-        "We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents."
+        "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware.",
+        "Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Simon Willison",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-11-29T23:58:09.000Z",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "impactScore": 56,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Anthropic",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "url": "https://anthropic.com/research/server-firmware-vulnerability",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://simonwillison.net/2026/Nov/29/lennys-podcast"
+        "https://anthropic.com/research/server-firmware-vulnerability"
       ],
       "eventTitles": [
-        "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
+        "Finding and fixing an 18-year-old vulnerability in server firmware"
       ]
     },
     {
-      "id": "the-decoder-https-the-decoder-com-p-43441",
+      "id": "the-decoder-https-the-decoder-com-p-43469",
       "rank": 8,
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "originalTitle": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major br",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "originalTitle": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to",
       "points": [
-        "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet.",
-        "On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis.",
-        "He says it won't put current cryptosystems in immediate danger."
+        "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand.",
+        "The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use.",
+        "The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027."
       ],
       "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
       "source": "The Decoder",
       "sourceType": "media",
       "category": "プロダクト",
-      "publishedAt": "2026-11-29T19:04:31.000Z",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
-      "impactScore": 56,
+      "publishedAt": "2026-11-30T20:00:35.000Z",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
+      "impactScore": 71,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier"
+        "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august"
       ],
       "eventTitles": [
-        "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+        "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August"
       ]
     },
     {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3192870",
+      "id": "mistral-https-mistral-ai-news-mistral-multimodal-embed-",
       "rank": 9,
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "title": "Introducing Mistral Multimodal Embed",
+      "originalTitle": "Introducing Mistral Multimodal Embed",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
       "points": [
-        "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-11-29T15:36:00.000Z",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "impactScore": 56,
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Mistral AI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-11-30T12:00:18.000Z",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "impactScore": 71,
       "impactLabel": "中",
-      "verification": "信頼できる報道",
+      "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+        "https://mistral.ai/news/mistral-multimodal-embed"
       ],
       "eventTitles": [
-        "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+        "Introducing Mistral Multimodal Embed"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-enterprise-articles-2611-25-news008-html",
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-developers-tools-google-antigravity-varun-m",
       "rank": 10,
-      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "originalTitle": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+      "title": "How agents are reshaping software engineering",
+      "originalTitle": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "points": [
-        "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+        "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "研究",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "url": "https://itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-      "impactScore": 54,
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "impactScore": 70,
       "impactLabel": "中",
-      "verification": "信頼できる報道",
+      "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://itmedia.co.jp/enterprise/articles/2611/25/news008.html"
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
       ],
       "eventTitles": [
-        "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く"
+        "How agents are reshaping software engineering"
       ]
     }
   ]
