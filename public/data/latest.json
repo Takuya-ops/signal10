@@ -1,134 +1,217 @@
 {
-  "edition": "2026-12-01T06:30:00+09:00",
-  "generatedAt": "2026-12-01T10:04:30.596Z",
-  "periodStart": "2026-11-28T22:04:30.596Z",
+  "edition": "2026-12-03T06:30:00+09:00",
+  "generatedAt": "2026-12-02T16:57:53.184Z",
+  "periodStart": "2026-11-30T04:57:53.184Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 40,
-  "freshSources": 34,
+  "successfulSources": 39,
+  "freshSources": 33,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 9,
-  "candidateCount": 1225,
+  "candidateCount": 1426,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "google-news-asia-models-pasquale-pillitteri-a3dbd8453b1cc30c4161",
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100321",
       "rank": 1,
-      "title": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
-      "originalTitle": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
-      "summary": "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works Pasquale Pillitteri",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "originalTitle": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck,",
       "points": [
-        "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works Pasquale Pillitteri",
+        "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C.",
+        "Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.",
+        "Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "impactScore": 91,
+      "impactLabel": "特大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit"
+        }
+      ],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+        "https://blogs.nvidia.com/blog/geonemo-open-toolkit"
+      ],
+      "eventTitles": [
+        "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+        "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+      ]
+    },
+    {
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100273",
+      "rank": 2,
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "originalTitle": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new ",
+      "points": [
+        "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS custome",
+        "The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use.",
+        "In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-01T18:00:22.000Z",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "impactScore": 90,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral"
+        },
+        {
+          "name": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai"
+        }
+      ],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+        "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
+        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai"
+      ],
+      "eventTitles": [
+        "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+        "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+        "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+      ]
+    },
+    {
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100192",
+      "rank": 3,
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "originalTitle": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design product",
+      "points": [
+        "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.",
+        "In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers",
+        "These investments are creating jobs across skilled trades, construction, engineering and manufacturing, while supporting local suppliers and businesses."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-01T10:00:05.000Z",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+      "impactScore": 85,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc"
+        }
+      ],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+        "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc"
+      ],
+      "eventTitles": [
+        "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+        "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device"
+      ]
+    },
+    {
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100280",
+      "rank": 4,
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "originalTitle": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "summary": "NVIDIA is introducing Model Risk Bench , a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Wor",
+      "points": [
+        "NVIDIA is introducing Model Risk Bench , a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, hel",
+        "Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared risk definitions, evaluations and targeted",
+        "NVIDIA and Microsoft have developed a common risk taxonomy and evaluation guidance spanning cybersecurity, data protection, content, human-AI interaction and bias."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-01T10:00:04.000Z",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework",
+      "impactScore": 85,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/open-model-risk-management-framework"
+      ],
+      "eventTitles": [
+        "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-products-and-platforms-products-search-search-services-history-controls-",
+      "rank": 5,
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "originalTitle": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "points": [
+        "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Pasquale Pillitteri",
-      "sourceType": "media",
+      "source": "Google AI",
+      "sourceType": "official",
       "category": "モデル",
-      "publishedAt": "2026-11-30T17:07:50.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1IwdjRWS3RKMDVuSjRhQkk5TW5vZFNPckJPcTNhSFg2TFJtRXFWQlBySFUtOExLckN6cjJ6M2RyR3pQZ2lFWHBJSEZVcHNldzlHdEVsSGFodTRWOFR4ajkyUUhMQ3Uwc3A3TW0xZ01CYmc2dmQwd3ZlRlVvUWxOUnQzX1NZU2loLU9DWmZha20?oc=5",
-      "impactScore": 77,
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "impactScore": 83,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3pNSWJ4QlVLY1dmUHlESzFBaVdialVNa194RTFVNmdvR0NaQTZMemcybUFpcFB3MFN6dUVuaEExNGM2ZFQ0NUNNMW11Y1BJVzlhWHBnSjR0MXhSZllZaTk0NmpFN3hGRGlJam9xVFZLaG9NWURhZEVUdzE2TW1PSmdZQmRmUHBBcnBWUjU4QUNaWFhGX0E?oc=5"
+          "name": "ITmedia AI+",
+          "url": "https://itmedia.co.jp/news/article/2612/02/2000003635"
         },
         {
-          "name": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15R3JXUkVsUm5odnNHd3V5cDV1VDRZVHAyOHllY1pMWVRnWTlTeHdXYmtUM3QzeWViVk80V21FWFpKV09fck9VcC02X1UyNllzS0tEcjFsVVhhSHBSeHpWZ2ZWMjJyaFdaaTdZZEZYZGZBVFRXZ2JQcG1pRQ?oc=5"
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses"
         },
         {
-          "name": "OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93R1I0Y0g3SXZzbC1mbzRCVC05V3ZPTEtqRENWVXI4dl9yMGRRUXRfand6bklfbzdJUjBoeGRFdVUySFFXd1MzMG9NcnNibHlaMzFwbVotWTRKcE9wZ21wYm1CY1pMcU1SZmlGV0hmTEFwQ1RMUHBF?oc=5"
+          "name": "Search Engine Roundtable",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW5hTTNRQXJBNUs0MXJ1NzJxLTl0eE8tNzJYdXpBU0kxUk1KajQtdkxMRFQ2cVdWZXlSbHZGaFZWNlp2eTI5c1dhTTVZUVAtNmhTNHlPem5NbWtJWjhELUxEcWhHWW9scV9WX3c2TFVqcV9tdW5PaHZWQV9ldUg5YnhpeG40enc?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1IwdjRWS3RKMDVuSjRhQkk5TW5vZFNPckJPcTNhSFg2TFJtRXFWQlBySFUtOExLckN6cjJ6M2RyR3pQZ2lFWHBJSEZVcHNldzlHdEVsSGFodTRWOFR4ajkyUUhMQ3Uwc3A3TW0xZ01CYmc2dmQwd3ZlRlVvUWxOUnQzX1NZU2loLU9DWmZha20?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3pNSWJ4QlVLY1dmUHlESzFBaVdialVNa194RTFVNmdvR0NaQTZMemcybUFpcFB3MFN6dUVuaEExNGM2ZFQ0NUNNMW11Y1BJVzlhWHBnSjR0MXhSZllZaTk0NmpFN3hGRGlJam9xVFZLaG9NWURhZEVUdzE2TW1PSmdZQmRmUHBBcnBWUjU4QUNaWFhGX0E?oc=5",
-        "https://news.google.com/rss/articles/CBMie0FVX3lxTE15R3JXUkVsUm5odnNHd3V5cDV1VDRZVHAyOHllY1pMWVRnWTlTeHdXYmtUM3QzeWViVk80V21FWFpKV09fck9VcC02X1UyNllzS0tEcjFsVVhhSHBSeHpWZ2ZWMjJyaFdaaTdZZEZYZGZBVFRXZ2JQcG1pRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE93R1I0Y0g3SXZzbC1mbzRCVC05V3ZPTEtqRENWVXI4dl9yMGRRUXRfand6bklfbzdJUjBoeGRFdVUySFFXd1MzMG9NcnNibHlaMzFwbVotWTRKcE9wZ21wYm1CY1pMcU1SZmlGV0hmTEFwQ1RMUHBF?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nWno3dGt3M01uYms2bXZUWVh5cHU5VWlRQjUzRTZpOHcwbHJKelNkRXpDcXBMRkI1S3hqU2lUU2M0VW96bWpMWTFZTkhTclRNNUktXzZJczl6bGpkS3I2SGlqVUpzbGxt?oc=5",
-        "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PMDhjWjFWTDhQSnAzN2x2dXdKZ0c0ZWpZWU9PQVVySXJEWEltQzRkWWxPamotVlRsWnVncHA2cGJ1bk5Mc3RFMDh3?oc=5"
+        "https://itmedia.co.jp/news/article/2612/02/2000003635",
+        "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTW5hTTNRQXJBNUs0MXJ1NzJxLTl0eE8tNzJYdXpBU0kxUk1KajQtdkxMRFQ2cVdWZXlSbHZGaFZWNlp2eTI5c1dhTTVZUVAtNmhTNHlPem5NbWtJWjhELUxEcWhHWW9scV9WX3c2TFVqcV9tdW5PaHZWQV9ldUg5YnhpeG40enc?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUx3R1lBN1p2YVlELXE2YlBvQ2tQNWNQN2pCd2o0WEFHck1QTlo2U242YVFEUHJWa3JkRFhFMUZqUmZOcnJMV05FVVlGU1lsU2syZGIxSHdnbF91bDdvcEdFN2JaczlnbXNRTlcyXzBrbHNIMmo2MnhxSjBodVExenQ1TmpjdHc2T0FtUHV3SDRmUV92Zzd5LWVTbTVzNzRmMFVEQ2VYOFNySDdZWEV6Zkc1dGl2cEVkUGw5LVpSMWY1OXZvNF9JM3dhTm1oWG1GVmR3eXRFUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEFyRkJlU2RGUEozbU5jV2RDMjFUSmJraXhBM3Y4QUlyRjRXMVBNUXcwNElrN0toYmJLV1dlal9TYVhkV2lSMXlIZllEUGN6UEx0ZFNWWTVqb0FuVkQyb1g4V09vMkNOYVhuREt0QUFOakJSVWlPRmtKT1FDZEs1R0Z6am9uS3JUVmNwY0V4bVA?oc=5",
+        "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
       ],
       "eventTitles": [
-        "Qwen-Audio-3.1-Live arrives, a voice AI that talks while it works - Pasquale Pillitteri",
-        "Alibaba's Qwen-Audio-3.1-Live keeps talking while background agents work - MLQ.ai",
-        "Alibaba unveils Qwen-Audio-3.1-Live, a voice AI that talks while it works - Crypto Briefing",
-        "Qwen-Audio-3.1-Live vs Qwen-Audio-3.1: Which to Pick - OrcaRouter",
-        "Qwen-Audio-3.1-Live: $0.0426 a Minute, 5-Socket Cap - OrcaRouter",
-        "Qwen Releases Qwen-Audio-3.1-Live: Voice Assistants Achieve Listening, Speaking, and Handling Tasks Simultaneously for the First Time - AIBase"
+        "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+        "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+        "New Google Search Console Generative Al Click, Query & Impression Share Data - Search Engine Roundtable",
+        "Google to Introduce Separate AI Training Opt-Out for Search, Maps and Other Services - Convergence Now",
+        "Google to Add Separate AI Training Opt-Out for Search - The Defiant",
+        "We're rolling out a new model training control for Search Services History."
       ]
     },
     {
-      "id": "ars-technica-ai-https-arstechnica-com-tech-policy-2026-11-openai-says-apple-is-trying-to-crush-its-h",
-      "rank": 2,
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "originalTitle": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "summary": "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effort to “compete unfairly by any means available.” The ChatGPT maker filed the lawsuit in a C",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-02-2000003640",
+      "rank": 6,
+      "title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "originalTitle": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
       "points": [
-        "OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effor",
-        "The escalating legal battle will further sour the relationship between the two Silicon Valley companies, which just two years ago struck a partnership to embed ChatGPT in",
-        "Read full article Comments"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Ars Technica",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-30T14:40:03.000Z",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
-      "impactScore": 77,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
-      ],
-      "eventTitles": [
-        "OpenAI says Apple is trying to crush its hardware ambitions"
-      ]
-    },
-    {
-      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-11-anthropic-delays-ai-model-training-to-address-safet",
-      "rank": 3,
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "originalTitle": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns. In a follow-up blog post this morning , Amodei expanded on those ideas and expla",
-      "points": [
-        "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" ",
-        "In a follow-up blog post this morning , Amodei expanded on those ideas and explained the reasoning behind a newly announced six-week delay in the pretraining of the compa",
-        "The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said."
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Ars Technica",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-11-30T17:22:08.000Z",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "impactScore": 75,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
-      ],
-      "eventTitles": [
-        "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-monoist-itmedia-co-jp-mn-articles-2612-01-news067-html",
-      "rank": 4,
-      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-      "originalTitle": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-      "summary": "�������쏊��HMAX Industry�̐V���i�u�݌v�����i���b�W�v���b�g�t�H�[���v��񋟊J�n�����B���傲�Ƃɕ��U�������m�Â���̒m���𓝍��I���g���W�[�Ɛ���AI�ňꌳ�Ǘ����A�ӎv��������x������B�����n�C�e�N�ł̎��؂ł́A�������Ԃ̌�14���ԍ팸�Ȃǂ��m�F�����B",
-      "points": [
-        "�������쏊��HMAX Industry�̐V���i�u�݌v�����i���b�W�v���b�g�t�H�[���v��񋟊J�n�����B���傲�Ƃɕ��U�������m�Â���̒m���𓝍��I���g���W�[�Ɛ���AI�ňꌳ�Ǘ����A�ӎv��������x������B�����n�C�e�N�",
+        "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
@@ -136,205 +219,207 @@
       "source": "ITmedia AI+",
       "sourceType": "media",
       "category": "プロダクト",
-      "publishedAt": "2026-12-01T07:00:00.000Z",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-      "impactScore": 74,
+      "publishedAt": "2026-12-02T06:21:43.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/02/2000003640",
+      "impactScore": 81,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZEhUY2c1ekxveVFaMUxCUVlqbVJCWkM5dzNpUkwzclZSZkVJLUpqWmY3TWZNRVlCNzFWbVNmb2RObmZ1aXAwcDlFN1ZMUG9SQWJfZGdrTmNhU3BMSFgzREh0aU5WWkdHN3RYbEFBeUNQelNmLUJaQnRnMHVhTVU?oc=5"
+          "name": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html"
         },
         {
-          "name": "MONOist",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5"
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZzZUNUNmTjJ5bGRGMGc2c0xtZDdSVkh4UTNzdll0Z3FHU0tQMFk5dWdQc3N1eGR1SmFLREMwMWpaQ3JtMUNYeGp5RDRualBfMDdGbEh5SFJuWlg0cUxKVzVYZHdkaGdsRVN3b2JST2FMdXVu?oc=5"
+        },
+        {
+          "name": "Publickey",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2QxUlV3aTQ1WGVHbk9RY2ZMcFVaYllVUkNqaTJMdjF5c0kxMUVwRkRHYklDMVdKZmwwLWs2ZVpHS3h3bzBBQXZfUXJZbTBpOU1EZ0V2Wk5zREx5YTN1WlpPMkdjc0xWYnBKSmVoclo2SU9FM2dfZVBmVVJMT3NoMnpBWGR6ZkMyWGE3Vg?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZEhUY2c1ekxveVFaMUxCUVlqbVJCWkM5dzNpUkwzclZSZkVJLUpqWmY3TWZNRVlCNzFWbVNmb2RObmZ1aXAwcDlFN1ZMUG9SQWJfZGdrTmNhU3BMSFgzREh0aU5WWkdHN3RYbEFBeUNQelNmLUJaQnRnMHVhTVU?oc=5",
-        "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5"
+        "https://itmedia.co.jp/news/article/2612/02/2000003640",
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZzZUNUNmTjJ5bGRGMGc2c0xtZDdSVkh4UTNzdll0Z3FHU0tQMFk5dWdQc3N1eGR1SmFLREMwMWpaQ3JtMUNYeGp5RDRualBfMDdGbEh5SFJuWlg0cUxKVzVYZHdkaGdsRVN3b2JST2FMdXVu?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2QxUlV3aTQ1WGVHbk9RY2ZMcFVaYllVUkNqaTJMdjF5c0kxMUVwRkRHYklDMVdKZmwwLWs2ZVpHS3h3bzBBQXZfUXJZbTBpOU1EZ0V2Wk5zREx5YTN1WlpPMkdjc0xWYnBKSmVoclo2SU9FM2dfZVBmVVJMT3NoMnpBWGR6ZkMyWGE3Vg?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE96TWllYWJrV0t4U1BZNFM4V0xaZG40eUR3bUVhcFc3M3ZXU25OMkE5T3g1bkFaRE9SVEF0X0xtT3Rhc3gtNjRGUm9xMHVzdkRBMDdYeEFsWGRHSEJMNHFOT0tTNkRuOG9pUHctSmhpNUNDbjha?oc=5"
       ],
       "eventTitles": [
-        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減（MONOist） - Yahoo!ニュース",
-        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-        "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース - MONOist"
+        "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+        "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+        "AWS、AIエージェントと共に使うオフィス「Quick」公開…Microsoft・Googleの牙城に挑戦 - BigGo ファイナンス",
+        "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表 - Publickey",
+        "AWSが文書、表計算、スライド作成ツールを発表 AIエージェント前提の設計でOfficeに対抗か - ITmedia"
       ]
     },
     {
-      "id": "ars-technica-ai-https-arstechnica-com-information-technology-2026-11-amazon-takes-another-shot-at-pr",
-      "rank": 5,
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "originalTitle": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, ",
+      "id": "google-news-asia-models-crypto-briefing-8b019f6acb3d509054e8",
+      "rank": 7,
+      "title": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+      "originalTitle": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+      "summary": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips Crypto Briefing",
       "points": [
-        "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.",
-        "Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automat",
-        "Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users."
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Ars Technica",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-30T20:13:36.000Z",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
-      ],
-      "eventTitles": [
-        "Amazon takes another shot at productivity software, this time with AI agents"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-tech-times-c514c43de09611242b6e",
-      "rank": 6,
-      "title": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
-      "originalTitle": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
-      "summary": "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels Tech Times",
-      "points": [
-        "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels Tech Times",
+        "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips Crypto Briefing",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Tech Times",
+      "source": "Crypto Briefing",
       "sourceType": "media",
       "category": "モデル",
-      "publishedAt": "2026-12-01T07:25:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGhxQnBoUnVrZlNXWjd4RzJPWmkwelBfMndCVFp5c0N1a201YXRrbE85bS1aSlNmTDJoR3hUd2Y4WEg3TmVPaHBmc3oxdkxEQ216N1NwOWdQMVlCTkJrVTVVa1Y1bzhrdGZlbm5XYl9oUENoV2FjYkt6ci1FUGNmV1Y2OW1ISVhfdW5YNkRpN19DcHJWYVdNNWdUNDBtOW1aRFZaQi1MNDhIRXRNdVAwNXQ0aG9nc21qZmw4ek42MzVrdjlzSFZlMWFFLUdMN3lmNFZ6ZURqRlNyY1duaEE?oc=5",
-      "impactScore": 72,
+      "publishedAt": "2026-12-02T15:52:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
+      "impactScore": 77,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmJpekFTSk5xRFZ4cUFCOVhZbUhZd1NNc3l2ejM2WTEyWjFxNzhQei1CU3A0YmhrbklDM1FnQUdWSGNxTVpBbmt4cHJkMWVpa0ZqeWxMYUQyLW9wbExibGozNmlfWGdFM25WbGxrUXFBZVZvMTExU0tUSG83bEVsRmdiMXk2U1V3MlpxTk9oWF9jQUVfakE?oc=5"
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMXg0NEVZblc3N2NoSjc2Z3NUNzdHRFU5MXpjMm81VnJob0pwaG5fMjFGZTRpazl5ODRad0RfWnNOYXVSOENhdnMtd0kyX2F5cFNjbDhTbWJGWDBtbi1hTnlaT2p2U2ZickJzam5KSFBMcDNIR0dSVG9sN3JxQkhRUkI1ZDFkd3lXUkNkSlJUUzFpdWszdE00eEhxLVhNNmVnQ3BRVElualk4Sk9oRWpuQmlCeGs4dEJzemV4YVNHUFRHa1hLMlh6TkhkSUVFWU01bVFFcll4VFlLejhLTk9xaFVqcEk4Nnc3Sk90VVdBS09OU2xEV2FNb01rNDA2eF8z0gGGAkFVX3lxTE1xbW5OV0Njb3ppREoxSy1vTzZaUjV3ZXNNeF9maGZyZnE2SWZLS1owaW0yWDFlQlhoRU12eVRSaTZnR0lWNlFaUFdwdnlrMEY1VUNkTU0yWmE1S3lNaFRYM0V6QnV1bGV4eGJMM3MwV2FsWlVral9PSm9wUnAyX0pkU2o3UTJmWnJtNXJRRmg4WnRLajN0QjYtOGlDcTRlZ3p6RU5Xb1VDbUdia0ZvZHBaWXVnTmUwd2I3T2hnbnFJQmNqWEZMUlpFd056TUdKMUxlR2Z5UExoVVpfN3ltX1I3Uk54NUZBTk9uZWo0U3c3aEREQy1ONVRySmMwX084UlN2VmxFb1E?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMR1plYk5BNVNWX2hXREkwLVVnSTNpMURneEtLMzJ0MG0wY3VnSkx1R1FQS0xLTERKbU03WEd0WUpBZkp5WUM1ZTRPNWpMQlVpc2E2YjRJSzhCd2otM0M0RlVsOUJ0aVA3RkNISnF5SE1qNk9UNy1J?oc=5"
+        },
+        {
+          "name": "digitimes",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckNiM3h2OUd4UHVjYmdoZGdDMzk5ZDU5THNpY1NDOGxTVF9qeUdLWVdQZmpOU3U5U0x3ODh4cHJWMU5fU2t1dzEyZGhEbmtESk5vNG9FR190Ujk3cW91c0xvUjJ6c2M1MC01NVJXdHllUnVYTldCWjJxX2FHRWd6OGxyYWFPcWZ6RmNDdFE0RzBlZw?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGhxQnBoUnVrZlNXWjd4RzJPWmkwelBfMndCVFp5c0N1a201YXRrbE85bS1aSlNmTDJoR3hUd2Y4WEg3TmVPaHBmc3oxdkxEQ216N1NwOWdQMVlCTkJrVTVVa1Y1bzhrdGZlbm5XYl9oUENoV2FjYkt6ci1FUGNmV1Y2OW1ISVhfdW5YNkRpN19DcHJWYVdNNWdUNDBtOW1aRFZaQi1MNDhIRXRNdVAwNXQ0aG9nc21qZmw4ek42MzVrdjlzSFZlMWFFLUdMN3lmNFZ6ZURqRlNyY1duaEE?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmJpekFTSk5xRFZ4cUFCOVhZbUhZd1NNc3l2ejM2WTEyWjFxNzhQei1CU3A0YmhrbklDM1FnQUdWSGNxTVpBbmt4cHJkMWVpa0ZqeWxMYUQyLW9wbExibGozNmlfWGdFM25WbGxrUXFBZVZvMTExU0tUSG83bEVsRmdiMXk2U1V3MlpxTk9oWF9jQUVfakE?oc=5"
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMXg0NEVZblc3N2NoSjc2Z3NUNzdHRFU5MXpjMm81VnJob0pwaG5fMjFGZTRpazl5ODRad0RfWnNOYXVSOENhdnMtd0kyX2F5cFNjbDhTbWJGWDBtbi1hTnlaT2p2U2ZickJzam5KSFBMcDNIR0dSVG9sN3JxQkhRUkI1ZDFkd3lXUkNkSlJUUzFpdWszdE00eEhxLVhNNmVnQ3BRVElualk4Sk9oRWpuQmlCeGs4dEJzemV4YVNHUFRHa1hLMlh6TkhkSUVFWU01bVFFcll4VFlLejhLTk9xaFVqcEk4Nnc3Sk90VVdBS09OU2xEV2FNb01rNDA2eF8z0gGGAkFVX3lxTE1xbW5OV0Njb3ppREoxSy1vTzZaUjV3ZXNNeF9maGZyZnE2SWZLS1owaW0yWDFlQlhoRU12eVRSaTZnR0lWNlFaUFdwdnlrMEY1VUNkTU0yWmE1S3lNaFRYM0V6QnV1bGV4eGJMM3MwV2FsWlVral9PSm9wUnAyX0pkU2o3UTJmWnJtNXJRRmg4WnRLajN0QjYtOGlDcTRlZ3p6RU5Xb1VDbUdia0ZvZHBaWXVnTmUwd2I3T2hnbnFJQmNqWEZMUlpFd056TUdKMUxlR2Z5UExoVVpfN3ltX1I3Uk54NUZBTk9uZWo0U3c3aEREQy1ONVRySmMwX084UlN2VmxFb1E?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMR1plYk5BNVNWX2hXREkwLVVnSTNpMURneEtLMzJ0MG0wY3VnSkx1R1FQS0xLTERKbU03WEd0WUpBZkp5WUM1ZTRPNWpMQlVpc2E2YjRJSzhCd2otM0M0RlVsOUJ0aVA3RkNISnF5SE1qNk9UNy1J?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckNiM3h2OUd4UHVjYmdoZGdDMzk5ZDU5THNpY1NDOGxTVF9qeUdLWVdQZmpOU3U5U0x3ODh4cHJWMU5fU2t1dzEyZGhEbmtESk5vNG9FR190Ujk3cW91c0xvUjJ6c2M1MC01NVJXdHllUnVYTldCWjJxX2FHRWd6OGxyYWFPcWZ6RmNDdFE0RzBlZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BCN3VKVnBfUl9ZQVNuNDVZeWtzcEtibVVfbV9fbkx4LXhrb0k4MG1CMHU1UjBXRFBmbHdlNHpBcTN2TTJfQkZ3aV8tcFdJYXlEdlliYXdvd0poUEZSZFhmSDZKeHI2eEdNZGZNbnFHOXZhdG9rRXVycTZ2SEN2UXdSTzJIVkl5VUlRMGljZjZpVk9YX0tSYVZNSWl0YlZ1SXJ2b1V6bmZnNzNDWV9tcTRn?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVU9ub2dXdUl2LVFmX0JOSXAwVGlSMmUwY0FzUGk0VDBfNVpMdno4ZVdqYXhHSFVQcHJRelg5bFNmTDVfS0hKTzFMRW9iU2JPUmdDa3dJNWNhM0FhQ1NyN1FRZjZBYzg4YVIySTVGWEx6aVJSX2dwWGtzZEFieHRWdE5wWndqOENvM3U0?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3d0WFlvMkhiY2xick9YWHhQS2VmR0l6R0xwSEw1Z2VhSUFCZk1NVVRsYmlHWFp5enBEWUZ2VWJTUTI3R1Q4Uk02bHJmZE13bEgtdkVTTDJTODBpbmJsX2xjNVdJd3JuZjZHSnlXRFRqQVlWcW1HbmtSazlEYW9laWxHWlFYVjNScWg1NkhPaG4?oc=5",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjA1NXROUmprS2k1YnQ5ekR5T2h2Si1QbXg1YzZDXzhJTXVkcGdpTHBXbXAwNjduajVLWU5JaTBNb0RBRE9hNlFIanVUNHk2VGxyem9MVWxKUy1PeXFtb0xGUjBQSFlIMENDR3RzQWN5QW9NZWVHSUUtRUdsM0tzeTlaXzBxajBBYjVGbUFaZldoUQ?oc=5"
       ],
       "eventTitles": [
-        "Image-Video Search Model: Mistral Says Clipstral Beats Qwen's 2B on Retrieval, Lags on Video Labels - Tech Times",
-        "Mistralが公開モデルClipstralを発表、写真や動画を言葉で検索 - Pasquale Pillitteri"
+        "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips - Crypto Briefing",
+        "DeepSeek Speeds Up Huawei’s Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell’s Hourly Revenue With Only 17% Of Its FLOPS - Wccftech",
+        "DeepSeek releases open-source tools for Huawei’s Ascend platform - Crypto Briefing",
+        "DeepSeek hands Huawei's Ascend the CUDA-style tools it lacked - digitimes",
+        "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips - South China Morning Post",
+        "DeepSeek Opens a Way to Run Its AI Models on Huawei Chips - Caixin Global",
+        "DeepSeek Data: Huawei Ascend Earns 37% of Nvidia per Hour - FourWeekMBA",
+        "DeepSeek DeepInfer on Huawei Ascend: Production Code Open-Sourced Dec 2026 - explainx.ai",
+        "In-depth: DeepSeek's talent gap is only half the story. Huawei chips set its real limit - digitimes"
       ]
     },
     {
-      "id": "anthropic-sitemap-https-anthropic-com-research-server-firmware-vulnerability",
-      "rank": 7,
-      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "originalTitle": "Finding and fixing an 18-year-old vulnerability in server firmware",
-      "summary": "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months",
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100342",
+      "rank": 8,
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "originalTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were program",
       "points": [
-        "Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware.",
-        "Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+        "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlig",
+        "For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards",
+        "It’s just incredible.” That raises a question for every organization, Briski said: “Who owns that intelligence behind the software?” The publishers of the 2,000 most-down"
       ],
       "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Anthropic",
+      "source": "NVIDIA",
       "sourceType": "official",
       "category": "安全性",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "url": "https://anthropic.com/research/server-firmware-vulnerability",
-      "impactScore": 72,
+      "publishedAt": "2026-12-01T23:13:57.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "impactScore": 75,
       "impactLabel": "大",
       "verification": "公式発表",
-      "relatedSources": [],
+      "relatedSources": [
+        {
+          "name": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security"
+        }
+      ],
       "eventUrls": [
-        "https://anthropic.com/research/server-firmware-vulnerability"
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security"
       ],
       "eventTitles": [
-        "Finding and fixing an 18-year-old vulnerability in server firmware"
+        "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+        "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
       ]
     },
     {
-      "id": "the-decoder-https-the-decoder-com-p-43469",
-      "rank": 8,
-      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "originalTitle": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to",
-      "points": [
-        "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand.",
-        "The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use.",
-        "The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027."
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-11-30T20:00:35.000Z",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-      "impactScore": 71,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august"
-      ],
-      "eventTitles": [
-        "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August"
-      ]
-    },
-    {
-      "id": "mistral-https-mistral-ai-news-mistral-multimodal-embed-",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-02-2000003614",
       "rank": 9,
-      "title": "Introducing Mistral Multimodal Embed",
-      "originalTitle": "Introducing Mistral Multimodal Embed",
-      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "originalTitle": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "summary": "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを記述でき、Salesforceなどが検証や導入を進めている。",
       "points": [
-        "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+        "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする。自然言語でルールを記述でき、Salesforceなどが検証や導入を進めている。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Mistral AI",
-      "sourceType": "official",
-      "category": "モデル",
-      "publishedAt": "2026-11-30T12:00:18.000Z",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed",
-      "impactScore": 71,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-01T23:43:53.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/02/2000003614",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mc2tuVUhBN19oSU9nX1paeUJSOGdiVVg1R0thbjdRaDhkNDdLa1VoMnlWcU1LOVRxVzE5LTFyMm9VTi1nc3lhdE4xd2FIV0U1SWFodnY4dFhENXd2MkZR?oc=5"
+        },
+        {
+          "name": "フリーランスジョブ",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRXN2Uk9jc3pvZVNCUndIOURIdGZyTVhPZzRBcFFzVWlJcFZ6eHc5YXVPMXFJQXBVRDRLanZaUGQzUk5lNEVPc1pfSERxNU50aU92Rk1NdlFxb2NCQUpQeFUwejlFSjJuUVltVEtn?oc=5"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWThMeGk1dTF3S0o3OGFkQXdndnFpT2xYbFFfOU1LbE81WXprb3lFRUxlSXpCZDJodGJ5SEtMenV2eG9NX0JLRnRfRUo4SjkwbTdNRHViVjdNMDAtUUdPNkFvbm9lbVlZUXc?oc=5"
+        }
+      ],
       "eventUrls": [
-        "https://mistral.ai/news/mistral-multimodal-embed"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mc2tuVUhBN19oSU9nX1paeUJSOGdiVVg1R0thbjdRaDhkNDdLa1VoMnlWcU1LOVRxVzE5LTFyMm9VTi1nc3lhdE4xd2FIV0U1SWFodnY4dFhENXd2MkZR?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRXN2Uk9jc3pvZVNCUndIOURIdGZyTVhPZzRBcFFzVWlJcFZ6eHc5YXVPMXFJQXBVRDRLanZaUGQzUk5lNEVPc1pfSERxNU50aU92Rk1NdlFxb2NCQUpQeFUwejlFSjJuUVltVEtn?oc=5",
+        "https://itmedia.co.jp/news/article/2612/02/2000003614",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWWThMeGk1dTF3S0o3OGFkQXdndnFpT2xYbFFfOU1LbE81WXprb3lFRUxlSXpCZDJodGJ5SEtMenV2eG9NX0JLRnRfRUo4SjkwbTdNRHViVjdNMDAtUUdPNkFvbm9lbVlZUXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUNkbnlvaHpJLXppSGxYWEZjMGxCc2NIMHpfZlBpZk40VEN1RllJWmhoU2VQcTlXaFhNUi1fbEV6eHFraVZ1VVRyMENHNXlvVE8xQ0V4d1d5MFdvbTVLREpMQkFHSUVFZmFmanFOY3JyRHZ6c1dPaDJPY05YQ0xnaFhwOUlaQnI5NWc?oc=5"
       ],
       "eventTitles": [
-        "Introducing Mistral Multimodal Embed"
+        "AWSがAIエージェントの不正を自動で阻止する「AWS Greenlight」のプレビュー版をリリース - GIGAZINE",
+        "AWSがAIエージェントの逸脱行動を「数学的証明」で制御するツール「Greenlight」を公開 — 確率的なLLMを確定的なルールで縛れるか - フリーランスジョブ",
+        "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+        "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開 - ITmedia",
+        "AWS Greenlight: 最も複雑な業務も AI エージェントに安心して任せられる自動推論サービス - Amazon Web Services (AWS)"
       ]
     },
     {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-developers-tools-google-antigravity-varun-m",
+      "id": "hugging-face-https-huggingface-co-blog-allenai-molmoweb2",
       "rank": 10,
-      "title": "How agents are reshaping software engineering",
-      "originalTitle": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "A Blog post by Ai2 on Hugging Face",
       "points": [
-        "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+        "A Blog post by Ai2 on Hugging Face",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "Google AI",
+      "source": "Hugging Face",
       "sourceType": "official",
       "category": "開発者向け",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "impactScore": 70,
-      "impactLabel": "中",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "impactScore": 72,
+      "impactLabel": "大",
       "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"
+        "https://huggingface.co/blog/allenai/molmoweb2"
       ],
       "eventTitles": [
-        "How agents are reshaping software engineering"
+        "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
       ]
     }
   ]
