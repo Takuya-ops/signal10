@@ -1,0 +1,357 @@
+{
+  "edition": "2026-12-04T06:30:00+09:00",
+  "generatedAt": "2026-12-03T21:06:17.240Z",
+  "periodStart": "2026-12-01T09:06:17.240Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 41,
+  "freshSources": 35,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 9,
+  "candidateCount": 1268,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "openai-https-openai-com-business-customer-stories-intuit",
+      "rank": 1,
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "points": [
+        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "impactScore": 93,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5",
+        "https://openai.com/business/customer-stories/intuit"
+      ],
+      "eventTitles": [
+        "インテュイットとOpenAI、AIセキュリティツール「NightFalcon」を公開しオープンソース化 - BigGo ファイナンス",
+        "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-12-google-reveals-gemini-4-live-and-gemini-4-live-tran",
+      "rank": 2,
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate a",
+      "points": [
+        "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade.",
+        "The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, incl",
+        "According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-02T19:21:36.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+      "impactScore": 90,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOExlOEJwMmlwUTBuR0tWQWh3SmNJWGVXamloanN1TngtejFIRU5Pek5DXzZKNU41bHJvd2JxbmRjVjEzdElUbHpYWUNiNGt5RlpGQkZaSmtzVGpNWElXNVZXeHlYSVU1ZEVN?oc=5"
+        },
+        {
+          "name": "窓の杜",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVUJSaWl4UDRhVFlMWlBtTjRkZVE0OTJ5ajB3bTZITmMtQ08tazdZN1JxYndCSnFZVlBWdTFyRHJFQl9Edm5hdEM5bnRONV9NWEMxRWItRFRvb1VNRFRZX1pRSVNETnd5?oc=5"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOExlOEJwMmlwUTBuR0tWQWh3SmNJWGVXamloanN1TngtejFIRU5Pek5DXzZKNU41bHJvd2JxbmRjVjEzdElUbHpYWUNiNGt5RlpGQkZaSmtzVGpNWElXNVZXeHlYSVU1ZEVN?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVUJSaWl4UDRhVFlMWlBtTjRkZVE0OTJ5ajB3bTZITmMtQ08tazdZN1JxYndCSnFZVlBWdTFyRHJFQl9Edm5hdEM5bnRONV9NWEMxRWItRFRvb1VNRFRZX1pRSVNETnd5?oc=5",
+        "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
+        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+      ],
+      "eventTitles": [
+        "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える - GIGAZINE",
+        "Google、リアルタイム音声モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表 - 窓の杜",
+        "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+        "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-pymnts-com-3813dd059b617957fa61",
+      "rank": 3,
+      "title": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks - PYMNTS.com",
+      "originalTitle": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks - PYMNTS.com",
+      "summary": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks PYMNTS.com",
+      "points": [
+        "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks PYMNTS.com",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "PYMNTS.com",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-03T20:39:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFo0aHJSQzhOOVlPdHgtaDVoZjVsQkhCVi1PWlpKbkwybGtubnRMQUZRTnczR29FUmRLM2JEOFRQWHcwSi1obXdDN2F5MkxTQ25BVFdKTTVrM2ctdmJmWVJqTXdSS3FkRDJ5T09IRUdSNXdNVFFqTm5pMHRja19KYWstM0w3U2RBVGdfU01nRmNYS1kwX3hwT0h0RWxPMy1TbEZCVnhReEVqYlV6eWF2WTlNYnpKMHBIZVFDaFdyVFJmbHJrN3l5MkFXRQ?oc=5",
+      "impactScore": 85,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTVhVVZ4UUFiQ2VuN3JRN1NsMmJJdmxWSDFjXy1HS3hFQjdJXzdiWVczVGhVQ0RUOFM2SW85N3d6cGxYRG5Dd2tXYTgtVTZYLTNoLVU4dDVUWEhLVEw1ZTRqdFBmNjRTU1hiRHBSTHBVMW1OWnIxaGZjTXRDSXhrZ1p1UjBiNWQ1bFFObEVzU1k?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZmx5Z3Q1U3pqaEFPQ2gyZWtpWnB1d3A0aUhFNDdjZUVVZkxSV014MjFKRlYwdDhxMFIweks0VGRRNlg4NmNTcmJfeEtSV2tRcDhFQk1lamhGdFVLR0NXM3BTX2V3Y3l4SWJROWFvXzNvMWIyS2c?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFo0aHJSQzhOOVlPdHgtaDVoZjVsQkhCVi1PWlpKbkwybGtubnRMQUZRTnczR29FUmRLM2JEOFRQWHcwSi1obXdDN2F5MkxTQ25BVFdKTTVrM2ctdmJmWVJqTXdSS3FkRDJ5T09IRUdSNXdNVFFqTm5pMHRja19KYWstM0w3U2RBVGdfU01nRmNYS1kwX3hwT0h0RWxPMy1TbEZCVnhReEVqYlV6eWF2WTlNYnpKMHBIZVFDaFdyVFJmbHJrN3l5MkFXRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTVhVVZ4UUFiQ2VuN3JRN1NsMmJJdmxWSDFjXy1HS3hFQjdJXzdiWVczVGhVQ0RUOFM2SW85N3d6cGxYRG5Dd2tXYTgtVTZYLTNoLVU4dDVUWEhLVEw1ZTRqdFBmNjRTU1hiRHBSTHBVMW1OWnIxaGZjTXRDSXhrZ1p1UjBiNWQ1bFFObEVzU1k?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZmx5Z3Q1U3pqaEFPQ2gyZWtpWnB1d3A0aUhFNDdjZUVVZkxSV014MjFKRlYwdDhxMFIweks0VGRRNlg4NmNTcmJfeEtSV2tRcDhFQk1lamhGdFVLR0NXM3BTX2V3Y3l4SWJROWFvXzNvMWIyS2c?oc=5"
+      ],
+      "eventTitles": [
+        "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks - PYMNTS.com",
+        "DeepSeek Requires Safety Margin for Frontier Open-Weight Releases - Unite.AI",
+        "DeepSeek Sets First Open-Source Threshold: High-Risk Capabilities Approaching Global Frontier Will No Longer Be Released Publicly - BigGo Finance"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-wsj-8cb21b9a4127b55b88f7",
+      "rank": 4,
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+      "originalTitle": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+      "summary": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks WSJ",
+      "points": [
+        "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks WSJ",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "WSJ",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-03T17:24:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
+      "impactScore": 83,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNnlqYUo5Y3l6YTNyR3ViRVZvWnFWM0VfQzdmaWlaaDdMdHl1ZENJRnpUTmJGc2Eta01BZTJTRHBVWklHYXhVT3d6MnJpb1FkMHZrbDZxc0F1b3JhYmZhZlRFZEtkVHJ6ZFVKczVoMnlrcW1ibGc?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNnlqYUo5Y3l6YTNyR3ViRVZvWnFWM0VfQzdmaWlaaDdMdHl1ZENJRnpUTmJGc2Eta01BZTJTRHBVWklHYXhVT3d6MnJpb1FkMHZrbDZxc0F1b3JhYmZhZlRFZEtkVHJ6ZFVKczVoMnlrcW1ibGc?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5"
+      ],
+      "eventTitles": [
+        "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+        "DeepSeek Curbs Open Downloads of Its Most Powerful AI Models - BigGo Finance",
+        "DeepSeek May Limit Open-Source Releases Citing Safety Issues - Bloomberg"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-43610",
+      "rank": 5,
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "originalTitle": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus ",
+      "points": [
+        "Google is releasing MedGemma 2, an open AI model for healthcare.",
+        "Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query.",
+        "Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-03T19:21:05.000Z",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+      "impactScore": 82,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+        }
+      ],
+      "eventUrls": [
+        "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+      ],
+      "eventTitles": [
+        "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "Introducing MedGemma 2: Our most capable open model for health AI developers"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-developers-tools-gemini-api-mid-conversatio",
+      "rank": 6,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "points": [
+        "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      ],
+      "eventTitles": [
+        "Introducing mid-conversation instructions in the Gemini API"
+      ]
+    },
+    {
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100367",
+      "rank": 7,
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-cert",
+      "points": [
+        "The last few technology waves were digital.",
+        "The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for",
+        "“We have to actually build physical things inside the physical world to power it,” Lebaredian said."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+      ],
+      "eventTitles": [
+        "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-43593",
+      "rank": 8,
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "originalTitle": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration tim",
+      "points": [
+        "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pu",
+        "Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something.",
+        "Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-03T14:21:39.000Z",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges",
+      "impactScore": 74,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges"
+      ],
+      "eventTitles": [
+        "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-43598",
+      "rank": 9,
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "originalTitle": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language mo",
+      "points": [
+        "Mistral AI is applying the transformer architecture to vehicle physics.",
+        "Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours.",
+        "Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-03T14:00:08.000Z",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics"
+      ],
+      "eventTitles": [
+        "Mistral AI applies language model architecture to vehicle crash physics"
+      ]
+    },
+    {
+      "id": "mistral-https-mistral-ai-news-mistral-crash-dynamics-",
+      "rank": 10,
+      "title": "Introducing Mistral Crash Dynamics.",
+      "originalTitle": "Introducing Mistral Crash Dynamics.",
+      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "points": [
+        "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Mistral AI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-03T12:00:09.000Z",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://mistral.ai/news/mistral-crash-dynamics"
+      ],
+      "eventTitles": [
+        "Introducing Mistral Crash Dynamics."
+      ]
+    }
+  ]
+}
