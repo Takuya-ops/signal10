@@ -1,487 +1,337 @@
 {
-  "edition": "2026-12-04T06:30:00+09:00",
-  "generatedAt": "2026-12-04T10:45:32.172Z",
-  "periodStart": "2026-12-01T22:45:32.172Z",
+  "edition": "2026-12-05T06:30:00+09:00",
+  "generatedAt": "2026-12-05T02:59:33.189Z",
+  "periodStart": "2026-12-02T14:59:33.189Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 40,
-  "freshSources": 34,
+  "successfulSources": 41,
+  "freshSources": 35,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 9,
-  "candidateCount": 1728,
+  "candidateCount": 1720,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-04-2000003731",
+      "id": "the-decoder-https-the-decoder-com-p-43626",
       "rank": 1,
-      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "originalTitle": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "originalTitle": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but pa",
       "points": [
-        "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+        "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects.",
+        "One, an industry-funded chipmaker, expects its first designs by 2028.",
+        "Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035."
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "ITmedia AI+",
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "The Decoder",
       "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-04T07:36:58.000Z",
-      "url": "https://itmedia.co.jp/aiplus/article/2612/04/2000003731",
-      "impactScore": 96,
-      "impactLabel": "特大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5FcTR1aW54TGpjanVLTXdZdjhQQW55M1UtLTVkQVN3TnZyUTdXc2J2czFvNmxHVEExYW1uSGN4ekZMVFA4MGV3ejBGZmxIUVpvVUFGLTRfemtEVloxaFZMUTNNdFJRSjdWejZQMkpuLXdsVFc5LTgwSzAyQ2g5a1dsV00wNXJXN1BtV2lSTlBjWFJBemc?oc=5"
-        },
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnRNbGdHc0N1SUEySzBBNmQ1TjY1WDI0bllBUGxEZUEzR1RxRE1wakZxYUlyNG9qVUF3WXZjVHBYOTNsMmF6bDhxVl9oNXJCQmp4YXhXYnNwNDNXcUtzZE1oRE9GcldIZTJiT3VHTjY0emgtOVFCYzFLMHU5blp1LWx0VF9UOUtDRlVEMXlfb29LUHFs?oc=5"
-        },
-        {
-          "name": "Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zXzVoWUg0NEMxODZBeEtjSVB5ajkyZkJqTkdxeVR2emViRVBNNkZFeWRZcjVKVWxTUFFDYjhUNWtualV4TU83bDZXbHpNVVNHUEo0TzJ1TzNWSkxBZklneUtRSWxwdXNsMm9EZ0Nn?oc=5"
-        }
-      ],
+      "category": "ビジネス",
+      "publishedAt": "2026-12-04T17:01:32.000Z",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5FcTR1aW54TGpjanVLTXdZdjhQQW55M1UtLTVkQVN3TnZyUTdXc2J2czFvNmxHVEExYW1uSGN4ekZMVFA4MGV3ejBGZmxIUVpvVUFGLTRfemtEVloxaFZMUTNNdFJRSjdWejZQMkpuLXdsVFc5LTgwSzAyQ2g5a1dsV00wNXJXN1BtV2lSTlBjWFJBemc?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTnRNbGdHc0N1SUEySzBBNmQ1TjY1WDI0bllBUGxEZUEzR1RxRE1wakZxYUlyNG9qVUF3WXZjVHBYOTNsMmF6bDhxVl9oNXJCQmp4YXhXYnNwNDNXcUtzZE1oRE9GcldIZTJiT3VHTjY0emgtOVFCYzFLMHU5blp1LWx0VF9UOUtDRlVEMXlfb29LUHFs?oc=5",
-        "https://itmedia.co.jp/aiplus/article/2612/04/2000003731",
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zXzVoWUg0NEMxODZBeEtjSVB5ajkyZkJqTkdxeVR2emViRVBNNkZFeWRZcjVKVWxTUFFDYjhUNWtualV4TU83bDZXbHpNVVNHUEo0TzJ1TzNWSkxBZklneUtRSWxwdXNsMm9EZ0Nn?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdzVKWFd1T2JvekxUeUJUTDk1WjNwaE91NHZyRHZTalNjdko4cUU2OFNPakkxTkVhbHg4TG1aUG56VUMzamFoVmZrT3RsTDdJak9HbHVTc0NDbmdFR2E1Q2M3cUYxM2NEWHo5Q2Qydi16QjhBTE9xbWdxU2RVWnpfb0dRNFJZTWV6UkdYekp4dl8?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVW4xTkNqdmI0OGtrMkJ0cHhTaHZKQWpYalpPOFBuWW5HN3dUUnVycDdfWll4QmNfYXB6cUlsV2s2SDMtb0V4RloyRmh3NHJHQ0NscF9wa2xDbWVERkpKMVpsVlY?oc=5"
+        "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china"
       ],
       "eventTitles": [
-        "Alibaba open-sources Qwen4-35B-A3B, a mid-size multimodal model - news.lavx.hu",
-        "Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac - MLQ.ai",
-        "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-        "Qwen4-35B-A3B benchmarks, pricing and specs: How it compares - Kingy AI",
-        "Qwen4-35B-A3B-FP8: Open Weights, 1M Context, Apache 2.0 - explainx.ai",
-        "DR-Tulu2-4B vs Qwen 3.8: Rent the 27B or Run the 4B - OrcaRouter"
+        "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China"
       ]
     },
     {
-      "id": "google-news-asia-models-technology-org-d6576504cde231d13ab0",
+      "id": "anthropic-sitemap-https-anthropic-com-research-team-economics",
       "rank": 2,
-      "title": "DeepSeek Sets Limits on Open-Weight AI Releases - Technology Org",
-      "originalTitle": "DeepSeek Sets Limits on Open-Weight AI Releases - Technology Org",
-      "summary": "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org",
+      "title": "Economics",
+      "originalTitle": "Economics",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
       "points": [
-        "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Technology Org",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-04T09:15:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
-      "impactScore": 88,
-      "impactLabel": "特大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "The Information",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ?oc=5"
-        },
-        {
-          "name": "The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEZoT1NYMV91RVRKdGdZLUtSZnpUOTJWUm5zNWgtRmxEbXA5TzRpNWVMQVZNOWlFRXNvS0xzUDZ3RmdidFFNM1VsdGlTRXI2YzdaYzJDZHpNZ1ZqZUhMOEttTDBjNnRTUER5OWw1TGNzZTVIbTNjNjBCTHMyREpxNlFDS2RIUHl2SHhSSmZHRQ?oc=5"
-        },
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcG5RZnU4anRJOUY4UEhXMGJPZGxUXzk4ak56OHcyM3c0QTJPZXQyYUU0dUFOeTZpbUFUTkdqMTZYZ1gwLUhBdmc2OFRhZXliQmEwRFh3czdWLVhwS1pLTGwwZXFVNi1TckhWdWFRUVpLamV6ZXlybXJnUzlSNXc2a1R0akhTSHFZOHdFc2tFMnJSY1VXNTRmTllORE1GWjZhYXM1ZHFLTzZuTWZJaWx4eHpXUWlhdmItcVEwejdkVGRqVXJ4X2JkNDhhcm5wMjhHYXhnLWh5NFfSAdgBQVVfeXFMTnBuUWZ1OGp0STlGOFBIVzBiT2RsVF85OGpOejh3MjN3NEEyT2V0MmFFNHVBTnk2aW1BVE5HajE2WGdYMC1IQXZnNjhUYWV5YkJhMERYd3M3Vi1YcEtaS0xsMGVxVTYtU3JIVnVhUVFaS2plemV5cm1yZ1M5UjV3NmtUdGpIU0hxWTh3RXNrRTJyUmNVVzU0Zk5ZTkRNRlo2YWFzNWRxS082bk1mSWlseHh6V1FpYXZiLXFRMHo3ZFRkalVyeF9iZDQ4YXJucDI4R2F4Zy1oeTRX?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEZoT1NYMV91RVRKdGdZLUtSZnpUOTJWUm5zNWgtRmxEbXA5TzRpNWVMQVZNOWlFRXNvS0xzUDZ3RmdidFFNM1VsdGlTRXI2YzdaYzJDZHpNZ1ZqZUhMOEttTDBjNnRTUER5OWw1TGNzZTVIbTNjNjBCTHMyREpxNlFDS2RIUHl2SHhSSmZHRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcG5RZnU4anRJOUY4UEhXMGJPZGxUXzk4ak56OHcyM3c0QTJPZXQyYUU0dUFOeTZpbUFUTkdqMTZYZ1gwLUhBdmc2OFRhZXliQmEwRFh3czdWLVhwS1pLTGwwZXFVNi1TckhWdWFRUVpLamV6ZXlybXJnUzlSNXc2a1R0akhTSHFZOHdFc2tFMnJSY1VXNTRmTllORE1GWjZhYXM1ZHFLTzZuTWZJaWx4eHpXUWlhdmItcVEwejdkVGRqVXJ4X2JkNDhhcm5wMjhHYXhnLWh5NFfSAdgBQVVfeXFMTnBuUWZ1OGp0STlGOFBIVzBiT2RsVF85OGpOejh3MjN3NEEyT2V0MmFFNHVBTnk2aW1BVE5HajE2WGdYMC1IQXZnNjhUYWV5YkJhMERYd3M3Vi1YcEtaS0xsMGVxVTYtU3JIVnVhUVFaS2plemV5cm1yZ1M5UjV3NmtUdGpIU0hxWTh3RXNrRTJyUmNVVzU0Zk5ZTkRNRlo2YWFzNWRxS082bk1mSWlseHh6V1FpYXZiLXFRMHo3ZFRkalVyeF9iZDQ4YXJucDI4R2F4Zy1oeTRX?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzBUbmxhNUtuVGktOXdqRXJmckFSSnRHd2RtTk9ockxJSDRkSkltUTFxQ1JOSmdXYzdfYUxfNVpRVHdyMGR2eFkxMHIzVE9adGxjMFhqNEJWcDBUcmVScDZ6amR4Rkp0c19xLVNlbmR6MWZKQjJtVTZwSTVOZEVyeF81TWUyem1hVHFPa3N4VmhRZw?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFo0aHJSQzhOOVlPdHgtaDVoZjVsQkhCVi1PWlpKbkwybGtubnRMQUZRTnczR29FUmRLM2JEOFRQWHcwSi1obXdDN2F5MkxTQ25BVFdKTTVrM2ctdmJmWVJqTXdSS3FkRDJ5T09IRUdSNXdNVFFqTm5pMHRja19KYWstM0w3U2RBVGdfU01nRmNYS1kwX3hwT0h0RWxPMy1TbEZCVnhReEVqYlV6eWF2WTlNYnpKMHBIZVFDaFdyVFJmbHJrN3l5MkFXRQ?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTVhVVZ4UUFiQ2VuN3JRN1NsMmJJdmxWSDFjXy1HS3hFQjdJXzdiWVczVGhVQ0RUOFM2SW85N3d6cGxYRG5Dd2tXYTgtVTZYLTNoLVU4dDVUWEhLVEw1ZTRqdFBmNjRTU1hiRHBSTHBVMW1OWnIxaGZjTXRDSXhrZ1p1UjBiNWQ1bFFObEVzU1k?oc=5"
-      ],
-      "eventTitles": [
-        "DeepSeek Sets Limits on Open-Weight AI Releases - Technology Org",
-        "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases - The Information",
-        "DeepSeek Sets Safety Bar for Open-Weight AI Releases - The Defiant",
-        "China's DeepSeek Sets Limits On Open-Source Models As Global AI Safety Fears Mount - NDTV",
-        "DeepSeek May Limit Open-Weight AI Releases - Briefs Finance",
-        "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks - PYMNTS.com",
-        "DeepSeek Requires Safety Margin for Frontier Open-Weight Releases - Unite.AI"
-      ]
-    },
-    {
-      "id": "openai-https-openai-com-business-customer-stories-intuit",
-      "rank": 3,
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "points": [
-        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "OpenAI",
+      "source": "Anthropic",
       "sourceType": "official",
       "category": "安全性",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "impactScore": 87,
-      "impactLabel": "特大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5",
-        "https://openai.com/business/customer-stories/intuit"
-      ],
-      "eventTitles": [
-        "インテュイットとOpenAI、AIセキュリティツール「NightFalcon」を公開しオープンソース化 - BigGo ファイナンス",
-        "Intuit and OpenAI build NightFalcon to secure complex workflows"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-36--CBMiU0FVX3lxTFBFcmhxeHYwMWxSb2ZHYm15RTlMVlBzOVJBN1FVd1NSOGoxZ0Q0QVRSdC1C",
-      "rank": 4,
-      "title": "DeepSeek's Rewriting Rules: Why Not All AI Models Are Suitable for Open-Source Deployment - 36氪",
-      "originalTitle": "DeepSeek's Rewriting Rules: Why Not All AI Models Are Suitable for Open-Source Deployment - 36氪",
-      "summary": "DeepSeek's Rewriting Rules: Why Not All AI Models Are Suitable for Open-Source Deployment 36氪",
-      "points": [
-        "DeepSeek's Rewriting Rules: Why Not All AI Models Are Suitable for Open-Source Deployment 36氪",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "36氪",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-04T00:23:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFcmhxeHYwMWxSb2ZHYm15RTlMVlBzOVJBN1FVd1NSOGoxZ0Q0QVRSdC1CQnFvVF9jZ2Y4cEpFWUo3eV9vdFA1M3AzNVhrRkdYUEhB?oc=5",
-      "impactScore": 85,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZmx5Z3Q1U3pqaEFPQ2gyZWtpWnB1d3A0aUhFNDdjZUVVZkxSV014MjFKRlYwdDhxMFIweks0VGRRNlg4NmNTcmJfeEtSV2tRcDhFQk1lamhGdFVLR0NXM3BTX2V3Y3l4SWJROWFvXzNvMWIyS2c?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFcmhxeHYwMWxSb2ZHYm15RTlMVlBzOVJBN1FVd1NSOGoxZ0Q0QVRSdC1CQnFvVF9jZ2Y4cEpFWUo3eV9vdFA1M3AzNVhrRkdYUEhB?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkNZVXlUaEdHel8zVXAtdTNrV21JOFAzdUZNa3h0MWFGS2VXeS1IZ1pFSGF2Y1dIZDEyYThkcERkLXNLcTFXbUJqRDJpS1VMV0xRYkp6WUpKZDlOYjFIS2pCV3E4aDA1cEVORnp3alJ1M3g1QUtSN0w2LVgyOTBYQkRwU2R5d2Q0ZWtnY1F2MlFKUVFZdnNKNGxxZmk2VjlGbW1IT1dwbDA4eWpPUGhKYg?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZmx5Z3Q1U3pqaEFPQ2gyZWtpWnB1d3A0aUhFNDdjZUVVZkxSV014MjFKRlYwdDhxMFIweks0VGRRNlg4NmNTcmJfeEtSV2tRcDhFQk1lamhGdFVLR0NXM3BTX2V3Y3l4SWJROWFvXzNvMWIyS2c?oc=5"
-      ],
-      "eventTitles": [
-        "DeepSeek's Rewriting Rules: Why Not All AI Models Are Suitable for Open-Source Deployment - 36氪",
-        "DeepSeek May Limit Open-Source Releases Citing Safety Issues - Bloomberg.com",
-        "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
-        "DeepSeek Sets First Open-Source Threshold: High-Risk Capabilities Approaching Global Frontier Will No Longer Be Released Publicly - BigGo Finance"
-      ]
-    },
-    {
-      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-12-google-reveals-gemini-4-live-and-gemini-4-live-tran",
-      "rank": 5,
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "summary": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate a",
-      "points": [
-        "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade.",
-        "The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and Gemini 3.5 Live Translate across the Google AI ecosystem, incl",
-        "According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Ars Technica",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-02T19:21:36.000Z",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
-      "impactScore": 84,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "GIGAZINE",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOExlOEJwMmlwUTBuR0tWQWh3SmNJWGVXamloanN1TngtejFIRU5Pek5DXzZKNU41bHJvd2JxbmRjVjEzdElUbHpYWUNiNGt5RlpGQkZaSmtzVGpNWElXNVZXeHlYSVU1ZEVN?oc=5"
-        },
-        {
-          "name": "窓の杜",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVUJSaWl4UDRhVFlMWlBtTjRkZVE0OTJ5ajB3bTZITmMtQ08tazdZN1JxYndCSnFZVlBWdTFyRHJFQl9Edm5hdEM5bnRONV9NWEMxRWItRFRvb1VNRFRZX1pRSVNETnd5?oc=5"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zOExlOEJwMmlwUTBuR0tWQWh3SmNJWGVXamloanN1TngtejFIRU5Pek5DXzZKNU41bHJvd2JxbmRjVjEzdElUbHpYWUNiNGt5RlpGQkZaSmtzVGpNWElXNVZXeHlYSVU1ZEVN?oc=5",
-        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVUJSaWl4UDRhVFlMWlBtTjRkZVE0OTJ5ajB3bTZITmMtQ08tazdZN1JxYndCSnFZVlBWdTFyRHJFQl9Edm5hdEM5bnRONV9NWEMxRWItRFRvb1VNRFRZX1pRSVNETnd5?oc=5",
-        "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
-        "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
-      ],
-      "eventTitles": [
-        "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える - GIGAZINE",
-        "Google、リアルタイム音声モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表 - 窓の杜",
-        "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-        "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
-      ]
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-p-43630",
-      "rank": 6,
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "originalTitle": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion par",
-      "points": [
-        "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion paramete",
-        "According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B.",
-        "The weights run locally on Ollama, vLLM, and SGLang."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-04T10:17:36.000Z",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-      "impactScore": 82,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5"
-      ],
-      "eventTitles": [
-        "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-        "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor - The Decoder"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-crypto-briefing-9b5c397c1fafb96dcb80",
-      "rank": 7,
-      "title": "Mistral AI launches Crashtral, a physics AI model for car crash simulation - Crypto Briefing",
-      "originalTitle": "Mistral AI launches Crashtral, a physics AI model for car crash simulation - Crypto Briefing",
-      "summary": "Mistral AI launches Crashtral, a physics AI model for car crash simulation Crypto Briefing",
-      "points": [
-        "Mistral AI launches Crashtral, a physics AI model for car crash simulation Crypto Briefing",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Crypto Briefing",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-03T14:05:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1EzZkFMVGtDVUM5ZGZ5aWtPbGFBNUcwQUFPSVJQSUU5ZEZ2QzVNY0dtem5kVzhxSk55dWN2cmgwMVN5VkFqMllhbXZ6R0kzZzlGVDRia1lCY1BjZWQzbjdoTEN2OFVFZHEzRXg2ZFJSQjNpUTRZOGFkak1pdw?oc=5",
-      "impactScore": 80,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "CNET Japan",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrS0pUN1Q1Q3ZFaVNmSTRWdWh1UGU3YV9HSHQ2b2tYZ2xtV2NWSjFVem93LXlSQTlsaDktOENtbHFldkZMa0ZLcWh6WlpJQ2pKVnc?oc=5"
-        },
-        {
-          "name": "au Webポータル",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QQXg2WlJuSjhHMjJVb3FTZVBaLUFhbDVkMGlLZC1DZVVKTFdmSnE2eUc2SDFRUnEwZkVKbW1FUFhZZ1FSTkRjV3VjRnpHLUlxZGZGU3ZaSDRHeVdfYUd4bHA2d1ZKS0xyemEyTVR3?oc=5"
-        },
-        {
-          "name": "디지털투데이",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0NzVFJzbHkzSVBQa1B2TnBEMlN6YktyOWVZbGExNHpPTTZYMDBFX0R4NWNPWDd0S3I4Y2J5dDktemRPWmh6MDZnR0xvX3hubHA1U09leS1nQlN5NTRqelVGMVNscFdnRzNjajRhRl9jSXVMYXdBSDNmN2tGbUphaERJUUxlb0hRMk5yZTNWaEt3NVdzbXZ0M2lnOTlicDlLakZGcEw2azJ4VkgyYlhmdnlBby14ODEx?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrS0pUN1Q1Q3ZFaVNmSTRWdWh1UGU3YV9HSHQ2b2tYZ2xtV2NWSjFVem93LXlSQTlsaDktOENtbHFldkZMa0ZLcWh6WlpJQ2pKVnc?oc=5",
-        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QQXg2WlJuSjhHMjJVb3FTZVBaLUFhbDVkMGlLZC1DZVVKTFdmSnE2eUc2SDFRUnEwZkVKbW1FUFhZZ1FSTkRjV3VjRnpHLUlxZGZGU3ZaSDRHeVdfYUd4bHA2d1ZKS0xyemEyTVR3?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0NzVFJzbHkzSVBQa1B2TnBEMlN6YktyOWVZbGExNHpPTTZYMDBFX0R4NWNPWDd0S3I4Y2J5dDktemRPWmh6MDZnR0xvX3hubHA1U09leS1nQlN5NTRqelVGMVNscFdnRzNjajRhRl9jSXVMYXdBSDNmN2tGbUphaERJUUxlb0hRMk5yZTNWaEt3NVdzbXZ0M2lnOTlicDlLakZGcEw2azJ4VkgyYlhmdnlBby14ODEx?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEtMWHV3QU90VVpuamszckdIdy05U0k1eEpXSlVpWm04Yk9JN0xIU1ZheGQ4VEN1ZjcycmVJS0NUd0sydUJjeEpYMk52cTA0dXIwOU1VN3hVWlF5ZFpXQ1FzN2hUU3lZdzFpNUNEcTlJZ1M3c255MDd1OUVrT1FYU2Q1eTlndTNKb1dMcFJsVDJ1MTdJ?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1EzZkFMVGtDVUM5ZGZ5aWtPbGFBNUcwQUFPSVJQSUU5ZEZ2QzVNY0dtem5kVzhxSk55dWN2cmgwMVN5VkFqMllhbXZ6R0kzZzlGVDRia1lCY1BjZWQzbjdoTEN2OFVFZHEzRXg2ZFJSQjNpUTRZOGFkak1pdw?oc=5"
-      ],
-      "eventTitles": [
-        "仏Mistral、自動車の衝突を数秒でシミュレーションする新AI「Crashtral」発表 - CNET Japan",
-        "仏Mistral、自動車の衝突を数秒でシミュレーションする新AI「Crashtral」発表 - au Webポータル",
-        "Mistral、衝突予測AI「Crashtral」公開 自動車開発向けに提供 - 디지털투데이",
-        "Mistral AI、車両全体の衝突シミュレーション向け「Crashtral」を発表 - Unite.AI",
-        "Mistral AI launches Crashtral, a physics AI model for car crash simulation - Crypto Briefing"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-marketscreener-com-76e202f34c0c63b20019",
-      "rank": 8,
-      "title": "ECARX Adds Tencent, Alibaba, Baidu AI Agents to Flyme - marketscreener.com",
-      "originalTitle": "ECARX Adds Tencent, Alibaba, Baidu AI Agents to Flyme - marketscreener.com",
-      "summary": "ECARX Adds Tencent, Alibaba, Baidu AI Agents to Flyme marketscreener.com",
-      "points": [
-        "ECARX Adds Tencent, Alibaba, Baidu AI Agents to Flyme marketscreener.com",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "marketscreener.com",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-04T09:26:49.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlFIWXlickhIblo3ZlFQYVpXOGlNODZvakZBYTA2b2d1MXo5S3h2a1c4c09rTXc2NjNzYW5RNDFHLU55amh0TGFJeHV6cUwtclUzUTFSMjdwWDBiR3JhdTMyS0czcGJZZS1MaFBXWXpIc3R2ZU1JSWtINkU3eV9lV0s3VXFZUTRUNXRicUhacjh2enBGZGlRNktZT2xjZE85QWJGUTk3QQ?oc=5",
-      "impactScore": 76,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "digitimes",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlRrNGh6S3F6b25xenBveXpnbG8tS2FpQXlRTkxVdktJUWxicU9vWmNvS3ZscDl0NXNHRVY1MkZKR09XSjRSaU56T2xIV29kVHN3YkNDN3FGdkJ5dHAzTkM3MWlXcGZyRDhlTUdtcnl1VGpwdVlITkRQMXRyRjJGdlZsTVozM0NTVGNsRzF6cDVJcEcwM2c?oc=5"
-        },
-        {
-          "name": "TechNode",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXR5T2F3NUNSNzhsWFJBQXVaM1RJa1hVQVloUFp4UlFtMW9NVmVxQVFTeGM4U05NNmNtNXgxSG5PUnBfQm5hMzU1aEZzWHpFS01IcVhIRW1oeDZKa19QYTViVzZObHJzOVY3Z3A4WE1JbU1zU3RvaTdfcXpBeTZ1QWU5bGNDb1FYcmppVXFZXzdfeEdvcFNmOVFBUlY3WmhxdEphTHJuemNnYjRUN19OekxJTmZaeGJq?oc=5"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50WUxWYkxLMllZNG5XSkdiYW9mbXZjU3V4b3R0MjFWbzZfVEZqNUFUT1VmWUp1T1ZKWjJSaGttbkJJOGlmMW5TblA0eXNXR3I3a3ZHWVhjZ2pwUERvcWNXVzRVblRSM2ZLOE1UNEh0ODNOQ0dBbUE?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlFIWXlickhIblo3ZlFQYVpXOGlNODZvakZBYTA2b2d1MXo5S3h2a1c4c09rTXc2NjNzYW5RNDFHLU55amh0TGFJeHV6cUwtclUzUTFSMjdwWDBiR3JhdTMyS0czcGJZZS1MaFBXWXpIc3R2ZU1JSWtINkU3eV9lV0s3VXFZUTRUNXRicUhacjh2enBGZGlRNktZT2xjZE85QWJGUTk3QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNlRrNGh6S3F6b25xenBveXpnbG8tS2FpQXlRTkxVdktJUWxicU9vWmNvS3ZscDl0NXNHRVY1MkZKR09XSjRSaU56T2xIV29kVHN3YkNDN3FGdkJ5dHAzTkM3MWlXcGZyRDhlTUdtcnl1VGpwdVlITkRQMXRyRjJGdlZsTVozM0NTVGNsRzF6cDVJcEcwM2c?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXR5T2F3NUNSNzhsWFJBQXVaM1RJa1hVQVloUFp4UlFtMW9NVmVxQVFTeGM4U05NNmNtNXgxSG5PUnBfQm5hMzU1aEZzWHpFS01IcVhIRW1oeDZKa19QYTViVzZObHJzOVY3Z3A4WE1JbU1zU3RvaTdfcXpBeTZ1QWU5bGNDb1FYcmppVXFZXzdfeEdvcFNmOVFBUlY3WmhxdEphTHJuemNnYjRUN19OekxJTmZaeGJq?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE50WUxWYkxLMllZNG5XSkdiYW9mbXZjU3V4b3R0MjFWbzZfVEZqNUFUT1VmWUp1T1ZKWjJSaGttbkJJOGlmMW5TblA0eXNXR3I3a3ZHWVhjZ2pwUERvcWNXVzRVblRSM2ZLOE1UNEh0ODNOQ0dBbUE?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE5oRFJjaWtjbVk2ekNBOW5uUTB3dnluSU04WmZoQi05TkhsLUF4SmhUVEJiOHVYR1I0RGl1aGJYSTZYRC1TeG1mRU10cXVHTlNaeGlyRHppMGpLMkpvQ1RKUzNoRFU1aFllcDAxZWszN25kWHNhaGtlaVR4TkdIcERKQ3NoUHhZbjA4ZEVCR2R2UE5YaGh6SFIxei13YTJEQVRlYTMwTVdUTGlyd3JZ?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zN0VaM2ZlbkpMU0ZVRDJTUFlvcm5JcHRKSmU0bi1yS0kzTklNYXg1Q3k3dGc0aTJFdWk0dEhwd3ZNR09yWmFheWlRUk5wTDdSb0NYbUU1cy12dUZjWFExZVFKNmJWMDAxWEh3Q0tkWXhfTnRaNXc?oc=5",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVlRSDFpanBwdnpuQXl1RWJqUTg0ZWJnS2h5bzNmdW9JYmNSb1hDaGN0aXRaQXd0ajdjU0x3a2ZZN2RINkVBblVtalV6ZTVMRzlEbm8zVDdZYnZtVkludEh3LVFJTnpCR0pmVWFKSDZTYjZyX29PcmVJSHVZd09OS1ZnaFRxb0VqOXVoQ1ZmSGoyUkE4VktrMUxtX3pDYVM3QjgwZ1cyNF9yalRvLU9GSDF6a1EzRGJDbFRjY0ZUc0p0b1NQb0lN?oc=5",
-        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMXY5VThTV2pkY3F1aktoSzBPVW9TalZCcE5rVnVFbjIwemZmUndFd1RsRkFDQ3gtWXpFY0VDVjc2QTE4RnI2ekFoMGI1amR3bUVudURmM2EyZm9LN29kdGI5ODFFc0dVanlVaW9pUmFqWUZmcHJHbExOaTEzcFQ4LTBLZW1PSGVyZUZnczVPYnRaUTdCeGxvUmhaZE94cjZlaVQweGpTUmgydFhkenp4REYtQkEzZHgxZ1UxdjYwNFJnenVtRUh3aV9oXzVmNVNtUm95dUQ1SjF1azRnREVTY3NmMmpoTTBVOVYwSdIB8gFBVV95cUxQenFiN0d1ZXZuUlgwNDF5YldFVWZVTW95SHB0VDBxcHJWLVR3WThVWWl1Nk5jRlZHZUc3dER1cUVhV0x4b09sNFNaNGVGQldBTUVuVlY4UUY1bXc0c0toZWlGUGg1RERxZDJfYnJiUlFWWXVJdlVtZm8tTGE4N0xtN1VnVWRHNmdMMENsTEd5MHIwY2l4bkZCVGd3VVBBZDcyYkptakZBLTB6LXhWOTVITmhzVnV2d0w3dWpuUEl2SWFFYllya2c1V3pYNWpDZy1INE9XLXhvczM5YzB6dUstY3BzUC1zMEpUOUNqSGtxeTVnQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX051MU5vM0MyRDQyaWc3bmhMTV9wZ3RMNHR2OFBFRWZPbkZYb2dqdHhMOEMyc0pzcXBybkxpYUliNFN5UzFiZDNlZlJudTQ3WkhzejEwNm9Lc21WSGZGYURiMlhyZWJGRjMxWGxtelBjYlFCRHdqbklNTzJKS1dVLU02STc2cUpBWFNROU1YZF9ydC1Yd2VoaDZieWpyWmZWRDVIeGZBbHFiNzdlNDNwejMtdnJ1Z3ZvS2tqZGY1SEotSGF6TzdfTjNScHkxZ9IB0wFBVV95cUxNTWlRWHUtakNuNHBZcWEzZEEwQTcyOHV5NnJBd2ptNU1jc3NocEJYOWkzQzZ6cG1wXzVsSWI2TW00MEJkWUVXbTdFR0hfeU5lUlM2VzhTRFVtUFBCVWg4X2hOZzRyX3Q3ZjRlRE1EcENTZUllbExkcWplWDl1MHYyODM4dkJxZUMxY2xlRVE5dUhrd29tS3V0OF8tT3BMQ09PTFdUd2VsVmlTV0xBMGZiX3pLaGJFZmFUaWFtQ3VrbUxIYUowVW9kTmJuZEd4NEZjRDBz?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQWNJNGZQbW56Wmw2dVBrcGZXdlByYWFMUnJuYVJadmFXY0YwWnNXMXhPZjVOaG9IZ3pFT2dJdmtnR3pQZktXNWltb2dFRW1VRjgwSnZUeDdVX2RpVThkVm1Xdzh6RXJxVjJTekw3eFRzUkR4U3dsTXVxZXBydTg5TmxMOWJTdFk2ZHVBUko3WmU?oc=5",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWg0Vmxkb3pDMzlpWVA0QzJ1dGxFaG1GUFFib1hQWjdQXzE4YXI0M1ZFTlp1NUJKWHpRSVpPTmdZRlZ2cUw5WS1rS1BadDZRNGxUUE5mQUktQkR0YVhPSURsV0N5ZkF6bHZVa1dVR0lxTGNxVDhYbEF4SWxsZHk1aWRaeFUtTVY2Z0oyVF9LWWg1QlVKRHdtSXdoMFpEMDZUTWNiSk1iTGVjNTNWcTlNZk9qYUF4Nk14VkVwTC03TDAxQVZfSEJabktURQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzF6d2FUWGpldFVvUEVkaGRNWldCbW5Sb0poME8xWjM0SUVPak5oVVN5SVJaNC1lQjg1azJxTE9ic3NEYTNTX2dxeGNLeVlIV0pmSG1nVWk0X3FHcFB3bFctMTJtODVXU1RQbXBLRV82MFlvejQ5LXotRkV3STEzYjlkZ2t4R3FsS29IWnRYenA4MnlLUmZaWHh0anpjckc1ZE5jOGxQeWI?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREdHdGFsbV9ia3haMW1PVmIzR2JpZHJIYy1xWEd6MUJqbzNibTJFZjFjZHU4ck00R1UzVGpaMEloYUhRV2c1UEZKUHJqVHZ0RElpRmdrR3dGaUctSVBpMlNRTzdiaXkySUdNQmRHZldsLWxWX2xZNGkzWnBZMWVZUFFTMTZYaHZVTUN0RFYxX21zTXQwRl9pYWxYQ3NDR1gzUzd4QTVjbnBVMmpSYWJOY01NT20wQnAzLU5KWmpnMWpmb0JOSkl1dnQ3ZE9xQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUZoR0Qtc2k1Z3RKam5IRFowdFJxZzBheFdLSVZQejQ3RnNBUURvZVNITFdlb0Z3MkxQZ3VTVTZQRUFrSHJDSXpFQ2d6NTBIRDAxWS1nZVBYUUNzalQ2NmdvYjhPeDV0Y3lkNEQ0cWlrY2NFejBXa2l3XzhkLVNRMnNVZHFEaEJxOUJNNGU1YXpEYUw0MFFPZHNIZ3daeHZw?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXA4eGxsd2x6ZlQzaWdzMUJuTmxSQzdZU2NLWTlzSjNXemJoaUl5MkJKS21YejdpY0doMTlJY1NnaTRGdndGVFBoak9FNHBxclZIcHREcWpBeW95RkpFQXN4RlNUbWxFMF9Td1V3eW1EU0V5SHNhNVZ2N2RwV0ZVbjFRNUc0OFhkUW9BS0VWOU1aSFMwQTJVUjFvMTJ0REdTVDBPNmtRNmktYjFDazBaQ2stRzVmYVpNWkpzLW5KMUNDejJBRkx0UEZIOTJtZ3Yx0gHQAUFVX3lxTE04b1pDRmYzYjFDQjVaN1hlcVM0WHdXeGNmb0tlLVBTUUtCcWRIeTZTNG5CN083Y0dwVjZVSEJNMjl5M0xiTTZvaVJNSy1XM00wSXppNG41ajl0UWZXZGVILW5wcjN6UDYydDFFbThkbmxUcExYd293c0xjdVU5WWI4TU9hM0QtMXB4VTlhWlREVmZoTXBuT1FMUEZsdEE3SnVfYWdWT3c3MFFtMHBfLWlvcF9wT252UVpZUEVLMVRDZXFOVnN4QVlWWURkNjFGM0Q?oc=5",
-        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObzdESGdxeEtNVGRQVWJsQXNJTGNGRUFUSTNLQ2U2Tk50UUU1eWkzMDVpeXlpdlE0T2FJSnRjUjJVbHdZM29xbmRMY3NZQU55Yi1URE1pSFBFVkVNcWFDeHIwOTc3djVKX2pKUDVqc2dDN3RvcmJaU3RKZGE2cDN0MVV6SGhwdkRNclVYWGVLUXRZTmpLSkREM1EtQ3JGdURFbEdQV1ZhblFQMWVRZnI4RzROUjBBZ0dkZXQ5ekEyWmJ4eGV6UEdZcS1tbnBDT3ZIR1AySzkwc2xoWFUyc1ppakFNbFdFbmtWRnVBdGh3?oc=5",
-        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOGZaZmlvQVV5VmNEak1OdUhtQVdqcDZOeG52dFI1cnZrUVpEMUs1UjhsSjBPeWNKQ0Vpd1FpVDB1VzBlMXdnTGdsa2tuaGNkeXMyd0M1NDFKS2xZdXFNUUVXTFVZcFhUUnNMaEdvSDExYTR6WllTNDV0WjZQLS1DSklZMkJacjlyaTJqcGhwbVRLOS1ja2pqMWRNbEhzVkc0TXpnTXdwMHBBYmJoemJHR0xOV1p6aDluMjNLTXpUNUlGdl9DUTRfclBDSDBuaVhfX0VoUF9KMnJRV182Q3dwQXJseFVwRWZzSFhnb2lSanJYdS1jNHdkX21JNmnSAYICQVVfeXFMTWo3MkVXSEdsTUR1blZjZjFPWFJ3U2hrYkJOWjFwOW10MzNQbVhGVVN1dDluTGl4MDFqR3l5UXp6djBLd3F6ZjU3S2thdTNZeTZnLW9GWFRnOVdMSG0xVDJZWkhweGFMd0l1dkhqSHNtQ29rTlBFWDdpaE1pRjhHaUFqemI0OUM0X0NreWdyRkVBZGRueF9zTEE2dlNZSS1HTW1ST1Nia3hkYkMtOGRETXJubGlxQzhyRXk2ckYzRFRLNXlOTXRtcVlWYkRadk0wUXJ1MFNVWU1kWTdsWnBQc3hTc29MRzYzV2VHN1p2bU5hTzZPVEtlR01Zek1rSG4xV1d3?oc=5",
-        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1U4T1diRG15WTJrQmdSY0ZCZEhGeC01dG9CSjB4ZmsyclFSRnk0TVY0bGwxeEZ4Z25Wc3haUk9QLTRKTDM2VnpKNWhRbGN2V2VpYS13OTVoOU1zc0xNOTVTLVV3bkNaU1JocXV3YnJFSWhBQ1VVQnVaWXB3czdMb1E2V24tRHRGajU0NUR3Nzl0X3BHSndfMlNZcElpbjNRM3dRX281bkhRVDljSEdV?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GNkNBWTBMVThkNklHTHI0OURMXzJZMVJJXzVDTF9BUXRLSl9SbGl1NkRQSU1MWWVySXZIZ25USDlyTXZnOENfM0dKRmVvWmNBdGVOSi1FbWhuU25ycWQxLXYzSnFGQkxBaVUyMndTc0daTk01c2c?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZzNWazdnLUZKX18yQUUzT29aMXNuZHVoTXhUUGR4SU9zM2xrZ2lBcXRST3JEY2E0UG1iSkVPUElGSjJPNVhrZUNQY1RyM0stb01FVWkzY216RURrZl9Od0pPTTRkc2hXZnRrekh0T2lFOWtJdTEtaFV0Ny0zMjJpTVpEMkpSTExPYmRQZUY3elJDME1SZXd0NUx5RDA4dlgzMTMxNA?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWlKWlpydjJuRDVxbWd2UnR0ekhoWlZSQ0hvTlpVdkkyRVc2N0ZQV0ljakt5NWI4WUNOVGVXTktUMDZNbFVkbXJ4dTdWNUt6UGJmeVNMQ1d5MXUzMDVmdzNiYUd6QXRhYjcwMWE2ZEY4U2RNMUczRDREU0QtTzFKcm91eVRWYkF6LWJmakZNel85RUd0Wm82YzdHTUE2TFE?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWGNudDZpcDlWeUdvVzZDWVhtaktvWUdUZ3NfSENhbWNUXzRsdVF2MzJGTERLal9vQnM4bUl5Y3BQXzRkMDRJT3lUNjNka2wyZFJNUEVhUDdVaFo3R01rN19JZlliZTZ0SFJwZmhoMjF1MzRpdW4zbXE4cWJzcTR3TW1lOUJpU2ZBZDZodnJnZ0hkMTVDcVdlZQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTWdrS2MtQTBfLVpIb0ZFYU1wb3RtX3Q3dTJvRVYxeHQxcDRSVWFIYV9xZER2ZTJkTEowVDNGS2F2WVM2d0Y2WGpuWGVUY3NCLUozSjJjQkRWeW0td1F5bTdLeGhmQ3JNUFFsRUx6LTVFUUNVWVhLVUlJRC1PdXNXazJSTTVxRmR6Q21zV043YmNQbDFfbDJJWktfbU51b2FVcWFqbFRhdlZCMzl4clI5RmpOdXhDSElaaVpnUy1WeGVfTUdReExLX3g0eThqUFAwWWxVd0wzcUwxRHZl?oc=5",
-        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaFVDSnJBcEMwYlFyV0MtQUFuanZZRmRxYmpibExyblE3bUFXdm9rWEJTVjMzWmtNMXNTZ3pJVUJ0Z3kyQkNIbldOZ3NWaXNaVFFwNnZxT0EzNnVyTW5WYXlfZnV6WGZtc0E0eVVwWFF0bWc1ZWJscVlhaGJLY3BCeThsNFBSeGs4Mi15ZGl4RWJMWjZlbi1VZk1RQUZPVmd3eDJhMkJ6V0x3b3lfOTlPQUhhak8zY1R2SEVjZTk3SnVXS2FJWXFNbTdfZktoeWdMYTVsZWhVTmxhcEtSbzRYYnRqRzRacDVwdU1N?oc=5",
-        "https://news.google.com/rss/articles/CBMikAJBVV95cUxOTEgxQ0ZkSk5PSUFRbHZ5NlAyamVyWTd4ZWFEeGtNNVhXeGl1R1VBQkhXQm1VeTNTUFdjbzdsUUpDeXNEbDg1R0lFeXNrallvcDJsZk82dF82NzczdTdSaE9vUXgzTFYzRDZjTXBxcThNZEJfdndUdXQ2SzlmNENVQnkwY0prbjJIMjlLNjNaSFh6cW1QalViRDdheFlwbnAxRWl3UkZjREYwXzRMVHJIZXoyYmdXLURWbnZuaEJRUUZKakZSSXJwaFlSY0doTG9jMDh3eG9vNWdCSU92NFhzaC1SdDhuWFp3cDhYYzdmQURGdmYtSHVwLUZKNWc4bmRzMGFvNWNaTWdMWTcxMmxfMtIBigJBVV95cUxQSGtfR2JuR1pqUktvOEI4WTF3QXd1aEZEcDRESHpUNUVlX2NvTDlYZG41dzlXVFB0OHFhd1ZjRG43UDU1dUlaUnVybjhsWlRhVTV0NThNNG84R3B5alBhYW5MaEVWNThtcGNadDRpTjVFbVZZaTBfV2E1bTEyUkd6SVlaRkduanNZQ2VtUE9LT1c5RWFNZUZzcG1DT0Rrb1ZIUC0yckg4ZW9DZXdtdW5FemJIcEFpbW5jNFpMR2d3aXNwQlljUV9fcmV3MDBfWVlFUEFZV0tMLTFJYjhaMHphT2daUHozLU1VX0pTTFlybGFwUEJmV2RSQlE2R3gxajY5TWJxMFlfOGtGQQ?oc=5"
-      ],
-      "eventTitles": [
-        "ECARX Adds Tencent, Alibaba, Baidu AI Agents to Flyme - marketscreener.com",
-        "US AI chip curbs push Tencent, Alibaba to redirect compute budgets toward domestic sourcing - digitimes",
-        "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers - TechNode",
-        "Alibaba's Qwen Office Overtakes Tencent's WorkBuddy in China's AI Office Market as Chen Yusen Takes Dual Helm - BigGo Finance",
-        "Alibaba Group (NYSE:BABA) Advances AI Cloud Growth Amid Market Shifts - Kalkine Media",
-        "Alibaba, ByteDance and Tencent Unleash AI Office Advertising Barrage, Combined Budgets to Top CNY 1 Billion in First Half of Next Year - BigGo Finance",
-        "Tencent, Alibaba and ByteDance Shift 2027 AI Budgets to Chinese Chips as US Curbs Threaten Nvidia Access - Tekedia",
-        "3 Chinese AI Chip Stocks as Tencent and Alibaba Shift From Nvidia - Simply Wall St",
-        "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chipmakers - Business Standard",
-        "Tencent, Alibaba, ByteDance Cut 2027 Nvidia Spend - CASRAI",
-        "Tencent, Alibaba, and ByteDance May Redirect Billions in Nvidia Chip Spending to Domestic Suppliers - KuCoin",
-        "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Reuters",
-        "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - Yahoo Finance",
-        "Alibaba, ByteDance, and Tencent plan to spend over 100 million yuan on AI office advertising, as sales struggle to meet quotas. - KuCoin",
-        "Tencent, Alibaba, ByteDance Shift AI Spending From Nvidia To Chinese Chipmakers - Arise News",
-        "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips: sources - South China Morning Post",
-        "[News] Tencent, Alibaba, ByteDance Reportedly Shift 2027 NVIDIA Budgets Toward Domestic Chips as U.S. Curbs Tighten - TrendForce",
-        "Tech giants Tencent, Alibaba and ByteDance revise budgets amid new US Nvidia restrictions - ET CIO",
-        "Tencent, Alibaba and ByteDance Shift Part of Nvidia Budgets to Chinese Chips After US Curbs - Kotak Neo",
-        "Tencent, Alibaba, ByteDance Reroute Nvidia Budgets to China Chips as U.S. Curbs Bite - BigGo Finance",
-        "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report - Yahoo Finance",
-        "Tencent, Alibaba, ByteDance shift 2027 budgets amid US chip restrictions - Crypto Briefing",
-        "Tencent, Alibaba and ByteDance shift 2027 Nvidia budgets to Chinese chips - MLQ.ai",
-        "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say - The Straits Times",
-        "Tencent, Alibaba, ByteDance shift Nvidia chip budgets to Chinese suppliers as US curbs tighten - The Economic Times"
-      ]
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-p-43610",
-      "rank": 9,
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "originalTitle": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus ",
-      "points": [
-        "Google is releasing MedGemma 2, an open AI model for healthcare.",
-        "Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query.",
-        "Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-03T19:21:05.000Z",
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
-      "impactScore": 76,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Google Research",
-          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
-        }
-      ],
-      "eventUrls": [
-        "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers",
-        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
-      ],
-      "eventTitles": [
-        "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-        "Introducing MedGemma 2: Our most capable open model for health AI developers"
-      ]
-    },
-    {
-      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100367",
-      "rank": 10,
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "originalTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-cert",
-      "points": [
-        "The last few technology waves were digital.",
-        "The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for",
-        "“We have to actually build physical things inside the physical world to power it,” Lebaredian said."
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "NVIDIA",
-      "sourceType": "official",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-02T01:19:00.000Z",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-      "impactScore": 74,
+      "publishedAt": "2026-12-04T21:26:47.998Z",
+      "url": "https://anthropic.com/research/team/economics",
+      "impactScore": 72,
       "impactLabel": "大",
       "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+        "https://anthropic.com/research/team/economics"
       ],
       "eventTitles": [
-        "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+        "Economics"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-12-robo-soldier-startup-imploding-after-co-founder-fir",
+      "rank": 3,
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "originalTitle": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angel",
+      "points": [
+        "A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home.",
+        "Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers fo",
+        "Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC ."
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-04T20:37:49.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls"
+      ],
+      "eventTitles": [
+        "Robo-soldier startup imploding after co-founder firing, missed payrolls"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-nasdaq-2243fcf9fe17ebfbe438",
+      "rank": 4,
+      "title": "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks - Nasdaq",
+      "originalTitle": "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks - Nasdaq",
+      "summary": "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks Nasdaq",
+      "points": [
+        "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks Nasdaq",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Nasdaq",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWtQV1Z6ZHE2OXhaTEt0S1FLYnJTY2FnR0Nlc1pHRWhkOVFHN3k1SFhtd3N0bEJqODV3aDRHT2RpUXF0TUhIVjBmMFEwWEd4MV9Yc1Z2ZTVaRVk1V1dMTnQzV3NIVGNzTmpQYXM5c0xpeUwwTkpWeTVXRFdVemlUYlV4U1I2Yk1PNUZSMklIbkNRblBlMklWQ2hpeHZaWVJhcnN3clc4VERieUY5NnFRQVMwTjZtOEhk?oc=5",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWtQV1Z6ZHE2OXhaTEt0S1FLYnJTY2FnR0Nlc1pHRWhkOVFHN3k1SFhtd3N0bEJqODV3aDRHT2RpUXF0TUhIVjBmMFEwWEd4MV9Yc1Z2ZTVaRVk1V1dMTnQzV3NIVGNzTmpQYXM5c0xpeUwwTkpWeTVXRFdVemlUYlV4U1I2Yk1PNUZSMklIbkNRblBlMklWQ2hpeHZaWVJhcnN3clc4VERieUY5NnFRQVMwTjZtOEhk?oc=5"
+      ],
+      "eventTitles": [
+        "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks - Nasdaq"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-briefs-finance-ad594e08c78bfeb2619d",
+      "rank": 5,
+      "title": "Desay SV and Alibaba Cloud Team up to Put AI Smart Cabins on the Road - Briefs Finance",
+      "originalTitle": "Desay SV and Alibaba Cloud Team up to Put AI Smart Cabins on the Road - Briefs Finance",
+      "summary": "Desay SV and Alibaba Cloud Team up to Put AI Smart Cabins on the Road Briefs Finance",
+      "points": [
+        "Desay SV and Alibaba Cloud Team up to Put AI Smart Cabins on the Road Briefs Finance",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Briefs Finance",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-04T12:34:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFdkTDE0aTVXaVVBSnk4YWFMT2l4YTFZMFBkWXlYaTNtbl84Vjk5U3MzRk40eGE2WnItNVFKXzYtc09VclJ5V2RpUURFem1TcU12N2NxcGF5c2M4OVEzeU92bV9JeU9LM3h1Um1qWkNVd3BteGhubzFIWnd2c2NkTjRPSmVobW83OExNUC0tR1I5QQ?oc=5",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaF9WZ0J6WHloZUVTaVF5bnkzMmhTaGpaaE4wckIzSnJqempvY3VYbGxfby1MUnd4X25KTnUzNzV3VTRMWVQ3WjlObWNUcEc0Zi04TVMyUkFNS2NwOXkxZ2J6YklSd0hOcjlIcjVJdnJCbmNva3c3UkdPUWMzZlUyNzVfanVfU3BjTHVaVzhDbkU3Z0J4YTRidnNqa0EwaDJ0bm13SXZCU2JoWHBDQ1RKWXFUX1BLVUFmXzc4QnpUbmxLQjhtTGN1cQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUZWUFlrUTZXdm1zeFBLZ0dJYnhTSGo4bW1yNVJkVjNqZ1VrOEZVd2JQaElHbV85UFdhS0NDWDNsc2o2bkY1bDdrTHNEVTFQYTRpaUZOcFNwTDJRNGVXU2I2UDlXMXE4Vk45aXhiNjNsdllyYzFDdGdSQjNCTEhaQ29rNDBKSXhUd1BjNkFqYkNoNHM3WC0zSnM4Y2RLV01YNTBmeEEtZTNmRnItZl82N2tLOFRFV0hIa2wzal9MZ0tyYmc?oc=5"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOWU2ci01T0xTVkhPZ1lRWlNTQkYzZU80NlRScnRSV25MWFcxbnUxYy02VDVsNzF3QURSNV9PZW9lc3NFR2JLbjhpcUVLR0pBSVUxbXV4TS1tUFFiU29NWTJubS1sdkZCN2MwRl9FUzA2Sk13Z1ZnRXYyWGZ1eElXZzZKOE5EYldNOWVTcXhwVkwxamFYY2RCa3NSTGRoOXRqWndQVmJDLVVaQXBMYl9tMTFoSVhUZ1A3OFVQN3llUUhXTDVRaEh4LUtzd3MzWG5JMlpfbFVjbWJsUkl4UXBzYVZ4V2gxNGVzek0w?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFdkTDE0aTVXaVVBSnk4YWFMT2l4YTFZMFBkWXlYaTNtbl84Vjk5U3MzRk40eGE2WnItNVFKXzYtc09VclJ5V2RpUURFem1TcU12N2NxcGF5c2M4OVEzeU92bV9JeU9LM3h1Um1qWkNVd3BteGhubzFIWnd2c2NkTjRPSmVobW83OExNUC0tR1I5QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaF9WZ0J6WHloZUVTaVF5bnkzMmhTaGpaaE4wckIzSnJqempvY3VYbGxfby1MUnd4X25KTnUzNzV3VTRMWVQ3WjlObWNUcEc0Zi04TVMyUkFNS2NwOXkxZ2J6YklSd0hOcjlIcjVJdnJCbmNva3c3UkdPUWMzZlUyNzVfanVfU3BjTHVaVzhDbkU3Z0J4YTRidnNqa0EwaDJ0bm13SXZCU2JoWHBDQ1RKWXFUX1BLVUFmXzc4QnpUbmxLQjhtTGN1cQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUZWUFlrUTZXdm1zeFBLZ0dJYnhTSGo4bW1yNVJkVjNqZ1VrOEZVd2JQaElHbV85UFdhS0NDWDNsc2o2bkY1bDdrTHNEVTFQYTRpaUZOcFNwTDJRNGVXU2I2UDlXMXE4Vk45aXhiNjNsdllyYzFDdGdSQjNCTEhaQ29rNDBKSXhUd1BjNkFqYkNoNHM3WC0zSnM4Y2RLV01YNTBmeEEtZTNmRnItZl82N2tLOFRFV0hIa2wzal9MZ0tyYmc?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOWU2ci01T0xTVkhPZ1lRWlNTQkYzZU80NlRScnRSV25MWFcxbnUxYy02VDVsNzF3QURSNV9PZW9lc3NFR2JLbjhpcUVLR0pBSVUxbXV4TS1tUFFiU29NWTJubS1sdkZCN2MwRl9FUzA2Sk13Z1ZnRXYyWGZ1eElXZzZKOE5EYldNOWVTcXhwVkwxamFYY2RCa3NSTGRoOXRqWndQVmJDLVVaQXBMYl9tMTFoSVhUZ1A3OFVQN3llUUhXTDVRaEh4LUtzd3MzWG5JMlpfbFVjbWJsUkl4UXBzYVZ4V2gxNGVzek0w?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vU3cxaVk3UWxTanZiNDVKWGluUHRCT0R3VkxpU0ZQcENkaVlhTzh4X0xIV1dwMHozSTdIWEtiZlNtdTFuZjhoc1RITDkwMWFXR0xjaGNiU3MxdmNUMElWUi1KRGYzX1dGQ0NQQ29EWHo3RXlsbUE?oc=5"
+      ],
+      "eventTitles": [
+        "Desay SV and Alibaba Cloud Team up to Put AI Smart Cabins on the Road - Briefs Finance",
+        "Desay SV and Alibaba Cloud Sign Strategic AI Framework Cooperation Agreement - www.marketscreener.com",
+        "Desay SV to Develop AI Smart Cabin Solutions With Alibaba Cloud - TradingView",
+        "Desay SV and Alibaba Cloud Join Forces to Accelerate the Deployment of Edge-Cloud AI in Smart Cabin - PR Newswire",
+        "OPPO and Alibaba Deepen Strategic Partnership to Build New \"Smart Devices + Personal AI Agents\" Ecosystem - BigGo Finance"
+      ]
+    },
+    {
+      "id": "google-news-asia-models---fde3fc26db549d22a27b",
+      "rank": 6,
+      "title": "What Most People Miss About Alibaba Opening Qwen Ai Research To Scientists - ИФЗ РАН",
+      "originalTitle": "What Most People Miss About Alibaba Opening Qwen Ai Research To Scientists - ИФЗ РАН",
+      "summary": "What Most People Miss About Alibaba Opening Qwen Ai Research To Scientists ИФЗ РАН",
+      "points": [
+        "What Most People Miss About Alibaba Opening Qwen Ai Research To Scientists ИФЗ РАН",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "ИФЗ РАН",
+      "sourceType": "media",
+      "category": "研究",
+      "publishedAt": "2026-12-04T21:47:42.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0tweFNUUkJoRG81NEI0WnF0TzQyMG9DUjlKbU1hX3ZNc2xrX051Nk5NYWlNWDBrY3JGcWU0dVVnVVJ1dTFFV1g4QWNya1J5cW10NWFMQmlwVHFCWFFLbGtkR1VPaEJWdVZ6TlhGdTJvR2JwNzVXenY0RlA2a21JT0tPVVYzUVk?oc=5",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOG5wSDczeERQOWFkel9MVEE0WG1JaEtucERfOE1OMXJnbG9DR0pGZHN1VWl5emhCSUlkd2VRbVpEeEtjUzBtVm5zUjY0bEZtUWdTVXhCdmF1ZjVKOThWeWNGVTBUeGF1VEpGMEd2bmtZVTJKbXowM1hKY3NGU2xvQjNlY2MzWlVsYllabHVB?oc=5"
+        },
+        {
+          "name": "Pandaily",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93UWhtZnpWdXY1anRYQXczaDk3SHhaNGcteU00d20wcFo2bmhvY2RWWFZDZG1uYlo5NTBuZzJ0cGhNWGpmbEQyWV9jU01JZjFUWml5Tm9wZjRjNFQ1YUJmSUlraVNhNnd2S0hmT1JvbVl0TnE3dC1WSlp4by0?oc=5"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3JSNE5nSHlRc2M5TlhNeEZKcVpCSkZkWUNuTTlXbHJ4Qzh6NUQ3bF8wMGUtQlF3Ul9hYnBGbXZMYktsVEhxTktkRjUyY1RERjZHeXZkUUhhRC1YMGp1ckdvN3A4bC1nRVRwcFNJSlJaSnJFZ1FvRmc0RTFwdllNRzRhXzlIemRpQlZBa1Z5bTBoam9GY1NLdkQySHl1Rk1qQm1NR2ZBc2dsVnNNMDhXeFEtR3hPaTA1d0xmdGVTUTN5NURiNmFIR3BwRdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0tweFNUUkJoRG81NEI0WnF0TzQyMG9DUjlKbU1hX3ZNc2xrX051Nk5NYWlNWDBrY3JGcWU0dVVnVVJ1dTFFV1g4QWNya1J5cW10NWFMQmlwVHFCWFFLbGtkR1VPaEJWdVZ6TlhGdTJvR2JwNzVXenY0RlA2a21JT0tPVVYzUVk?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOG5wSDczeERQOWFkel9MVEE0WG1JaEtucERfOE1OMXJnbG9DR0pGZHN1VWl5emhCSUlkd2VRbVpEeEtjUzBtVm5zUjY0bEZtUWdTVXhCdmF1ZjVKOThWeWNGVTBUeGF1VEpGMEd2bmtZVTJKbXowM1hKY3NGU2xvQjNlY2MzWlVsYllabHVB?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE93UWhtZnpWdXY1anRYQXczaDk3SHhaNGcteU00d20wcFo2bmhvY2RWWFZDZG1uYlo5NTBuZzJ0cGhNWGpmbEQyWV9jU01JZjFUWml5Tm9wZjRjNFQ1YUJmSUlraVNhNnd2S0hmT1JvbVl0TnE3dC1WSlp4by0?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3JSNE5nSHlRc2M5TlhNeEZKcVpCSkZkWUNuTTlXbHJ4Qzh6NUQ3bF8wMGUtQlF3Ul9hYnBGbXZMYktsVEhxTktkRjUyY1RERjZHeXZkUUhhRC1YMGp1ckdvN3A4bC1nRVRwcFNJSlJaSnJFZ1FvRmc0RTFwdllNRzRhXzlIemRpQlZBa1Z5bTBoam9GY1NLdkQySHl1Rk1qQm1NR2ZBc2dsVnNNMDhXeFEtR3hPaTA1d0xmdGVTUTN5NURiNmFIR3BwRdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5"
+      ],
+      "eventTitles": [
+        "What Most People Miss About Alibaba Opening Qwen Ai Research To Scientists - ИФЗ РАН",
+        "Alibaba Opens Bermuda Research AI System To Global Scientists - Dataconomy",
+        "Alibaba Opens a Qwen-Based Research Model System to Global Scientists - Pandaily",
+        "Alibaba opens Qwen-powered AI research system to global scientists - South China Morning Post"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-43657",
+      "rank": 7,
+      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "originalTitle": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks",
+      "points": [
+        "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says.",
+        "But until then, humanity has a problem.",
+        "The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder ."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-04T15:18:53.000Z",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them"
+      ],
+      "eventTitles": [
+        "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-developers-tools-gemini-api-mid-conversatio",
+      "rank": 8,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "points": [
+        "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      ],
+      "eventTitles": [
+        "Introducing mid-conversation instructions in the Gemini API"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-index-expanding-ai-access-california-government",
+      "rank": 9,
+      "title": "Expanding AI access for California’s public servants",
+      "originalTitle": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "points": [
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+        "Learn how to request a quote.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://openai.com/index/expanding-ai-access-california-government"
+      ],
+      "eventTitles": [
+        "Expanding AI access for California’s public servants"
+      ]
+    },
+    {
+      "id": "ieee-spectrum-ai-https-spectrum-ieee-org-anthropic-ipo-security",
+      "rank": 10,
+      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "originalTitle": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with ch",
+      "points": [
+        "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
+        "Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in genera",
+        "Anthropic has consistently positioned itself as the responsible, safety-conscious AI company."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "IEEE Spectrum",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-04T14:00:01.000Z",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "impactScore": 63,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://spectrum.ieee.org/anthropic-ipo-security"
+      ],
+      "eventTitles": [
+        "Anthropic’s Claude Still Falls For Old Jailbreak Exploits"
       ]
     }
   ]
