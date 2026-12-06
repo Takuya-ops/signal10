@@ -1,0 +1,377 @@
+{
+  "edition": "2026-12-06T06:30:00+09:00",
+  "generatedAt": "2026-12-06T02:32:03.775Z",
+  "periodStart": "2026-12-03T14:32:03.775Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 33,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 9,
+  "candidateCount": 1133,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "openai-https-openai-com-index-joint-statement-recent-advances-cryptography",
+      "rank": 1,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "points": [
+        "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://anthropic.com/news/joint-statement-cryptography"
+      ],
+      "eventTitles": [
+        "Quoting Joint statement from OpenAI and Anthropic",
+        "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-biggo-finance-fb7cc9f3bcf7101b06f3",
+      "rank": 2,
+      "title": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI - BigGo Finance",
+      "originalTitle": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI - BigGo Finance",
+      "summary": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI BigGo Finance",
+      "points": [
+        "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI BigGo Finance",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "BigGo Finance",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-05T15:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGEydFVLajhTTG9OSEhRZTBrMkNBN040QXlZU3Jqd1JVdHBPc3BwM3BmcTdFUG9pWkk4RW9iYWk2Z3Z4MjVwWTUtdWZRMmc2SzdzNlFBSmY3WjlmQzBMLTQtYlU3V2l0Y01aaXNUOUdreWQ4VHZkaWV6VFgxQlpnVDdJTXlWMmRpTFYwTElIYlVOMU9oemhnRGgxTnNGZ3RFSDFpZTc2SUVReElrQTdQMlptS2FVV1paSTd5RFNxdHhuMVNQUTZ2dkFENU1QWTdXZXlSYy05NkFHeUgyYVHSAeMBQVVfeXFMTTNpYW9zUC1SRUI0VWhPUXEwTDItLUFVcEVIRFNTNGxvZFF4OHVFNlBYX21GVktqUzkzN20yV0ZBZTJXN3hYQnpXRi1uZkpFWkx2TldScFVWNjZNTTZuaG1rRC1uUjQ4S2E4OE1KeUZSNXI5ZGFXcjlaTVVVM0VER08tNkVYZkFBeGZXMzd6X2lPT0M0SXB3YWVfMW9nNnoxaWJCaFdfd0NCQ0tka2xXeldOQWd6TzFHRFU4bk1tMGZZWXRPd3V5QmwzeXZ0XzlVdE9yT2RmNk10RHdzQWtNWVVuWW8?oc=5"
+        },
+        {
+          "name": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wV2ttQ2tpQUJUbGNTbjJtcUNSdFBnTWFLSFBhaGZXTDBUd1JkeUREd21JbVhBVjhfYm13?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96SXpoRDJmY25tVHVadzl2VU9PMmMta0xWajJTdGpxd2Z3S3RKZ2p4ajdzREFOc3ZDYnVBUnluSmZYUUhmYTdrWmNkNTI1SE5qcVdqUV9hY1M4emZPemxYZXlGLUh4TVlLTGRYX1VSNC1VaTVjU3RJa1N3?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGEydFVLajhTTG9OSEhRZTBrMkNBN040QXlZU3Jqd1JVdHBPc3BwM3BmcTdFUG9pWkk4RW9iYWk2Z3Z4MjVwWTUtdWZRMmc2SzdzNlFBSmY3WjlmQzBMLTQtYlU3V2l0Y01aaXNUOUdreWQ4VHZkaWV6VFgxQlpnVDdJTXlWMmRpTFYwTElIYlVOMU9oemhnRGgxTnNGZ3RFSDFpZTc2SUVReElrQTdQMlptS2FVV1paSTd5RFNxdHhuMVNQUTZ2dkFENU1QWTdXZXlSYy05NkFHeUgyYVHSAeMBQVVfeXFMTTNpYW9zUC1SRUI0VWhPUXEwTDItLUFVcEVIRFNTNGxvZFF4OHVFNlBYX21GVktqUzkzN20yV0ZBZTJXN3hYQnpXRi1uZkpFWkx2TldScFVWNjZNTTZuaG1rRC1uUjQ4S2E4OE1KeUZSNXI5ZGFXcjlaTVVVM0VER08tNkVYZkFBeGZXMzd6X2lPT0M0SXB3YWVfMW9nNnoxaWJCaFdfd0NCQ0tka2xXeldOQWd6TzFHRFU4bk1tMGZZWXRPd3V5QmwzeXZ0XzlVdE9yT2RmNk10RHdzQWtNWVVuWW8?oc=5",
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wV2ttQ2tpQUJUbGNTbjJtcUNSdFBnTWFLSFBhaGZXTDBUd1JkeUREd21JbVhBVjhfYm13?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE96SXpoRDJmY25tVHVadzl2VU9PMmMta0xWajJTdGpxd2Z3S3RKZ2p4ajdzREFOc3ZDYnVBUnluSmZYUUhmYTdrWmNkNTI1SE5qcVdqUV9hY1M4emZPemxYZXlGLUh4TVlLTGRYX1VSNC1VaTVjU3RJa1N3?oc=5"
+      ],
+      "eventTitles": [
+        "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI - BigGo Finance",
+        "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead - Wccftech",
+        "Alibaba Cloud Says It Will Stop CLI Error Prompts Asking AI Agents for Local Data · cyber.hendryadrian.com - Howl.Link",
+        "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data - The Hacker News"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-06-2000003749",
+      "rank": 3,
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "originalTitle": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "points": [
+        "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-05T22:42:25.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/06/2000003749",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hZVZJbkVNUl9waDl4Q0x2aGhmbEw0NWc1VWtXU19RMFk5SFhXWklDSDdsT3oyLXFuZDNxZjFGVnZsYTd4LUVBMkVsbXVMY0s0LVlZd3lqQ2p4RlNaMlJlcEVuQXhnWlByUkN3Tm5BOHZkb1hQUlFacFc3QXd0QQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hZVZJbkVNUl9waDl4Q0x2aGhmbEw0NWc1VWtXU19RMFk5SFhXWklDSDdsT3oyLXFuZDNxZjFGVnZsYTd4LUVBMkVsbXVMY0s0LVlZd3lqQ2p4RlNaMlJlcEVuQXhnWlByUkN3Tm5BOHZkb1hQUlFacFc3QXd0QQ?oc=5",
+        "https://itmedia.co.jp/news/article/2612/06/2000003749",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZ3hScl9qeXZpM05pMkRuYXhlRjUxR1RHY0NORDAwRXdDN3FkR2RTUmhWY0lsR3ZOTHJ0T2hmZWZtb1hfdTFGT1VPREZ1RW5xVFZhWFZmV3JLb3RVN1JoRENha2dQR1BUckE?oc=5"
+      ],
+      "eventTitles": [
+        "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し（画像） - ITmedia",
+        "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+        "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し - ITmedia"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-5-datasette-llm-",
+      "rank": 4,
+      "title": "datasette-llm 0.2a0",
+      "originalTitle": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means",
+      "points": [
+        "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .",
+        "datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+        "This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/5/datasette-llm"
+      ],
+      "eventTitles": [
+        "datasette-llm 0.2a0"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3195735",
+      "rank": 5,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "points": [
+        "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
+      ],
+      "eventTitles": [
+        "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      ]
+    },
+    {
+      "id": "the-verge-https-www-theverge-com-p-1050928",
+      "rank": 6,
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immed",
+      "points": [
+        "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+        "These flaws are baked into the mathematics of our current cryptographic systems.",
+        "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The Verge",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      ],
+      "eventTitles": [
+        "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-daily-kos-3917bd16f602f0d55ae5",
+      "rank": 7,
+      "title": "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation - Daily Kos",
+      "originalTitle": "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation - Daily Kos",
+      "summary": "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation Daily Kos",
+      "points": [
+        "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation Daily Kos",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Daily Kos",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-05T19:15:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUpGVHZyY29kejc1Y00wWTBzRWd2ZENRbmdaLW1LZms3RzVlYU1QT3FTdlFkenJGLWtOTHBHbng1d3dFV291alFIQ3ZYaUkxc3pTOGdoakxfNTlYVHAteEoxS0ZqRFVPNDh1SkZ2RnZteFA4ZkdyY0txU0x6S0dqcUlHWjNXZ1J0QVNjY1ItVU5jVHNnSmppT0hEdjZOcko5Z2NMdkwxVlp5cEM3TjlaenByeXlLX2VxYll6Qzc1MFh5RzFtTHBlYllaSkRLMzBucmY3cVRzREcySjBGUURhaHFYanN5MTRaeWc?oc=5",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5"
+        },
+        {
+          "name": "AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGQybG1vUU5JNnpScU5MajZhQjROdjdtSDhSNTgweFJzbEV1d2VnZGJ4UldNMzY0M09fallTVDNqXzBXemU0Wk00ODlCU0dPQzV6MVdZSExPd2V0bDhMcDJXQzFXUDdRS3l4YmJzdURZTlBGT21PQkdXWGFpYXNYTXJBelNaODhfSWo2bVo5cWxWNkx4?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUpGVHZyY29kejc1Y00wWTBzRWd2ZENRbmdaLW1LZms3RzVlYU1QT3FTdlFkenJGLWtOTHBHbng1d3dFV291alFIQ3ZYaUkxc3pTOGdoakxfNTlYVHAteEoxS0ZqRFVPNDh1SkZ2RnZteFA4ZkdyY0txU0x6S0dqcUlHWjNXZ1J0QVNjY1ItVU5jVHNnSmppT0hEdjZOcko5Z2NMdkwxVlp5cEM3TjlaenByeXlLX2VxYll6Qzc1MFh5RzFtTHBlYllaSkRLMzBucmY3cVRzREcySjBGUURhaHFYanN5MTRaeWc?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGQybG1vUU5JNnpScU5MajZhQjROdjdtSDhSNTgweFJzbEV1d2VnZGJ4UldNMzY0M09fallTVDNqXzBXemU0Wk00ODlCU0dPQzV6MVdZSExPd2V0bDhMcDJXQzFXUDdRS3l4YmJzdURZTlBGT21PQkdXWGFpYXNYTXJBelNaODhfSWo2bVo5cWxWNkx4?oc=5"
+      ],
+      "eventTitles": [
+        "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation - Daily Kos",
+        "‘Unified across the political spectrum’: protesters march in London to demand AI regulation - The Guardian",
+        "‘Unified across the political spectrum’: protesters march in London to demand AI regulation - AOL.co.uk"
+      ]
+    },
+    {
+      "id": "google-news-labs-yahoo--1346bd5435d7585d31a8",
+      "rank": 8,
+      "title": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒（ビジネス＋IT） - Yahoo!ニュース",
+      "originalTitle": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒（ビジネス＋IT） - Yahoo!ニュース",
+      "summary": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒（ビジネス＋IT） Yahoo!ニュース",
+      "points": [
+        "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒（ビジネス＋IT） Yahoo!ニュース",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Yahoo!ニュース",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-05T14:40:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjlWbjNXMkdqaFdyT2w3S2ZmX2VyU2pNdHV6eC1CWktOQlQ3VXpjS3pYZUQyRWpGN2QyV3lXUkJoQXdrT1VVbmo4LWVPdlBBSXdKbjFhTlFUUlVlQm43a2c4T3JRLVV4SzhWamc1QnJMNW9nYzZRQmVtclQ5MGV4bk1veDhHNDVE?oc=5",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORG5YUHlCczgxbmd3c2RLbGJKSFZua1hJa3JBcnZTN19RVTF5aS1NbjEyMGwyQy0xWTZBTnB5cjB6bzJ4RkRYeWVLT2JxRzZsd3JWd3JxX2ZYNHc2SDBIc1FmLU9ZVmVMXzVzU3RDS0pfc1hpanBmb3ZnS3o3NnR4dHBsaXQyczBiM2x6MHFR?oc=5"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5"
+        },
+        {
+          "name": "Forbes JAPAN",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0RwZ3Q5djhjeWFnXzljSWRzUnlybWF1cDE5Y2xLUzBqN0dhRFNWcUNiUU9FMkFLLVBaUURGeG1aa1M1TjduMmVIRmZRYWVlS0cwTWZSdExuUQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjlWbjNXMkdqaFdyT2w3S2ZmX2VyU2pNdHV6eC1CWktOQlQ3VXpjS3pYZUQyRWpGN2QyV3lXUkJoQXdrT1VVbmo4LWVPdlBBSXdKbjFhTlFUUlVlQm43a2c4T3JRLVV4SzhWamc1QnJMNW9nYzZRQmVtclQ5MGV4bk1veDhHNDVE?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxORG5YUHlCczgxbmd3c2RLbGJKSFZua1hJa3JBcnZTN19RVTF5aS1NbjEyMGwyQy0xWTZBTnB5cjB6bzJ4RkRYeWVLT2JxRzZsd3JWd3JxX2ZYNHc2SDBIc1FmLU9ZVmVMXzVzU3RDS0pfc1hpanBmb3ZnS3o3NnR4dHBsaXQyczBiM2x6MHFR?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VZWJoelJoNDY1XzhQUUlZSnlQSVk1Wm16NnVPdXY4QTJ6RVE4TEgtQTFZQW1lS1hQVE9mTHA2a3NKVXlYLVo4Q2l4N0ZmVnlKNk5pY3ItRWNib0Q1SGZsTzB6Mm5fdzhqb2pCaXkyN2d5ZjR6dG01VjRSN01Xcm8?oc=5",
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV0RwZ3Q5djhjeWFnXzljSWRzUnlybWF1cDE5Y2xLUzBqN0dhRFNWcUNiUU9FMkFLLVBaUURGeG1aa1M1TjduMmVIRmZRYWVlS0cwTWZSdExuUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkRlNYWlJtczdLY3FXcldsSjZZTl9MdEZfYlFDX2sydEpwM2QtQzFoaUd1Qng0T0lHOWZQdS1XNVl6NGhYZ2hkUmlNZWRWVjZtZThmZVJGSXRoLWh4akJHeGhJMzBPQ04xbWM4c2VB?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fT1gzMTc5Ym8zVi0xeG5UanpaNFFmZ3VjRWJhWU9yNTQ0OWFDSXVFT29XcUliNWdobzlreFE3ZHktd0RvREhUTzIzVUFhNVZldHIzME43WDJzdGlsT0NPVzJvY2ppOVNo?oc=5"
+      ],
+      "eventTitles": [
+        "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒（ビジネス＋IT） - Yahoo!ニュース",
+        "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒 (ビジネス＋IT) - Yahoo!ニュース",
+        "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒 - ビジネス+IT",
+        "グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する - Yahoo!ニュース",
+        "グーグルが音声AI「Gemini 4 Live」を公開、0.39秒で応答し会話を続けながら依頼を処理する - Forbes JAPAN",
+        "GoogleのリアルタイムAI音声が「0.39秒」で応答する時代へ — Gemini 4 LiveがXRグラスからGoogle Meetまで横断展開 - フリーランスジョブ",
+        "Google、音声対話AI「Gemini 4 Live」発表―応答開始0.39秒で従来の3倍速、同時通訳は70言語以上で2秒未満に - GameBusiness.jp"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-5-datasette-agent-",
+      "rank": 9,
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "originalTitle": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Ag",
+      "points": [
+        "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can ",
+        "This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized dat",
+        "I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out D"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "impactScore": 63,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/5/datasette-agent"
+      ],
+      "eventTitles": [
+        "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-43733",
+      "rank": 10,
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "originalTitle": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST pos",
+      "points": [
+        "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption",
+        "What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027.",
+        "Which algorithms are affected remains secret."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-05T20:04:56.000Z",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade"
+      ],
+      "eventTitles": [
+        "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+      ]
+    }
+  ]
+}
