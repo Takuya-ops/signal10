@@ -1,375 +1,357 @@
 {
-  "edition": "2026-12-08T06:30:00+09:00",
-  "generatedAt": "2026-12-08T07:13:50.388Z",
-  "periodStart": "2026-12-05T19:13:50.388Z",
+  "edition": "2026-12-09T06:30:00+09:00",
+  "generatedAt": "2026-12-09T06:00:58.745Z",
+  "periodStart": "2026-12-06T18:00:58.745Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 39,
-  "freshSources": 32,
+  "successfulSources": 41,
+  "freshSources": 36,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
-  "coreFreshSources": 8,
-  "candidateCount": 1011,
+  "coreFreshSources": 10,
+  "candidateCount": 1842,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "simon-willison-https-simonwillison-net-2026-Dec-7-transcribe-2-",
+      "id": "meta-ai-research-sitemap-https-research-meta-ai-blog-muse-ember-1-1",
       "rank": 1,
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "originalTitle": "A web app for running live transcription through Cohere Transcribe 2",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them",
+      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "originalTitle": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "summary": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work",
       "points": [
-        "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license",
-        "I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
-        "The new models score well on the Hugging Face OpenASR leaderboard ."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Simon Willison",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-07T21:46:56.000Z",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "impactScore": 83,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "GIGAZINE",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QQVlVdmRoUjRyajdXWncxeEdJZ0VNbmF3cTI2MjFjcXlvMWxOVFkycXFiYVRKdzNJZ29Gck9jdTlRMU8zaGxCWDM4MmxpbUowWTlQNjBwbjVFbnlueHlPQXpGY3FMdw?oc=5"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks"
-        },
-        {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZkJXZnJ0X1lkUGpIMy1QSEQxT3lmcjRyY1YtRUhYcWdiYl9NbVZVNmE5M3Jzd3F6bEZjSmxrbmhkS055M1M4QVFmNnJ4QzhXanpuVml5TVF4OXpkUVV6UDlfakhlM1RMUlA5Q1ZqWU1XWThIMndXaE93VXZiVjVscEo4bWdZUUtBNU9WaGxCSGJGUndzUHZkSg?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QQVlVdmRoUjRyajdXWncxeEdJZ0VNbmF3cTI2MjFjcXlvMWxOVFkycXFiYVRKdzNJZ29Gck9jdTlRMU8zaGxCWDM4MmxpbUowWTlQNjBwbjVFbnlueHlPQXpGY3FMdw?oc=5",
-        "https://simonwillison.net/2026/Dec/7/transcribe-2",
-        "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZkJXZnJ0X1lkUGpIMy1QSEQxT3lmcjRyY1YtRUhYcWdiYl9NbVZVNmE5M3Jzd3F6bEZjSmxrbmhkS055M1M4QVFmNnJ4QzhXanpuVml5TVF4OXpkUVV6UDlfakhlM1RMUlA5Q1ZqWU1XWThIMndXaE93VXZiVjVscEo4bWdZUUtBNU9WaGxCSGJGUndzUHZkSg?oc=5"
-      ],
-      "eventTitles": [
-        "日本語対応で高速・高精度なオープンモデルの文字起こしAI「Cohere Transcribe 2」が登場、小型のNano版も同時に登場 - GIGAZINE",
-        "A web app for running live transcription through Cohere Transcribe 2",
-        "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-        "Cohere、単語単位のタイムスタンプに対応したオープンウェイトモデル「Transcribe 2」を発表 - Unite.AI"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-08-2000003808",
-      "rank": 2,
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "originalTitle": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "summary": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
-      "points": [
-        "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+        "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
+      "source": "Meta AI Research",
+      "sourceType": "official",
       "category": "開発者向け",
-      "publishedAt": "2026-12-08T00:30:40.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/08/2000003808",
-      "impactScore": 80,
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "impactScore": 89,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTzF1Yk1CdzdFTlNrb3RvMDJ2UzVkbm1ueVI1ZVJtcFdrNTFfcjA0OVlaLWZDZllncndFNXotdjVJbVZnVTlBY1dGQU9TSUN2eGtKR1A5S2hBVnc4RnBXeTMzVzBxQQ?oc=5"
+        },
+        {
+          "name": "UQライフ",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjNrM3lFZ1p1U3RVZUl6dWVwT3VVXzRmd2xNdTFoYzVQY2d2aDdwZFZPWGN1VjBtYXRTb3l0aW9EUEVFLV9WNW9JZU5XcFJKVHVmbW45MWZSSlcyYnB5Y3l5bHdONG5VWVZpU01ucWxKTE52MlJTWDRfWkFrbkhYYQ?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jWHdzckxUM19HbTFlMTFnQTFiNHUwNnRqcWw4YkE3QVE2TzJab2VsQkZLMGFTTTI4b0U0eXBTRUdZTlIzd3Znc3F5RHNSM0tDX0lOb09Nc3QxdGozOV9lazlDYlBDOWxBdkhfRlpHNDA3WWR5dXl1ZDIzV2hqeG8?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTzF1Yk1CdzdFTlNrb3RvMDJ2UzVkbm1ueVI1ZVJtcFdrNTFfcjA0OVlaLWZDZllncndFNXotdjVJbVZnVTlBY1dGQU9TSUN2eGtKR1A5S2hBVnc4RnBXeTMzVzBxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjNrM3lFZ1p1U3RVZUl6dWVwT3VVXzRmd2xNdTFoYzVQY2d2aDdwZFZPWGN1VjBtYXRTb3l0aW9EUEVFLV9WNW9JZU5XcFJKVHVmbW45MWZSSlcyYnB5Y3l5bHdONG5VWVZpU01ucWxKTE52MlJTWDRfWkFrbkhYYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jWHdzckxUM19HbTFlMTFnQTFiNHUwNnRqcWw4YkE3QVE2TzJab2VsQkZLMGFTTTI4b0U0eXBTRUdZTlIzd3Znc3F5RHNSM0tDX0lOb09Nc3QxdGozOV9lazlDYlBDOWxBdkhfRlpHNDA3WWR5dXl1ZDIzV2hqeG8?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1JhVDBvWENDYnJYSGJyVEhEa0p4bkFqQlI1OGdKaGhtT3V1aEpGVHRTQUFWdkR4VVMwSU91Tm9JcDAwR0gzOWpMYzBfYm9qV2kyTDR6eF9VMTJCajdibHRjU2Q1cThad3d6YUtOaTdlclpUSTVNOE93MmFIVTBZR0JWbFV1cGt4MFlxTkh4SG52VDBKbUdua2FaUFVmTXdKeXYtZ081X3JQb0VuSE5kakJkQmltUE5vUllYU1luRldjTmhXcURmVG9VTlM?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sNUo2RGFvc25YdWRDYjZqS1EtOG5BRDVmWm5uM0MtZ1lZMnJob2NyWUdFUERfV3p5MlM3WGxsUkdMZnhvS05ldTZrN2s3NnRka2loVWo0bXJTV3l6NWphZ3MwSndMb1FtVF9TUm9n?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDJJakotSUxMUXRjTVlQZWpNdzNDZWVUd2dMaXQ0N3NDckJvajFaaWxMb2ZELTFxNTZKcHpSMW1Hd3hSZjljOGZTb0pCX0c1Q2c3ZV9iQUFfSmRqaHZfQmczQzU5YVJ5YmR3VmwyU0xCUDBxdmxSTlJRd3V3a3lYelh3T2ZqZ3YyQVJHUjFn?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xaGpuZG1sRlJYMWx6TEtvOVdBbHRhNkctbTJqUG5pOGdldFBNb1ptMEFNbUVfQzI2U0ZjTDgtQklLZi1qRW1ITDFHaFdtTUpBWUlUWkY3MlZCQ3lzZGRSY1ZGYVN3NXM?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9reS1lcmZzX0toLXpNRTg5Qk1WbVdfcFpBX1ZlMi1oQU5vb0Z4VlpHbElhbGJib2tPYmZrY1AtR3gzUXZTVkZFSjhvUHlULW1uNGhJ?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXNsWHJVQk9ka2VmUkZNNUNHRnZFU3VZRk5hV1U5MThGV05Zd1Q3bXJGUHhPWmQyOXBWbjB0U212UkQ3TjM2aWpHUHU0cmZzdGd6eGlXeGlhT3Q2WUpKd05wRTFnWEFmeHp5czQ1M2FlMjdNWXo3YzNKWDZjMEZmZS1HbHdDU2lEVHV5bWNDNDRaSmlrV28tVXAxaw?oc=5",
+        "https://research.meta.ai/blog/muse-ember-1-1"
+      ],
+      "eventTitles": [
+        "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料 - GIGAZINE",
+        "Meta、軽量AI「Muse Ember 1.1」公開 12月15日まで無料 - UQライフ",
+        "Meta、軽量AI「Muse Ember 1.1」公開 12月15日まで無料 - Yahoo!ニュース",
+        "Meta、「Muse Ember 1.1」の長文入力向け追加課金を廃止 API料金も旧モデル比30%引き下げ - 디지털투데이",
+        "長い資料を読ませても料金が膨らみにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 - au Webポータル",
+        "長い資料を読ませても料金が膨らみにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 (テクノエッジ) - Yahoo!ニュース",
+        "長い資料を読ませても料金が増えにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 - テクノエッジ TechnoEdge",
+        "Meta「Muse」EUで提供開始、18歳以上が対象 小型モデルEmber 1.1とCarPlay対応も - innovaTopia",
+        "Meta、価格を引き下げエージェント評価スコアを引き上げたMuse Ember 1.1を発表 - Unite.AI",
+        "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-phoneworld-c9e176996c47ae34dca2",
+      "rank": 2,
+      "title": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+      "originalTitle": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+      "summary": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 PhoneWorld",
+      "points": [
+        "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 PhoneWorld",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "PhoneWorld",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-09T03:57:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemZUZE9feXZHMFZMVWlpb054Y1hxbHBfOTh1YlNYdVg1M29fLTNVWVdjbUphMmo2ZFVIaDMzeUItNGl3c3VUNUdzOEVwa1B5MDFmVHEwalBranVpcC1EMkRBSnRycWJ1M0ZkLWhnRHdpZ0lkYjVXYi13VENGUDVGNzR4OXhRbmk1YkR4bnFtX3g?oc=5",
+      "impactScore": 85,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "gihyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ1hpdHphX3lEeHVWX3A0aThnOTBKSmNITXRYQy1aOU5yOUgzUnZmNFNsVjhOSFBiYVNZaU84bXFZcGxUUUN2RWFta3lENDJIRlZJWl9BaTlWVmVsUWFFQTREaTQ?oc=5"
+          "name": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5"
         },
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NUxXaEpzb0tvM2o4c2NpYkhxQXZHeXptUUdSZHFSTXkzXzF4LTFqWWZXYUdpVlE5N0NpYTFrMHhOaHdKd3Q1dTAzR2M3eV9BQ3lQUHJQNWtndnVkWnEyRk80OWo2TUFINFZwSml0UjRmS25KZ2ZQNnA3ZVhrX0E?oc=5"
-        },
-        {
-          "name": "Impress Watch",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kWjhZZE13OUlkRWFzTEFWcS1kd3pLMHFIZnZmcVl2OXBwMEhfZ0pGZnVXM1pjc2lUYm1IQ2lRNkxFUllMcndjalg3MVJQcmlEV2NtUzFDSW5jbzFleldCTkozaUk?oc=5"
+          "name": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSm9lSGFmMkZFYUZYSXFpZDRYWFAtSGNSUVczbnEyYm9fTlNqWTViUV9qZVFLdW5PUGhNMEZxQ1VfOGFaV1dMU3VfXy1MS1RDSmk3dFVsZkY0aHhUN3ZMUXVCV3A2N1pQNWdwVFR1Z19CTldJMGJaaFNLNF85NHFNLUM3b0ZUVmxZdkVham1BR1JGemdMYkdTd1prcmF0RUhJT3hPSy1lbVEta3RWNzFTVEZIWW1iS0VSQTVaSkNqdjZIR2l3X3QzaFdfc2ZJRERkU0Rn?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ1hpdHphX3lEeHVWX3A0aThnOTBKSmNITXRYQy1aOU5yOUgzUnZmNFNsVjhOSFBiYVNZaU84bXFZcGxUUUN2RWFta3lENDJIRlZJWl9BaTlWVmVsUWFFQTREaTQ?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NUxXaEpzb0tvM2o4c2NpYkhxQXZHeXptUUdSZHFSTXkzXzF4LTFqWWZXYUdpVlE5N0NpYTFrMHhOaHdKd3Q1dTAzR2M3eV9BQ3lQUHJQNWtndnVkWnEyRk80OWo2TUFINFZwSml0UjRmS25KZ2ZQNnA3ZVhrX0E?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kWjhZZE13OUlkRWFzTEFWcS1kd3pLMHFIZnZmcVl2OXBwMEhfZ0pGZnVXM1pjc2lUYm1IQ2lRNkxFUllMcndjalg3MVJQcmlEV2NtUzFDSW5jbzFleldCTkozaUk?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tZHc0d2RxVHZPY3VoT05xdF8yS2h0WWY0VVN4VEtRY042bnNHY1o1LVJDV0VDVGxGZkpqemo3dFlpNGZEMjZ0TWpuQ0d3UnF5bEEwczZvZXBTQloycTRELUlrMmhUM1ZiVVFEUmZmeXExRDJLTUJ4SURCVzjSAXxBVV95cUxOLWR3NHdkcVR2T2N1aE9OcXRfMktodFlmNFVTeFRLUWNONm5zR2NaNS1SQ1dFQ1RsRmZKanpqN3RZaTRmRDI2dE1qbkNHd1JxeWxBMHM2b2VwU0JaMnE0RC1JazJoVDNWYlVRRFJmZnlxMUQyS01CeElEQlc4?oc=5",
-        "https://itmedia.co.jp/news/article/2612/08/2000003808",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRDhJc1U3NmpuVXBSN1NDVTFYbVlSZXFCbzQ4ODdwTjRiSEx0ZjlweVc3dTJOai1UZGJrTUVyM09oNTh2OS1zcnBoZ3VpUG1VLWwwUUh0V3RHajJ6VWttV2lJelo4MXVZN3c?oc=5"
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemZUZE9feXZHMFZMVWlpb054Y1hxbHBfOTh1YlNYdVg1M29fLTNVWVdjbUphMmo2ZFVIaDMzeUItNGl3c3VUNUdzOEVwa1B5MDFmVHEwalBranVpcC1EMkRBSnRycWJ1M0ZkLWhnRHdpZ0lkYjVXYi13VENGUDVGNzR4OXhRbmk1YkR4bnFtX3g?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSm9lSGFmMkZFYUZYSXFpZDRYWFAtSGNSUVczbnEyYm9fTlNqWTViUV9qZVFLdW5PUGhNMEZxQ1VfOGFaV1dMU3VfXy1MS1RDSmk3dFVsZkY0aHhUN3ZMUXVCV3A2N1pQNWdwVFR1Z19CTldJMGJaaFNLNF85NHFNLUM3b0ZUVmxZdkVham1BR1JGemdMYkdTd1prcmF0RUhJT3hPSy1lbVEta3RWNzFTVEZIWW1iS0VSQTVaSkNqdjZIR2l3X3QzaFdfc2ZJRERkU0Rn?oc=5"
       ],
       "eventTitles": [
-        "OpenAI、Notion、Microsoft、NVIDIA、AIエージェント間でコンテキストを相互運用する「Interoperable Context」の推進を提言 - gihyo.jp",
-        "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す（Impress Watch） - Yahoo!ニュース",
-        "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す - Impress Watch",
-        "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように - Infoseek",
-        "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-        "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように - ITmedia"
+        "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+        "‘Humanity has lost control’: Microsoft calls for urgent AI regulation - The Seattle Times",
+        "Microsoft President Advocates for Strengthened AI Regulation, Recommending Granting Governments the Power to Halt the Release of Dangerous Models - 富途牛牛"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-08-2000003811",
+      "id": "openai-https-openai-com-index-vulnerability-response-with-ai",
       "rank": 3,
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-      "originalTitle": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-      "summary": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "points": [
-        "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "impactScore": 82,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://openai.com/index/vulnerability-response-with-ai"
+      ],
+      "eventTitles": [
+        "Scaling a coordinated response to critical vulnerabilities"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-atlas",
+      "rank": 4,
+      "title": "Atlas: A World Model for Spatial Intelligence",
+      "originalTitle": "Atlas: A World Model for Spatial Intelligence",
+      "summary": "Introducing Atlas, our new omni world model for spatial intelligence.",
+      "points": [
+        "Introducing Atlas, our new omni world model for spatial intelligence.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/atlas",
+      "impactScore": 80,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "World Labs",
+          "url": "https://worldlabs.ai/blog/atlas-realtime"
+        }
+      ],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/atlas",
+        "https://worldlabs.ai/blog/atlas-realtime",
+        "https://worldlabs.ai/blog/atlas-paper"
+      ],
+      "eventTitles": [
+        "Atlas: A World Model for Spatial Intelligence",
+        "Frameboy: Atlas in Real-time",
+        "Atlas: Autoregressive View Synthesis from Reconstruction to Generation"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-funding-2026",
+      "rank": 5,
+      "title": "World Labs Announces New Funding",
+      "originalTitle": "World Labs Announces New Funding",
+      "summary": "An update on our vision for spatial intelligence in 2026.",
+      "points": [
+        "An update on our vision for spatial intelligence in 2026.",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-08T01:42:11.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/08/2000003811",
-      "impactScore": 76,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Publickey",
-          "url": "https://publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html"
-        },
-        {
-          "name": "Publickey",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3VqQl9DN201cVU0d29TUlhxaGxYY2JDX3A0QzlsamFhQjFKcUFXTS0yU1pNQkhjaVhTMjNOcDVXOHBLNXIzdGg3ZkpBRlhKS18zcEZJQ05RSGlJOGQtS3NKS0V4Y1lsdV9peE53dWNsQThFMUZUQ24zdEY?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://itmedia.co.jp/news/article/2612/08/2000003811",
-        "https://publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3VqQl9DN201cVU0d29TUlhxaGxYY2JDX3A0QzlsamFhQjFKcUFXTS0yU1pNQkhjaVhTMjNOcDVXOHBLNXIzdGg3ZkpBRlhKS18zcEZJQ05RSGlJOGQtS3NKS0V4Y1lsdV9peE53dWNsQThFMUZUQ24zdEY?oc=5"
-      ],
-      "eventTitles": [
-        "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-        "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-        "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 - Publickey"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-08-2000003819",
-      "rank": 4,
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "originalTitle": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
-      "points": [
-        "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-08T03:19:32.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/08/2000003819",
-      "impactScore": 74,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVnFZUml4MXNHVW90eEk4Vkc5OVFUOGliZHViSl9aWUFubDdNRVVETjNTRHhKbXFaZ0lCQjlrMWJETnBWc0ZWbzhOU1JJVV9VYVRXT2ZhdVdfR19BcFJubXdMQmtxWldZVk5tVThVazE3ajI4S2RRNWMxY2tPZw?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xVnFZUml4MXNHVW90eEk4Vkc5OVFUOGliZHViSl9aWUFubDdNRVVETjNTRHhKbXFaZ0lCQjlrMWJETnBWc0ZWbzhOU1JJVV9VYVRXT2ZhdVdfR19BcFJubXdMQmtxWldZVk5tVThVazE3ajI4S2RRNWMxY2tPZw?oc=5",
-        "https://itmedia.co.jp/news/article/2612/08/2000003819",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTkxRby1Qc1p4WGYzWVk2VkxwUjh3clNNVms1SWE2SnNUR3RVcDZOOUJsa2F6ZXJORG5SbFlhQzc1RzVrdEpJWld3SFJTMkVOY0FvQUVOMEM1cVExbEVIamZyM2V3VHE1M2c?oc=5"
-      ],
-      "eventTitles": [
-        "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成（画像）（2/2枚目） - ITmedia",
-        "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-        "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 - ITmedia"
-      ]
-    },
-    {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-developers-tools-kaggle-ai-evaluation-inten",
-      "rank": 5,
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "points": [
-        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Google AI",
+      "source": "World Labs",
       "sourceType": "official",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "impactScore": 71,
-      "impactLabel": "中",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/funding-2026",
+      "impactScore": 78,
+      "impactLabel": "大",
       "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027"
+        "https://worldlabs.ai/blog/funding-2026"
       ],
       "eventTitles": [
-        "Join Google and Kaggle’s new AI Evaluation Intensive"
+        "World Labs Announces New Funding"
       ]
     },
     {
-      "id": "the-decoder-https-the-decoder-com-p-43810",
+      "id": "techcrunch-ai-https-techcrunch-com-p-3196616",
       "rank": 6,
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "originalTitle": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "originalTitle": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "points": [
-        "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews wit",
-        "The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decoder .",
+        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+        "It is calling for immediate regulation of AI labs building dangerous models.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+      ],
+      "eventTitles": [
+        "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-announcing-the-world-api",
+      "rank": 7,
+      "title": "Announcing the World API",
+      "originalTitle": "Announcing the World API",
+      "summary": "A public API for generating explorable 3D worlds from text, images, and video — bringing Marble&#x27;s world modeling capabilities into your applications.",
+      "points": [
+        "A public API for generating explorable 3D worlds from text, images, and video — bringing Marble&#x27;s world modeling capabilities into your applications.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/announcing-the-world-api",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/announcing-the-world-api"
+      ],
+      "eventTitles": [
+        "Announcing the World API"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-09-2000003848",
+      "rank": 8,
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "originalTitle": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "summary": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+      "points": [
+        "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-07T15:37:59.000Z",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
-      "impactScore": 70,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check"
-      ],
-      "eventTitles": [
-        "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3195839",
-      "rank": 7,
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "originalTitle": "Cohere updates its open source transcription model, launches a nano version",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "points": [
-        "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-07T14:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "impactScore": 67,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
-      ],
-      "eventTitles": [
-        "Cohere updates its open source transcription model, launches a nano version"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-08-2000003814",
-      "rank": 8,
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "originalTitle": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "summary": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
-      "points": [
-        "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
       "source": "ITmedia AI+",
       "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-08T02:47:55.000Z",
-      "url": "https://itmedia.co.jp/aiplus/article/2612/08/2000003814",
-      "impactScore": 66,
-      "impactLabel": "中",
+      "category": "安全性",
+      "publishedAt": "2026-12-08T21:53:09.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/09/2000003848",
+      "impactScore": 77,
+      "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
           "name": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISEIyRFB3LXZLUDloa3V5RWM0SlBKdklwV0Z6Y05zblBseWJkT1piWVAweXdSRzRoUDRvMXBwX2FDQzRDakl3VnJVMjczcEI3YW5MZVJlNTNYUHZidTEwb296eUdkZVVfZHoybks0cUNXQ3BYVTNCNEJiVlh5UVXSAX9BVV95cUxNSEhCMkRQdy12S1A5aGt1eUVjNEpQSnZJcFdGemNOc25QbHliZE9aYllQMHl3Ukc0aFA0bzFwcF9hQ0M0Q2pJd1ZyVTI3M3BCN2FuTGVSZTUzWFB2YnUxMG9venlHZGVVX2R6Mm5LNHFDV0NwWFUzQjRCYlZYeVFV?oc=5"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMVpjbmRxR1d3TFY1WEhUU01FV2dSeEstSkZ1TzloSE1ZbF9fakVjSDRqZDN1ZVgzQlJMc0s3YVJWblZMbFV6Ym1ZLXVhUUxTN2RabXNSRnMyRUZRMGdNSElhWW1Dak8yR3NRSg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGcyMHM5QkM5M3FQWjJNZmVGTmdYLTdfMVlIS3pFSFpSU1ZjQWJ3a1NVdnlrOEZJNUk2Sks5ZFA4WldZT3VoOG12Y0QwYzFGYWpBNzZlQjhnRUl0ZGxQOFBvTjJLNlJWSmdrcldINTlYUm5uTGs3WGd6cW7SAXxBVV95cUxNYlBnMjBzOUJDOTNxUFoyTWZlRk5nWC03XzFZSEt6RUhaUlNWY0Fid2tTVXZ5azhGSTVJNkpLOWRQOFpXWU91aDhtdmNEMGMxRmFqQTc2ZUI4Z0VJdGRsUDhQb04ySzZSVkpna3JXSDU5WFJubkxrN1hnenFu?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ISEIyRFB3LXZLUDloa3V5RWM0SlBKdklwV0Z6Y05zblBseWJkT1piWVAweXdSRzRoUDRvMXBwX2FDQzRDakl3VnJVMjczcEI3YW5MZVJlNTNYUHZidTEwb296eUdkZVVfZHoybks0cUNXQ3BYVTNCNEJiVlh5UVXSAX9BVV95cUxNSEhCMkRQdy12S1A5aGt1eUVjNEpQSnZJcFdGemNOc25QbHliZE9aYllQMHl3Ukc0aFA0bzFwcF9hQ0M0Q2pJd1ZyVTI3M3BCN2FuTGVSZTUzWFB2YnUxMG9venlHZGVVX2R6Mm5LNHFDV0NwWFUzQjRCYlZYeVFV?oc=5",
-        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDMVlNTXdXVm1wa2FMMHZwdE5obU9EcDdKbGc1TWo0aGhfLWt5Y01XVjh3WXNQWXBuSVRWcnpVdzJKRWstV2VDMGUyaW1ra25rQzdIWGNPbVlMS3RDZVZUNWR5SzJSYmZwSDRxQlM1M0NFWFpneVFiZQ?oc=5",
-        "https://itmedia.co.jp/aiplus/article/2612/08/2000003814",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMVpjbmRxR1d3TFY1WEhUU01FV2dSeEstSkZ1TzloSE1ZbF9fakVjSDRqZDN1ZVgzQlJMc0s3YVJWblZMbFV6Ym1ZLXVhUUxTN2RabXNSRnMyRUZRMGdNSElhWW1Dak8yR3NRSg?oc=5"
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGcyMHM5QkM5M3FQWjJNZmVGTmdYLTdfMVlIS3pFSFpSU1ZjQWJ3a1NVdnlrOEZJNUk2Sks5ZFA4WldZT3VoOG12Y0QwYzFGYWpBNzZlQjhnRUl0ZGxQOFBvTjJLNlJWSmdrcldINTlYUm5uTGs3WGd6cW7SAXxBVV95cUxNYlBnMjBzOUJDOTNxUFoyTWZlRk5nWC03XzFZSEt6RUhaUlNWY0Fid2tTVXZ5azhGSTVJNkpLOWRQOFpXWU91aDhtdmNEMGMxRmFqQTc2ZUI4Z0VJdGRsUDhQb04ySzZSVkpna3JXSDU5WFJubkxrN1hnenFu?oc=5",
+        "https://itmedia.co.jp/news/article/2612/09/2000003848"
       ],
       "eventTitles": [
-        "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き - Infoseek",
-        "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-        "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia"
+        "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請 - Infoseek",
+        "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-atmarkit-itmedia-co-jp-ait-articles-2612-08-news027-html",
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100538",
       "rank": 9,
-      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
-      "originalTitle": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
-      "summary": "CNCF�́A�Z�L���A��AI�G�[�W�F���g��Ղ��\\�z����I�[�v���\\�[�X�v���W�F�N�g�uOpenShell�v�̏ڍׂ����J�����B�G�[�W�F���g�𕪗����ꂽ�T���h�{�b�N�X�Ŏ��s���A�F�؏����B�����`����@�Ō����ύX�����؂���d�g�݂�������Ă���B",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by con",
       "points": [
-        "CNCF�́A�Z�L���A��AI�G�[�W�F���g��Ղ��\\�z����I�[�v���\\�[�X�v���W�F�N�g�uOpenShell�v�̏ڍׂ����J�����B�G�[�W�F���g�𕪗����ꂽ�T���h�{�b�N�X�Ŏ��s���A�F�؏����B�����`����@�Ō����ύX�",
+        "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+        "Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and e",
+        "Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving th"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-08T16:12:03.000Z",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity"
+      ],
+      "eventTitles": [
+        "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-marble-world-model",
+      "rank": 10,
+      "title": "Marble: A Multimodal World Model",
+      "originalTitle": "Marble: A Multimodal World Model",
+      "summary": "Marble, our frontier multimodal world model, is available to everyone starting today",
+      "points": [
+        "Marble, our frontier multimodal world model, is available to everyone starting today",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-07T23:00:00.000Z",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
-      "impactScore": 66,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/marble-world-model",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html"
+        "https://worldlabs.ai/blog/marble-world-model"
       ],
       "eventTitles": [
-        "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み"
-      ]
-    },
-    {
-      "id": "mit-tech-review-ai-https-www-technologyreview-com-p-1151431",
-      "rank": 10,
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is some",
-      "points": [
-        "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
-        "To get stories like this in your inbox first, sign up here .",
-        "Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working pro"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "MIT Technology Review",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-07T18:28:21.000Z",
-      "url": "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-      "impactScore": 66,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away"
-      ],
-      "eventTitles": [
-        "AI’s cryptography scare exposed a communication problem that isn’t going away"
+        "Marble: A Multimodal World Model"
       ]
     }
   ]

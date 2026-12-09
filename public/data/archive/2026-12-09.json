@@ -1,0 +1,358 @@
+{
+  "edition": "2026-12-09T06:30:00+09:00",
+  "generatedAt": "2026-12-09T06:00:58.745Z",
+  "periodStart": "2026-12-06T18:00:58.745Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 41,
+  "freshSources": 36,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 10,
+  "candidateCount": 1842,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "meta-ai-research-sitemap-https-research-meta-ai-blog-muse-ember-1-1",
+      "rank": 1,
+      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "originalTitle": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "summary": "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work",
+      "points": [
+        "Muse Ember 1.1 pushes the intelligence-efficiency frontier further: it’s smarter across agents, coding, and multimodal work",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Meta AI Research",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "impactScore": 89,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTzF1Yk1CdzdFTlNrb3RvMDJ2UzVkbm1ueVI1ZVJtcFdrNTFfcjA0OVlaLWZDZllncndFNXotdjVJbVZnVTlBY1dGQU9TSUN2eGtKR1A5S2hBVnc4RnBXeTMzVzBxQQ?oc=5"
+        },
+        {
+          "name": "UQライフ",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjNrM3lFZ1p1U3RVZUl6dWVwT3VVXzRmd2xNdTFoYzVQY2d2aDdwZFZPWGN1VjBtYXRTb3l0aW9EUEVFLV9WNW9JZU5XcFJKVHVmbW45MWZSSlcyYnB5Y3l5bHdONG5VWVZpU01ucWxKTE52MlJTWDRfWkFrbkhYYQ?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jWHdzckxUM19HbTFlMTFnQTFiNHUwNnRqcWw4YkE3QVE2TzJab2VsQkZLMGFTTTI4b0U0eXBTRUdZTlIzd3Znc3F5RHNSM0tDX0lOb09Nc3QxdGozOV9lazlDYlBDOWxBdkhfRlpHNDA3WWR5dXl1ZDIzV2hqeG8?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CTzF1Yk1CdzdFTlNrb3RvMDJ2UzVkbm1ueVI1ZVJtcFdrNTFfcjA0OVlaLWZDZllncndFNXotdjVJbVZnVTlBY1dGQU9TSUN2eGtKR1A5S2hBVnc4RnBXeTMzVzBxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjNrM3lFZ1p1U3RVZUl6dWVwT3VVXzRmd2xNdTFoYzVQY2d2aDdwZFZPWGN1VjBtYXRTb3l0aW9EUEVFLV9WNW9JZU5XcFJKVHVmbW45MWZSSlcyYnB5Y3l5bHdONG5VWVZpU01ucWxKTE52MlJTWDRfWkFrbkhYYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jWHdzckxUM19HbTFlMTFnQTFiNHUwNnRqcWw4YkE3QVE2TzJab2VsQkZLMGFTTTI4b0U0eXBTRUdZTlIzd3Znc3F5RHNSM0tDX0lOb09Nc3QxdGozOV9lazlDYlBDOWxBdkhfRlpHNDA3WWR5dXl1ZDIzV2hqeG8?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1JhVDBvWENDYnJYSGJyVEhEa0p4bkFqQlI1OGdKaGhtT3V1aEpGVHRTQUFWdkR4VVMwSU91Tm9JcDAwR0gzOWpMYzBfYm9qV2kyTDR6eF9VMTJCajdibHRjU2Q1cThad3d6YUtOaTdlclpUSTVNOE93MmFIVTBZR0JWbFV1cGt4MFlxTkh4SG52VDBKbUdua2FaUFVmTXdKeXYtZ081X3JQb0VuSE5kakJkQmltUE5vUllYU1luRldjTmhXcURmVG9VTlM?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sNUo2RGFvc25YdWRDYjZqS1EtOG5BRDVmWm5uM0MtZ1lZMnJob2NyWUdFUERfV3p5MlM3WGxsUkdMZnhvS05ldTZrN2s3NnRka2loVWo0bXJTV3l6NWphZ3MwSndMb1FtVF9TUm9n?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDJJakotSUxMUXRjTVlQZWpNdzNDZWVUd2dMaXQ0N3NDckJvajFaaWxMb2ZELTFxNTZKcHpSMW1Hd3hSZjljOGZTb0pCX0c1Q2c3ZV9iQUFfSmRqaHZfQmczQzU5YVJ5YmR3VmwyU0xCUDBxdmxSTlJRd3V3a3lYelh3T2ZqZ3YyQVJHUjFn?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xaGpuZG1sRlJYMWx6TEtvOVdBbHRhNkctbTJqUG5pOGdldFBNb1ptMEFNbUVfQzI2U0ZjTDgtQklLZi1qRW1ITDFHaFdtTUpBWUlUWkY3MlZCQ3lzZGRSY1ZGYVN3NXM?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9reS1lcmZzX0toLXpNRTg5Qk1WbVdfcFpBX1ZlMi1oQU5vb0Z4VlpHbElhbGJib2tPYmZrY1AtR3gzUXZTVkZFSjhvUHlULW1uNGhJ?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXNsWHJVQk9ka2VmUkZNNUNHRnZFU3VZRk5hV1U5MThGV05Zd1Q3bXJGUHhPWmQyOXBWbjB0U212UkQ3TjM2aWpHUHU0cmZzdGd6eGlXeGlhT3Q2WUpKd05wRTFnWEFmeHp5czQ1M2FlMjdNWXo3YzNKWDZjMEZmZS1HbHdDU2lEVHV5bWNDNDRaSmlrV28tVXAxaw?oc=5",
+        "https://research.meta.ai/blog/muse-ember-1-1"
+      ],
+      "eventTitles": [
+        "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料 - GIGAZINE",
+        "Meta、軽量AI「Muse Ember 1.1」公開 12月15日まで無料 - UQライフ",
+        "Meta、軽量AI「Muse Ember 1.1」公開 12月15日まで無料 - Yahoo!ニュース",
+        "Meta、「Muse Ember 1.1」の長文入力向け追加課金を廃止 API料金も旧モデル比30%引き下げ - 디지털투데이",
+        "長い資料を読ませても料金が膨らみにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 - au Webポータル",
+        "長い資料を読ませても料金が膨らみにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 (テクノエッジ) - Yahoo!ニュース",
+        "長い資料を読ませても料金が増えにくい小型AIモデル、Metaが「Muse Ember 1.1」公開 12月15日まで無料 - テクノエッジ TechnoEdge",
+        "Meta「Muse」EUで提供開始、18歳以上が対象 小型モデルEmber 1.1とCarPlay対応も - innovaTopia",
+        "Meta、価格を引き下げエージェント評価スコアを引き上げたMuse Ember 1.1を発表 - Unite.AI",
+        "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-phoneworld-c9e176996c47ae34dca2",
+      "rank": 2,
+      "title": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+      "originalTitle": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+      "summary": "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 PhoneWorld",
+      "points": [
+        "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 PhoneWorld",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "PhoneWorld",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-09T03:57:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemZUZE9feXZHMFZMVWlpb054Y1hxbHBfOTh1YlNYdVg1M29fLTNVWVdjbUphMmo2ZFVIaDMzeUItNGl3c3VUNUdzOEVwa1B5MDFmVHEwalBranVpcC1EMkRBSnRycWJ1M0ZkLWhnRHdpZ0lkYjVXYi13VENGUDVGNzR4OXhRbmk1YkR4bnFtX3g?oc=5",
+      "impactScore": 85,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5"
+        },
+        {
+          "name": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSm9lSGFmMkZFYUZYSXFpZDRYWFAtSGNSUVczbnEyYm9fTlNqWTViUV9qZVFLdW5PUGhNMEZxQ1VfOGFaV1dMU3VfXy1MS1RDSmk3dFVsZkY0aHhUN3ZMUXVCV3A2N1pQNWdwVFR1Z19CTldJMGJaaFNLNF85NHFNLUM3b0ZUVmxZdkVham1BR1JGemdMYkdTd1prcmF0RUhJT3hPSy1lbVEta3RWNzFTVEZIWW1iS0VSQTVaSkNqdjZIR2l3X3QzaFdfc2ZJRERkU0Rn?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemZUZE9feXZHMFZMVWlpb054Y1hxbHBfOTh1YlNYdVg1M29fLTNVWVdjbUphMmo2ZFVIaDMzeUItNGl3c3VUNUdzOEVwa1B5MDFmVHEwalBranVpcC1EMkRBSnRycWJ1M0ZkLWhnRHdpZ0lkYjVXYi13VENGUDVGNzR4OXhRbmk1YkR4bnFtX3g?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSm9lSGFmMkZFYUZYSXFpZDRYWFAtSGNSUVczbnEyYm9fTlNqWTViUV9qZVFLdW5PUGhNMEZxQ1VfOGFaV1dMU3VfXy1MS1RDSmk3dFVsZkY0aHhUN3ZMUXVCV3A2N1pQNWdwVFR1Z19CTldJMGJaaFNLNF85NHFNLUM3b0ZUVmxZdkVham1BR1JGemdMYkdTd1prcmF0RUhJT3hPSy1lbVEta3RWNzFTVEZIWW1iS0VSQTVaSkNqdjZIR2l3X3QzaFdfc2ZJRERkU0Rn?oc=5"
+      ],
+      "eventTitles": [
+        "‘Humanity Has Lost Control’: Microsoft’s Brad Smith Pushes Congress for AI Regulation by Mid-2027 - PhoneWorld",
+        "‘Humanity has lost control’: Microsoft calls for urgent AI regulation - The Seattle Times",
+        "Microsoft President Advocates for Strengthened AI Regulation, Recommending Granting Governments the Power to Halt the Release of Dangerous Models - 富途牛牛"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-index-vulnerability-response-with-ai",
+      "rank": 3,
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "points": [
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "impactScore": 82,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://openai.com/index/vulnerability-response-with-ai"
+      ],
+      "eventTitles": [
+        "Scaling a coordinated response to critical vulnerabilities"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-atlas",
+      "rank": 4,
+      "title": "Atlas: A World Model for Spatial Intelligence",
+      "originalTitle": "Atlas: A World Model for Spatial Intelligence",
+      "summary": "Introducing Atlas, our new omni world model for spatial intelligence.",
+      "points": [
+        "Introducing Atlas, our new omni world model for spatial intelligence.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/atlas",
+      "impactScore": 80,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "World Labs",
+          "url": "https://worldlabs.ai/blog/atlas-realtime"
+        }
+      ],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/atlas",
+        "https://worldlabs.ai/blog/atlas-realtime",
+        "https://worldlabs.ai/blog/atlas-paper"
+      ],
+      "eventTitles": [
+        "Atlas: A World Model for Spatial Intelligence",
+        "Frameboy: Atlas in Real-time",
+        "Atlas: Autoregressive View Synthesis from Reconstruction to Generation"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-funding-2026",
+      "rank": 5,
+      "title": "World Labs Announces New Funding",
+      "originalTitle": "World Labs Announces New Funding",
+      "summary": "An update on our vision for spatial intelligence in 2026.",
+      "points": [
+        "An update on our vision for spatial intelligence in 2026.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/funding-2026",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/funding-2026"
+      ],
+      "eventTitles": [
+        "World Labs Announces New Funding"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3196616",
+      "rank": 6,
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "originalTitle": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "points": [
+        "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+        "It is calling for immediate regulation of AI labs building dangerous models.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+      ],
+      "eventTitles": [
+        "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-announcing-the-world-api",
+      "rank": 7,
+      "title": "Announcing the World API",
+      "originalTitle": "Announcing the World API",
+      "summary": "A public API for generating explorable 3D worlds from text, images, and video — bringing Marble&#x27;s world modeling capabilities into your applications.",
+      "points": [
+        "A public API for generating explorable 3D worlds from text, images, and video — bringing Marble&#x27;s world modeling capabilities into your applications.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/announcing-the-world-api",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/announcing-the-world-api"
+      ],
+      "eventTitles": [
+        "Announcing the World API"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-09-2000003848",
+      "rank": 8,
+      "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "originalTitle": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
+      "summary": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+      "points": [
+        "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするAIの民間利用制限、自律的な自己改良の禁止などを提案している。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-08T21:53:09.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/09/2000003848",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGcyMHM5QkM5M3FQWjJNZmVGTmdYLTdfMVlIS3pFSFpSU1ZjQWJ3a1NVdnlrOEZJNUk2Sks5ZFA4WldZT3VoOG12Y0QwYzFGYWpBNzZlQjhnRUl0ZGxQOFBvTjJLNlJWSmdrcldINTlYUm5uTGs3WGd6cW7SAXxBVV95cUxNYlBnMjBzOUJDOTNxUFoyTWZlRk5nWC03XzFZSEt6RUhaUlNWY0Fid2tTVXZ5azhGSTVJNkpLOWRQOFpXWU91aDhtdmNEMGMxRmFqQTc2ZUI4Z0VJdGRsUDhQb04ySzZSVkpna3JXSDU5WFJubkxrN1hnenFu?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iUGcyMHM5QkM5M3FQWjJNZmVGTmdYLTdfMVlIS3pFSFpSU1ZjQWJ3a1NVdnlrOEZJNUk2Sks5ZFA4WldZT3VoOG12Y0QwYzFGYWpBNzZlQjhnRUl0ZGxQOFBvTjJLNlJWSmdrcldINTlYUm5uTGs3WGd6cW7SAXxBVV95cUxNYlBnMjBzOUJDOTNxUFoyTWZlRk5nWC03XzFZSEt6RUhaUlNWY0Fid2tTVXZ5azhGSTVJNkpLOWRQOFpXWU91aDhtdmNEMGMxRmFqQTc2ZUI4Z0VJdGRsUDhQb04ySzZSVkpna3JXSDU5WFJubkxrN1hnenFu?oc=5",
+        "https://itmedia.co.jp/news/article/2612/09/2000003848"
+      ],
+      "eventTitles": [
+        "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請 - Infoseek",
+        "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請"
+      ]
+    },
+    {
+      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100538",
+      "rank": 9,
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "originalTitle": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by con",
+      "points": [
+        "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+        "Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and e",
+        "Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving th"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "NVIDIA",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-08T16:12:03.000Z",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity"
+      ],
+      "eventTitles": [
+        "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-marble-world-model",
+      "rank": 10,
+      "title": "Marble: A Multimodal World Model",
+      "originalTitle": "Marble: A Multimodal World Model",
+      "summary": "Marble, our frontier multimodal world model, is available to everyone starting today",
+      "points": [
+        "Marble, our frontier multimodal world model, is available to everyone starting today",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-09T03:16:53.327Z",
+      "url": "https://worldlabs.ai/blog/marble-world-model",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/marble-world-model"
+      ],
+      "eventTitles": [
+        "Marble: A Multimodal World Model"
+      ]
+    }
+  ]
+}
