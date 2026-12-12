@@ -1,519 +1,377 @@
 {
-  "edition": "2026-12-11T06:30:00+09:00",
-  "generatedAt": "2026-12-11T11:01:41.201Z",
-  "periodStart": "2026-12-08T23:01:41.201Z",
+  "edition": "2026-12-12T06:30:00+09:00",
+  "generatedAt": "2026-12-12T11:19:59.820Z",
+  "periodStart": "2026-12-09T23:19:59.820Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 41,
-  "freshSources": 37,
+  "successfulSources": 39,
+  "freshSources": 35,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 10,
-  "candidateCount": 2018,
+  "candidateCount": 1559,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-11-2000003953",
+      "id": "google-news-asia-models-brief-ia-9eeaea60a662acd88b66",
       "rank": 1,
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "originalTitle": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
+      "title": "Alibaba unveils Qwen-SVG for coding media creation - Brief IA",
+      "originalTitle": "Alibaba unveils Qwen-SVG for coding media creation - Brief IA",
+      "summary": "Alibaba unveils Qwen-SVG for coding media creation Brief IA",
       "points": [
-        "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
+        "Alibaba unveils Qwen-SVG for coding media creation Brief IA",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "ITmedia AI+",
+      "source": "Brief IA",
       "sourceType": "media",
       "category": "開発者向け",
-      "publishedAt": "2026-12-11T03:32:56.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/11/2000003953",
-      "impactScore": 89,
-      "impactLabel": "特大",
+      "publishedAt": "2026-12-11T18:27:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5",
+      "impactScore": 72,
+      "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "GIGAZINE",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVkZJUHlkYVhETWk0Y0pEVWVfOFFNNjFfemhjYW9JOGdmNDZveUY5SGRSYkxQZk5wdmFua0NuM1F1TG9MWTR1SUpqMmppUllFall2V0ZTcm5JMmtFMG1TcUo0anBLQ2t5Tnh4ZQ?oc=5"
+          "name": "Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lnNWsxblhRRF9oUUp4YmZqY29CdWZIbVg3SF9LX1NuWjVqSGtWT3FCMF90VmNUdkRHYWtXOWtSTkRFNUtKTmZpcU96OU8yQS1sbXRuNGZNaGpjaXZaQ2pYMmpqV1Zzb1BLWXA1SkJmeTA0QVJKLUx2NE5nX2dxNmlyMG9md2RJbmc1Ng?oc=5"
         },
         {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSW1pRFhqeE9hNl92UDJwTEQxYzdLRVQwd09nWXMtcHBwRjZCTHRfVXp0d1lTZVBWLWlmTFFpNW54UTVpOUtFVmZOckduMWdteGhSZnFIOFhQdXlkTlZNWll3R0xBWmNhck1jNVVwRnlwNFY1UTVqSnJGUkJiYzQ?oc=5"
+          "name": "Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSW4xSWU4V3c4YkgtRURVMTVFT1ZxNDhPbjltS3J5b01LLUFQRjYxbmtocEJYcFdBT1hXV1p1OVpEQm54dTlyOUU2eU05bW52QkE1T2tXVjQtWWhadGJ0TVNva3JkN3hGd2lhQ0ZOdUROSVRDZHNERGRFQmpzTGMyT3h5T2loWVBDN2s2SG5Md3pWMnpkUWxqVVY3RENLNkswTk9vN0xWQXZEUGxsM1Z3WDFmSnI5UGNacm1oR0dfVQ?oc=5"
         },
         {
-          "name": "ケータイ Watch",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16eng5M05icDMxOXcyTTZmcUJNelB5eGtGOHNESUJQR1RfTHhfNWFkVXBIcC12NnpRUWpCUlpvQUJjRzBkbHZVZVRnU1NyTUxzdjF3cTkyU3N4VGxIemxhcGJBaHRLaUk?oc=5"
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ybkN0WXlVUGZkanF4YUpVMnAxQXNkVHdHQ3VYRzVmNDJSTDd1amhwYUpzR3RMSHZ6aTBsNFp4VEhIU3lFbS1JRUZMSGJsRDlNZnVWenpDOWYzUXhESkVHVTZyb1hodVVHb0E?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVkZJUHlkYVhETWk0Y0pEVWVfOFFNNjFfemhjYW9JOGdmNDZveUY5SGRSYkxQZk5wdmFua0NuM1F1TG9MWTR1SUpqMmppUllFall2V0ZTcm5JMmtFMG1TcUo0anBLQ2t5Tnh4ZQ?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSW1pRFhqeE9hNl92UDJwTEQxYzdLRVQwd09nWXMtcHBwRjZCTHRfVXp0d1lTZVBWLWlmTFFpNW54UTVpOUtFVmZOckduMWdteGhSZnFIOFhQdXlkTlZNWll3R0xBWmNhck1jNVVwRnlwNFY1UTVqSnJGUkJiYzQ?oc=5",
-        "https://itmedia.co.jp/news/article/2612/11/2000003953",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16eng5M05icDMxOXcyTTZmcUJNelB5eGtGOHNESUJQR1RfTHhfNWFkVXBIcC12NnpRUWpCUlpvQUJjRzBkbHZVZVRnU1NyTUxzdjF3cTkyU3N4VGxIemxhcGJBaHRLaUk?oc=5",
-        "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors"
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWwwX0JOYjRkR0NWMDFXMkZETGJfWFd3d1NVRnhnMXBXMENURHQzdUdwVmtOX2JwbWVlVmdydl9vLS1rWHBmWU5YQldzT3JhWHVFQ19zOE90R09ZU0ZqdEVZcW55YXQtYTN5YW1XMDB2Q3lJYjhPY3MzcG1SN1g3S0JLcUFhaWJEZkEyT290UTlhMnc?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lnNWsxblhRRF9oUUp4YmZqY29CdWZIbVg3SF9LX1NuWjVqSGtWT3FCMF90VmNUdkRHYWtXOWtSTkRFNUtKTmZpcU96OU8yQS1sbXRuNGZNaGpjaXZaQ2pYMmpqV1Zzb1BLWXA1SkJmeTA0QVJKLUx2NE5nX2dxNmlyMG9md2RJbmc1Ng?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSW4xSWU4V3c4YkgtRURVMTVFT1ZxNDhPbjltS3J5b01LLUFQRjYxbmtocEJYcFdBT1hXV1p1OVpEQm54dTlyOUU2eU05bW52QkE1T2tXVjQtWWhadGJ0TVNva3JkN3hGd2lhQ0ZOdUROSVRDZHNERGRFQmpzTGMyT3h5T2loWVBDN2s2SG5Md3pWMnpkUWxqVVY3RENLNkswTk9vN0xWQXZEUGxsM1Z3WDFmSnI5UGNacm1oR0dfVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ybkN0WXlVUGZkanF4YUpVMnAxQXNkVHdHQ3VYRzVmNDJSTDd1amhwYUpzR3RMSHZ6aTBsNFp4VEhIU3lFbS1JRUZMSGJsRDlNZnVWenpDOWYzUXhESkVHVTZyb1hodVVHb0E?oc=5",
+        "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGN6UEZvQ3ZzOGNxclFHdnBnMm5VR1Zlc05MVjhhU1hRMkRxaVdfZ2FjRHpUYU5pVEQ3TXFzNU50NVluZzlid1p4eVEtdHowWFdQQTJEOEYxb216OXZjWDZMNkVyOE5JUm9BYlA0Yk1GU1g4VS1CWm5wNU5jNklYLUNBSWctVVJjUUticVkxbjliSVF6OHRjVW54ZmtwUHRvZXlWUDJZa3oxWXlvMkVDbVpQcDFBdDMyR1oxbEJB?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1UVgycW1uSkNQMm1OenNwaTFwS240bGU5WUFLUHFBUDh0SlhHcjhmV1NCTUM5QzAyMWhwX202c014Y0ZoY3hKblRTWHRQcklzMS0xeGNDQ2dFMmNxd2RrQkEzczNLNERoU3RqUUxsVnU0S1J5a254TVJBbGtHSWJmS3pLbkM4UlJZc3NkMA?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmWVB6Rlg4aHQ0ME1xSmlFbUlDQ05Xa1VnSWJzUXBhNUI4LW5GVWFXbjQ4QlFfellCVUZJaXE2V0tkLUU1eHpuTkxJS09uNWNwdjlUOEV3M1Y?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dFpuT0FwQ25iWkhIRkdDdWdiWWtjNHNNa2d0U1JXcnNXUW9DTmQwTmlkakhDMTY1QlpsU0xKWlliZkhXdWZ3LVJTM0tPZllYLVBMa0NGYXVBdVhTdnpWWDFWV0tubkJmZDhIWmI1LVo0ZWxyU2c?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlOGo4UWFyeFF2Ty1lbDZNZWd1c2NRUWZySTdTZHhSbm45ZjMtWHM2S1B5aHJVZjBCMHYweTFLc2lGNnFYaHVQUTFsc0ZmUkRxVVFuVEc2bFgwQnQycFBJeGhrRkNMS19YdVFKelRNSWlPRl9PYVpoRnRGY05hZw?oc=5"
       ],
       "eventTitles": [
-        "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い - GIGAZINE",
-        "グーグル、高精度AI文字起こし「Gemini Transcribe Live 1」「Gemini Transcribe 1」発表（ケータイ Watch） - Yahoo!ニュース",
-        "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-        "グーグル、高精度AI文字起こし「Gemini Transcribe Live 1」「Gemini Transcribe 1」発表 - ケータイ Watch",
-        "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors"
+        "Alibaba unveils Qwen-SVG for coding media creation - Brief IA",
+        "Alibaba publishes Qwen-SVG research combining pictures, motion and sound in editable code - Superpower Daily",
+        "Alibaba’s Qwen team unveils Qwen-SVG, a model that builds cartoons entirely as code - Crypto Briefing",
+        "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+        "Qwen-SVG: Alibaba's AI Model for Images, Animation and Sound - KarloBag.eu",
+        "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code - The Decoder",
+        "Alibaba's Qwen-SVG packs images, video and audio into one code file - MLQ.ai",
+        "Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code - BigGo Finance",
+        "Video Generation AI \"Seedance 2.6\" Imminent? Eyes on the Gap with Alibaba's \"HappyWan\" - ASCII.jp",
+        "Alibaba's HappyWan Takes Aim at ByteDance With 45-Second AI Video and Cut-Rate Pricing - BigGo Finance",
+        "Agnes Video 3.0 Preview vs Alibaba Wan 2.7: The Wrong Wan - OrcaRouter"
       ]
     },
     {
-      "id": "google-ai-https-blog-google-products-and-platforms-products-search-search-live-visual-responses-gemi",
+      "id": "aws-machine-learning-4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
       "rank": 2,
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "originalTitle": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock . Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data. Teams that build agents write and run ",
       "points": [
-        "Google Search Live now delivers visual responses to support voice conversations.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+        "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock .",
+        "Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.",
+        "Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them."
       ],
       "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Google AI",
+      "source": "AWS Machine Learning",
       "sourceType": "official",
       "category": "プロダクト",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "impactScore": 81,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Search Engine Land",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlAyOXR4VnNCNmxHV0pHZ3BDZnQ1STJralhVVW93T1NacnRQYTY3NVpJSDljU0N1ZlJELVc4dzZBeXlkbWg5SjRhNXJZMm5pN0pPNkdEVG1ZUHRuSG9ydFBtblVLMHdwWUpmRjdlc0V2a0tFS2xaZlNYQVZ6elpCa3BmclRMRVo4RGJhQWVR?oc=5"
-        },
-        {
-          "name": "Search Engine Roundtable",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0lxazJOSktIakZyUE9rTWJmRlktMzlMN3ZkbzRNZjE2a0swOG1nTWVKQTcxZGRPMnN4azZ5Y19GWWNXOV9RWldORDAxZDZuYkQ5Y2JnNUc0cEhtYkhzUnNkOTVtYVlxcEZOQ0pmX1RiRUs0YWYtbEllRU9tUmY1d1FRUVhLTVg5TEcxaXNnR1NxQ3VxOFZLVQ?oc=5"
-        },
-        {
-          "name": "Knup.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KcnN5M2ZWRWpGbWdPNDlwZVJzN21LZU8yaWxhRDRhdElxc3BweTJlZHZUNHRjM2NQcTNTT2dzaWRxeHJpT0lmMkRWdWNadHJPa0RGcXEzZXAtR1E?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlAyOXR4VnNCNmxHV0pHZ3BDZnQ1STJralhVVW93T1NacnRQYTY3NVpJSDljU0N1ZlJELVc4dzZBeXlkbWg5SjRhNXJZMm5pN0pPNkdEVG1ZUHRuSG9ydFBtblVLMHdwWUpmRjdlc0V2a0tFS2xaZlNYQVZ6elpCa3BmclRMRVo4RGJhQWVR?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0lxazJOSktIakZyUE9rTWJmRlktMzlMN3ZkbzRNZjE2a0swOG1nTWVKQTcxZGRPMnN4azZ5Y19GWWNXOV9RWldORDAxZDZuYkQ5Y2JnNUc0cEhtYkhzUnNkOTVtYVlxcEZOQ0pmX1RiRUs0YWYtbEllRU9tUmY1d1FRUVhLTVg5TEcxaXNnR1NxQ3VxOFZLVQ?oc=5",
-        "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KcnN5M2ZWRWpGbWdPNDlwZVJzN21LZU8yaWxhRDRhdElxc3BweTJlZHZUNHRjM2NQcTNTT2dzaWRxeHJpT0lmMkRWdWNadHJPa0RGcXEzZXAtR1E?oc=5",
-        "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ME5CNnZJS09Hd3VJNXFHWXQwRldZTXhQZTY3OUFIZl91QTdDRDdxZm1BVlFKeFhNWjBUYzk2Q25fWmpKU05Ec3lCaUplNE1MTnk5YmM5UHNzRVlONHpjeUZqalJkU3FuVmJkOUJWMEs?oc=5"
-      ],
-      "eventTitles": [
-        "Google Analytics adds Search Generative AI report - Search Engine Land",
-        "Google Analytics Now Has Search Console Generative AI Metrics - Search Engine Roundtable",
-        "Search Live adds new visual responses for your voice conversations.",
-        "How to See AI Overview and AI Mode Clicks in Google Search Console - Knup.com",
-        "Google Adds API For Search Console AI Performance Data & Platform Properties - Search Engine Roundtable"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-11-2000003946",
-      "rank": 3,
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "originalTitle": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "summary": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。",
-      "points": [
-        "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-11T02:14:25.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/11/2000003946",
-      "impactScore": 75,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aGRNcHlSODNEVjZUSVRCcGx2Q0ZZcmY1bE42Tkt6MzRLQ2k4aVhqc01wTW03bVBTVzdyTHBGbVF1dnBJc05uRktXTy0xM2pUaEY2Q2hYbUdJMVUtWmNkMUVMSDloRE9jYWhKandqSkoxX2xQNGVrdVB6QlUxZw?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3JrYWxhc1h0cWNlazZJVXp4ODk5emNtQkZ0QWg4QWlYWDVmV2FhLWwydXlPY2FKYVBSNmRDclAwVnFlVm9xNmFNWXVwbnJlZDhJNkNNbE94elBtYjAzMkw5cEd5UGZicWhkX2o3RkREdERQREtuaE1wNHhUTjNCTlhxdmlpdHUwUmpGMEFB?oc=5"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM1g2Vk1lVm8tTmdwQmNNQUJ4MkpKeW5DY283RGE4Mi02eVIxVV84T3Q2RnhVZk90ZXNrS0oxc1NBNUkwRVVaOEVHcmZEV1MyOFZWWlY4cURtRlR1Vm1YZXlJNElfSS1oM0E?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aGRNcHlSODNEVjZUSVRCcGx2Q0ZZcmY1bE42Tkt6MzRLQ2k4aVhqc01wTW03bVBTVzdyTHBGbVF1dnBJc05uRktXTy0xM2pUaEY2Q2hYbUdJMVUtWmNkMUVMSDloRE9jYWhKandqSkoxX2xQNGVrdVB6QlUxZw?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WMER3RVVoZ0s2eS1GSG9leURJbXc0VHk5QmVRWjBlNXl5ZEZiYVJOU2F4UGVaQmpkQm5JVHQ3NWJ1dmFuZUN1ajlrd1FRai0xMlFtQnhrTzliMC1MeHhhblo1dTcyVVprNDJfSGdxLWRhUi1SckpJM2twRmdhZw?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWMm1jb0JLSGU1RnktOTFwS09sNEpWdTV0ZlVjeFpESTZDdDdudlRXSDN3Y2pEUTY5T25ZNEY3VWhJYUUzYVY4aE9HTmtwRENOVTIzeUFxZXZQeXUyT2hfc3YwSVZ0eU80eE5WbkxLcENCYzg3dkNfV3otVTViUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3JrYWxhc1h0cWNlazZJVXp4ODk5emNtQkZ0QWg4QWlYWDVmV2FhLWwydXlPY2FKYVBSNmRDclAwVnFlVm9xNmFNWXVwbnJlZDhJNkNNbE94elBtYjAzMkw5cEd5UGZicWhkX2o3RkREdERQREtuaE1wNHhUTjNCTlhxdmlpdHUwUmpGMEFB?oc=5",
-        "https://itmedia.co.jp/news/article/2612/11/2000003946",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM1g2Vk1lVm8tTmdwQmNNQUJ4MkpKeW5DY283RGE4Mi02eVIxVV84T3Q2RnhVZk90ZXNrS0oxc1NBNUkwRVVaOEVHcmZEV1MyOFZWWlY4cURtRlR1Vm1YZXlJNElfSS1oM0E?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IUW01U1FvN1lTWlIyVXhTcXp3YWhXWXpNLXhFZmlsZmFpdDY4SjNWT21JYjhnbmsyZ0sydDNvR250YTNjWnFDUGxkbEFFMkpLcWttdFFDNmRnWWxIZ0VHbFZ3X3JxaVdtX0p4eGc0VGN1V1BH?oc=5"
-      ],
-      "eventTitles": [
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）（画像）（1/3枚目） - ITmedia",
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）（画像）（3/3枚目） - ITmedia",
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）（画像）（2/3枚目） - ITmedia",
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で） (ITmedia NEWS) - Yahoo!ニュース",
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-        "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で） - ITmedia",
-        "アドビ、米国でPhotoshopとAcrobatをMetaのAIエージェント「Muse」に接続 - BigGo ファイナンス"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-modern-ghana-5aefafb0fcbbebe54ad7",
-      "rank": 4,
-      "title": "DeepSeek targets $250 billion IPO valuation in planned Shanghai listing - Modern Ghana",
-      "originalTitle": "DeepSeek targets $250 billion IPO valuation in planned Shanghai listing - Modern Ghana",
-      "summary": "DeepSeek targets $250 billion IPO valuation in planned Shanghai listing Modern Ghana",
-      "points": [
-        "DeepSeek targets $250 billion IPO valuation in planned Shanghai listing Modern Ghana",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "Modern Ghana",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-11T09:54:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3Z5bmJwbWJVUS0ybERoZ3lodXphZzlQWV9lcFBFSGtVRnBLQlRKVFlCUjRMU0VELU1ZdENvY3FsMVp6WUg3c01hSUxsM2g4d0V0UU5jdXVPaU4tN1pEbzUyUi1JQWFfUG1EcHdpcy1RdmpxVVlyckk2a0NXR29oTDhDMFZYck1CcXNSXzZXc0xsX250WWfSAZQBQVVfeXFMUGp2R0ltdmxiNnZUeW1jMHZWc05UeVl4NTRacFBoQ3VXeW15RmtWM3FObGtIcUt4ZmJUVVdoc2lkbFRMRnRCNzNNTTNKVzhxTUpFVUx6MkdHdzFxOTdQb0hDQ3pyemNlRm5weVVEYTlVR2dDMmxld1cwSVJqUHUzWm53Q0Z1ZHNSdWFvVGN2ZzNJWGdneA?oc=5",
-      "impactScore": 74,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "TechCentral",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0ZFTkltZ0pfVUQyVjdtZjhQeTJjUjdvWUs1SUhzejB2bGRUM3hkYjdQVnVfMWJVZUdOeUNnVUN1dGl4dGo0LWttTHA1ZURvVmhqOURZaXozc01mMW16enJodm1xMGhoU2c2bG44UVc5a2xjY0VKejZIbTBfZUNKU0gxSQ?oc=5"
-        },
-        {
-          "name": "Businesskorea",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5udF9OTjJBNkZlS2MwckhublBtSGo0ZzNLN09oWDU4ZDE3Vi1uc0ZpMkVWajhfSWtwcC1ZU2lrQ3RqSnpSNzBCUjlSLURBMUFMdW1GcFEzcTBMU3ZhMVQzYnljczd6VjFuY2ZEWTJpVk1JN1hm?oc=5"
-        },
-        {
-          "name": "Arise News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDR4X0JQZGZMZHgwZkdybEx1M3ZvRlFFZTduUGFlWlgzZTF2b1lMOXpZQm93Sk53aUlOLVRmVlRxWHJJVFk2ZkdkWk9acTBvYXZ1SVBKLWE1d2V6bkpWTzkzVFZWcTNFRzhXcHFOWVBWcFEyeVYxbXEwaW5wTlpkYkdTU1RmS3ZvVlowelROUkM2dVJ1SEJTcmJn?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3Z5bmJwbWJVUS0ybERoZ3lodXphZzlQWV9lcFBFSGtVRnBLQlRKVFlCUjRMU0VELU1ZdENvY3FsMVp6WUg3c01hSUxsM2g4d0V0UU5jdXVPaU4tN1pEbzUyUi1JQWFfUG1EcHdpcy1RdmpxVVlyckk2a0NXR29oTDhDMFZYck1CcXNSXzZXc0xsX250WWfSAZQBQVVfeXFMUGp2R0ltdmxiNnZUeW1jMHZWc05UeVl4NTRacFBoQ3VXeW15RmtWM3FObGtIcUt4ZmJUVVdoc2lkbFRMRnRCNzNNTTNKVzhxTUpFVUx6MkdHdzFxOTdQb0hDQ3pyemNlRm5weVVEYTlVR2dDMmxld1cwSVJqUHUzWm53Q0Z1ZHNSdWFvVGN2ZzNJWGdneA?oc=5",
-        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0ZFTkltZ0pfVUQyVjdtZjhQeTJjUjdvWUs1SUhzejB2bGRUM3hkYjdQVnVfMWJVZUdOeUNnVUN1dGl4dGo0LWttTHA1ZURvVmhqOURZaXozc01mMW16enJodm1xMGhoU2c2bG44UVc5a2xjY0VKejZIbTBfZUNKU0gxSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5udF9OTjJBNkZlS2MwckhublBtSGo0ZzNLN09oWDU4ZDE3Vi1uc0ZpMkVWajhfSWtwcC1ZU2lrQ3RqSnpSNzBCUjlSLURBMUFMdW1GcFEzcTBMU3ZhMVQzYnljczd6VjFuY2ZEWTJpVk1JN1hm?oc=5",
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDR4X0JQZGZMZHgwZkdybEx1M3ZvRlFFZTduUGFlWlgzZTF2b1lMOXpZQm93Sk53aUlOLVRmVlRxWHJJVFk2ZkdkWk9acTBvYXZ1SVBKLWE1d2V6bkpWTzkzVFZWcTNFRzhXcHFOWVBWcFEyeVYxbXEwaW5wTlpkYkdTU1RmS3ZvVlowelROUkM2dVJ1SEJTcmJn?oc=5",
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFgyVVJDVDR0aVlaZUdxM3E5S0VCWmJuVWlFbTZ2QUVhODBaYkd3TEtpNkN3WkhyYk9LRXNfaDFJcGg3MW96UWJJRTZNNU5CbkF0Mmhpd1dnMVhpaEZYb2lpRXg2eFcwSTh5WG50M2lRVGNreGJBSkx6MU1YZFNEWXZHMkV4ZlQ4SmV3Tm8zMmxmbVpRallHV01mVVZBTUZGeGVTcA?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRmeHRuUllPZmJPX1pEVENHYlNPR3ZXajN2ZEdtR2pGeFc2LUxnWTVTc0p4R2s4TUdqNmhOalJtOWk2ci1mT1RyZW5yX3NkcEhPY051Z252TkM1Ykt0Njdld0hlbDhYY0xwX21DYlVlSEo1Tnpfc1B5MUhjMVVuM2FEYjlpekJBcTJqTmxNMG16eVNrT0E?oc=5",
-        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHlBWmI4V3ZIZlRTem9RcVZaaGhDY3dPWGJsRGpOYzk0YnNvMUItSUdYNkhjcVBqcnJIS0k5MWxPOE05UEZyYUw3LTJSN1FWSzV6YnRvalRkX09KbzB4ZGNja2ZjVlhtLVFzc2xRZmpIY2g1MGJDRUxldXNFbkM1YnRPd2htZ28xeUotc3RpaDZJTnRpUkNaOXd2SmzSAZwBQVVfeXFMUEx5QVpiOFd2SGZUU3pvUXFWWmhoQ2N3T1hibERqTmM5NGJzbzFCLUlHWDZIY3FQanJySEtJOTFsTzhNOVBGcmFMNy0yUjdRVks1emJ0b2pUZF9PSm8weGRjY2tmY1ZYbS1Rc3NsUWZqSGNoNTBiQ0VMZXVzRW5DNWJ0T3dobWdvMXlKLXN0aWg2SU50aVJDWjl3dkps?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZYktVTHBMRE5mRkxjVFhfa0hibW9pcXhHM1h5LThsTGFfb0gybnJITjVkMld3UGlBRTRRZEh1RkxpSDl6LUxKZVpVTVZaMUc2bkNrUTJrNldVVlE?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3ZLYlFwdC1BX3d4TGtUcFBMdGxNdGJqUDVMWlBtRHRyRkdqUDBUbnRMajJicUc5eVpRcGNfelRJT1VtRHJCVDl2VTdVXzVKRnR5U2wxRDJuSFlIUzZnSzFnQzJQT1lud21kV3lPX3lmcmxGNm9lWEVMQzVySHhrSzc0ME1EOWdxd1BtMkgwRXFmaThkQldfUUZhUUVpbkxwRUE?oc=5",
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHQ4aFZVSUNEZWE0OFNocDhsNE5yQ0FOODRrWjNmT01ydVRNajk5Q2VIN0FndVByYVQ2VFRMeDBuS1ptMGNQVGZId19BQ3lVbkl0czVYN09UZEdSVl9vclF6TWNqejg4c2dwdGhfLUVlSm5rRGlqX0RsVzFNVFNWVEpOYUhlUWJ6Y2xiQkl1RGdoQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRWQxbWpDazJvTDFYMk1Hd1RIR1FEX0pKdTVRNC1vVUM1dWUyWUd3VmFKT0w1ZDhFUFg1emM0SGRjUXcyR1ZZNlFRb0lmVjQ1bV9SS0I1OE9EWUlvVTlUSG5vaDRmeEVHU1lvblVOaXgzV25VUXUyS1FGMERXc21VNS1kVDU5amNQWnR5YTBkVjhjU2dOWVlaTGhsSWJWaDE0aUp6UmtwR0tVYWxhNmtkaEJ3YUdHYjJxNE9Cb3RUR1hiVEQxaXBQY1kzZ1UxQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1NFNC1ZQUJzUXZxVE41MXMwY3Ztc2k1dDNKbE5NNTc2M1IwdnhNblNtNU84M0RINkF0M1N4TWdTR0UxTnhOYnVCUDcwTTBTakpwdXI3LWktRkZzZUtTalBkYWN0dC1FSE5Tb3Y4Uk14ODE0UkNpRkdOMERHTWVIajYxS0VKYzB4Q2VaSEMtQVp3cEdFOU9HSncwV3N5MlNmVDFrT19iallBNUQyd25wdDN3eVhySTk2M0xMQV9iazRjUEdIYXM3eFJ3?oc=5",
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LM2VHRnVVZEFETWhDRHluZlpNZ3lkWERvZkNlWXJzQ2xEMzhaZzJzNmlhMEk5YTFqMThTekRtY1BqcXBZQWVUdFJhMm9ld0k1dGtR?oc=5",
-        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfY01ua0FSTVA2MEVWekJ1bmxxbzJmaDZBbURBMHE3MGdaaUplOEpKOEJnd1dHQkYtenoyT0F4OXJGY293VDdsUEE3X1FRcjNKUWRuYWZIM0gwUDQ?oc=5",
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHFYWVVZTUQtZXhsSktRazJlaFhCam9ia2hSSXd1OUY1aGZ5dGdCOFRlQnFCVUFGd3VPdTBWeGNsZURNajFjcnhLbU4xZExTS1lqRFZxd2E0bzRzRlRId1gzUGROX0REdHVNRVM5LVYyWnpBaElfSjNjNFM4M0pzNkpIWTMxeWxJMmlDNUxISnh5WUZtQWVuZEwyR3pwdEM5?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44NkFGcGMybnFtYlRhR1dmYmlodmlPbHBEbnNKVU9rczhhWW81dlp3Y2hFaGt3MU9kRVBVemJROGVTcFNZNldSajA5UG10bWRsRi1fdWZ5SmQ3eGoxNmVsSlowdzNoc0U?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tNWNXWFFKUG5aQm5TVnRVUGxlMzlITlR4U2lWcHhIMUZBOHZaa2NEaU5GQzdBWEtadFZURXRqTWs5VVhpVndjMzkxZFJKOFIxSDk5YWZTYkNuZ0JlUHlUcWUwY2poLWNOWTVOSjNXTmtDZjg?oc=5",
-        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFlxSkM2SUdsSy04cFdwNmxJQ1B1U2dZMGxjZzFpVmFCRkttSDZ4dndmWUs4UC1oTksxRllERk53OWFjXzU0b3pGZUN0UTNQQmh6d1ZjOWdGYnFaTE03eWg3RXg5Y1l1M3h2RHdMWWt6Vi1KWEJ5S04tLUlySWpQY2ktOS12QWxnQzd2a21vWWM2OHRBWDVaTlRMZm1PaElPM3E0?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2x3ZUNUU1FnalUyLTFpSG1lbGVKeTlTLWpwVTgyVTFMY3ZoRXZZLW9YUmRZa1BjSkNyWXkzZEtRa2FSeTVwd3p3V211UExMQU94bmJMRVVfa0hwYi1uZlBsbWFrZVRXYjF2ZnNjZktZaTNrdE1lUWFGTGdob0pkLVRHZ0s4aFhXNjYtNEl1RGhZR2lCRnJqRHo3MG1xTkprZ015SDNLcERDa0tBMWJUTklocXdOTUpqWUVzcml0VlE?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEZtTWlaMUdhUk1XTzByUTBWWnhnd0UxaHZLRGlZX2lqQnR3OVprOWpacUNMNGFWdFdmWVRxNVYtOE5xeFo5RzNDNUFnQXpKVUctbzh5ck5ia1ZraEJxZDZuT04zQk9zbkxrM2JRaTJzd2FPUVFpWVNLejN2RGJ1eGtIYWZVdnd4Q1E?oc=5",
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1NCLVNwODlRcmI2NGVBcjhJRFFZUmxWc1FFTDR2NXlZa3dEcmdXNFVjTEZaWjhkWkpQLUxXaXRmSkNHZXVvQWVwTjhhcWpzUm9zbWJ1cE1QRDZtSmxlUmtsWjNSZjU0VHNneGNTRjJEeVFRNTVzRGhBOTEwdG5YLWpxekc0TWRaRXBjek1uanV0bkF2UGtIbjBOMDBMbGpybnZ5d0YtalhXRjlXbEVIR01fTWJvSjRVX08tVXRaVXVna0tSR2ZDNGNIMkZCYVhjQWNnZ3dkTDNKYmUteTFyX3RNaGRGd9IB6wFBVV95cUxNSU9LeFlOQkE3YVlDaldHa2F1UGgzVF9GRXZnZ0xzM3Nfd3dJLVRZZm40LVUwaWh3Um5pOUgyT0ttSklQalRQMmFYYTdWUWdzNWxubzNGcjFWdkVUbnNaRFJZdWNuS0JiMHNuMC1zbGphMUFKRFRUQk9hNUpFY0EyLXRSMEh2STg1cjNUYWlCYmRHSkJlWlF5UVoxZzZlamtwcEx2b0VmM0hsejAyaDN2ZGNqUWhuUG41dmVRZmJDRFp0N21EVmtZY1RvUUE4dGllMjVMWlRZNzVnbFY0eHYzb3RGa1g3Vjd6THZZ?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHotb0tPWG1UaEc4ZTNaeV8tRGpRWU1hZEh2c21XZWctSmxPa2VXbzlrWV8zZnlpLThqb0FLT2JNWUVObXpXdkVuWjJnaU02R3RhZU5zVUN6dkJtdW5tUEYzWkUyVEUtdFFHNVN0UUxmX2UyN1h2WXNOYnhXVTlwUDBkQXFDTGxHWEtaZjNuRmU3Y3hoMW5CblJzQ1NCRnpMc253QkE1T2Ytdw?oc=5",
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelN4cVZhSVZFRlVWRXQxZGRHODA5bFU5R1pPQTh6V3RxRWlJRVJEcUVSSm5hNl9EWGs1cURoazc3WERjQS10cjlWeEFFMnJBaElJTW5aUXNKRU1IYXVaMWJIRUVZaVl0LVItQzZXWTAtdmUySzM0MUlYOXY5MXQ5cklPODBvTDMyT2tFZldrTENtaHhraUZyOA?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQXlUSlVSMFNhRTJ0VC1ncjljSmd6VHJ6LVZ1MjhlSlBhWWl5SWFWbnZZa3JhdVlEZFpxTi14UC1QcGZ4WEZOSVVsRjUwSFJLRjlsMWtxOUc4M0lhXzI2NDRUSWVpTE91ekRVSzdXalhOVGZOaThCSnBlU1A2dXB6bFJQTEdNWEZNSmdYNGtGSjJIWnpHWFkwSE9iXzZVaE5qMmRCYU0yTW9BVzBTUGpXQTJQY3RrTlIzbmstRVFFQkdSODVB?oc=5",
-        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVFBZV21DaGtZQ1p5eFA1ZDYtTVRtMkJPaVJOWEViSmlLZ0pXNmt4UVFpd2h3Q3h4T3pXUERETlVCTGV3Tkh5LWhRUkdJOV9qQkx0RmZFdDR3NFpXaDlSbzNxdzdXMEt2czhrZnpXN3h3Qm1ILVZjbmtFaDdWYUdIa2ZjbWZEeS1oX3BOTFVMcw?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjY4QXcwdUVuT3Qzakt4Mmp3bm9sX3piNGxoVFRkZkgtOVVCS19PNkRXREZ0WnVJWHBRWm4zQk9NS25xS1pkZzZRckZ0YzJKcF9Fc195UGxCT2F6ckJzWGwtcE55Qk55bHlQSTFXYUFKeUk?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2dUYTNjWFpNX3U1VlFIVUViYzZ4bXRqdERoMERJeE9XYXRJWUo0Nk1JQ0VqaGhpcTRqMlJMME04YkJlOE9pcEszbjFZZDJJbnRDajZiXzE4VWVJLWdkZG9MOUhndXU4bnhPUlBjN0VIdW9mdFYxaUlrOHdNOUs2VVpNLTdwM0w5ZUs3NXc5NWhsM2hXY29OLWxLYXJfdGc?oc=5",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE4tOXAxY0xMSnlkS2J2d1hxclp2MnJFejVoQko3WVpIbXZqUmNLeHF0R0t4Q185U1RzSklaM2ZJQTFqX1ZjNF9FbG82bEZVNWg3MXJYRllZYVpvUEZLMFpSMGR1MTZBN1ZOSGFOazVCRkppRjBwbzYwQUJoZFV2aXpSMjM5THplN1RoVzFYVEdQREJQMnZkVjVwdHN4ZlZHel85dnRDNkoxbEp2a2RadlVaVVhqeWNkSWV30gG7AUFVX3lxTE1PRVBuQTJLeDNyTG1wbjctbk00QWxmNmVCQmUzY3l4SGJ5cko0NVpjWTRqM2w1cDRPemtVSkhOX1BETEUtZFlNOWtBOUY5MThRYUJ6Qm1Tb2hBTHNKLVZVQWszS0RPMzRoR1B3YnItXy1tOXVmeEZDVVdfSVk2dmJUb1VONnZCa1Vta1V5WG5ULS12U0c3TW40TWRxamxnYzYwMW9HZ0ZsZ2hQSjVraDcwUWhMckcxa0VBeXM?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjFQZVdDOWx4YnBvOGNfS1M1OTF0WFQwN01tOWQ4MlRlOUcwbkNlNWhLY2E2TGM1a05nMUNoTWQ2VDQ5czF2QTNNNkJDYjdtUy12aFNmeDBxdmNBaXREM2dUTEZ4RmVMcGJURktZVVVncU9jYlVjOUxrTG1pZDY5X0lleDA2WmRsMkdmVmNQbXJwajA?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeU9xZDFWLUt1dVJ6dEZVdWZqVnB2U1piTU1YOVZUNzBHRGVKNFFfUk1uTWFjM0hnSldpMzRNaWVUXzdUZ2RqMGhMSEpTSUhhcm9vM3BxRWZpLXpRM0VnZkxQTmZVTXhMaDhfd2cwaFdPN1p3azVkVXlzVTltUy16cTBXcERiandnT1IySktKLS1IN2RmN0xxb2hvQnpHUmJ2TDBDb3dQRXU1M0dEV3NTSA?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTk9WcmI5VmRQNUhFdE1tNGNJeE82dHVoS0xuUF9CNGJjb05FTFVzalR3OFNYSXN2eWlLU2FhVm5xd1RVVk8xbThEdDJfTUlMVU5rS3ZIN3NwYUNvLUJZRU1kcWJDNUF2RnRoVWlDekVZYUZrSFJmWUF2RHlsOWJGeTlXUzdMa2phOEY4a21aazlEdkU?oc=5",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVY4Vk44YWtVMG5XU0Z5T25sMmlzYjRTLUVRM2FTWHpvb3lRM21JbXAwcmg2RE5UVGM4SmV4SFRBQWFPWkc3b212cWd1LWxwcno3V0F6T0g4MzVVa2dwT19sZWo2NGVDZ1pHZUNJWTNpSWdoS1BYbEJrUlcyNVZGaHFJRkdGM2U3bVFGbUhIT01VYVBB?oc=5",
-        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU1jTkNhWU5jWWt1MU1fMklMOW9HVmtWLXl1aDFyeUVEYlZpbTAzTHZzX0k3TG11dmRlYmQyVTQzTjhnN296bUhFMnAxOTk0U0JPd2lHbFF0Rm1VcXpqdHFhUkZxT1BaSjdjRTJXdmFKWXhORjJzakhpYjdmQzVheWl6TjNWUVVKNXRsU1VFeDBFN0xkVV90di1sdER5Ql80WmpCdE01emV2Vkx0RTF1TmlHdjF0LUVVWXBtR2NOcWU?oc=5",
-        "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjVidXQtQ1YxWjJaMlNISGN4SWU3X1NnaVh6TFl5TC13VGlIdnJHZ3RMUGpMcERpNWtUMXhjNzdIWi1GTkUxRXVmQnhCbUdWbUxnbnk2SnZkdnhOSVpGcjZBNmwwVGZ0X0syWnowa01mbWw2blhzT2xHY0RjUnhSMnJpRmNjMjhfX2FqWVkxRGYxRkQ0MU9tZlpyZUJpQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmhmZmJmbE1YTzJURXY2Wi1YMDJ6SEs5eDIyUFlWRFRoSmdRNUlWQmRYb2c1cS1mSkhUQ0VHbTNIVU5KTHV1RVR3U01uNjlGR1BiRk5adUo2d2cxdnYtRC1icEpQNEI2QlNNUGZBTF9JWjg5eHktMklNd0xNekFEWmh3MEV2Sllqb1U3MkFTTkdQV3pIVHBnWWhPY01SMDg?oc=5"
-      ],
-      "eventTitles": [
-        "DeepSeek targets $250 billion IPO valuation in planned Shanghai listing - Modern Ghana",
-        "Chinese AI champion DeepSeek readies blockbuster Shanghai IPO - TechCentral",
-        "DeepSeek Targets $250 Billion Valuation in Planned IPO - Businesskorea",
-        "DeepSeek Weighs $250bn IPO Valuation In Major Test Of China’s AI Ambitions - Arise News",
-        "DeepSeek Eyes $250B IPO Valuation, Feb. 6 Filing Target - shattered.io",
-        "DeepSeek reportedly seeks US$250 billion valuation in planned Shanghai IPO - digitimes",
-        "DeepSeek seeks Shanghai listing as AI firms race to raise capital - Chosunbiz",
-        "Chinese AI startup DeepSeek eyes IPO in Shanghai - Aju Press",
-        "DeepSeek aims for $250bn valuation in Shanghai IPO - The Times",
-        "DeepSeek targets $250bn valuation for Shanghai IPO - Techloy",
-        "DeepSeek targets $250 billion valuation in planned Shanghai IPO - Proactive financial news",
-        "DeepSeek Plans to Nearly Triple Valuation to $250 Billion in Shanghai IPO - PYMNTS.com",
-        "DeepSeek Sprinting to China's STAR Market: $250 Billion Valuation & China's AI Industry Pricing Trends - eu.36kr.com",
-        "DeepSeek Pursues IPO with Target Valuation of 333 Trillion Won (KRW) - Aju Press",
-        "DeepSeek Weighs $250 Billion Valuation Ahead of Potential IPO - Modern Diplomacy",
-        "DeepSeek targets $250 billion valuation in planned Shanghai IPO - CTech",
-        "DeepSeek is weighing a valuation of around $250 billion for its Shanghai IPO - Quartz",
-        "DeepSeek stock listing could happen in Shanghai as AI startup eyes February IPO filing date: report - Fast Company",
-        "DeepSeek eyes US$250 billion IPO valuation, may file for listing in early February next year - 联合早报",
-        "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say - Reuters",
-        "DeepSeek weighs $250 billion IPO valuation, sources say - The Japan Times",
-        "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say - ET Enterprise AI",
-        "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation - Yahoo Finance",
-        "DeepSeek aims for IPO valuation of 250 billion - Techzine Global",
-        "DeepSeek’s $250 Billion IPO Threatens OpenAI - The Globe and Mail",
-        "DeepSeek’s $250 Billion IPO Threatens OpenAI - 24/7 Wall St.",
-        "DeepSeek Wants a $250 Billion I.P.O. Z.ai Is Worth a Tenth of That. - www.trendingtopics.eu",
-        "DeepSeek Targets $250B Shanghai IPO Valuation, Plans Filing by Feb 6, 2027 - AI Weekly",
-        "Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO - South China Morning Post",
-        "DeepSeek reportedly weighs a $250 billion valuation in a Shanghai IPO - MLQ.ai"
-      ]
-    },
-    {
-      "id": "simon-willison-https-simonwillison-net-2026-Dec-11-unpatched-critical-vulnerabilities-in-orjson-",
-      "rank": 5,
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "originalTitle": "Unpatched critical vulnerabilities in orjson",
-      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a ve",
-      "points": [
-        "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintain",
-        "If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.",
-        "Removing it entirely or switching to the new meteorjson fork are two good options."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Simon Willison",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-11T08:30:19.000Z",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "impactScore": 74,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"
-      ],
-      "eventTitles": [
-        "Unpatched critical vulnerabilities in orjson"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-11-2000003939",
-      "rank": 6,
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "originalTitle": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-      "summary": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
-      "points": [
-        "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-10T23:27:01.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/11/2000003939",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjZSRUlHWmtTVWFXOVBkWmhRaE1kbWFLeWw4T0ZvVFJiXzFsTUtfMGlMbjhSMDlmV2p0LVNyUmhxdHhEeS12czhIRUZsa2ZpWlViNG5hU2RuNkREemNEUDBwS1ktdldkWFRyajRwQ1dJVEdVa2xwUVZCWlVHa2Jya2lwRVUxUDFaR0YySWxn?oc=5"
-        },
-        {
-          "name": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5EVTBSY1B4RTBnMEoxN3BNcTVFN2YySGFPeFJmbU5tRERPVTRNNkVhNG9hWnNKVFI1N1VV?oc=5"
-        },
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cURoOXFaS0RBcTNRNXVreDYxQWJlOEhaMzBuMGhSMjlOY2dCZUJpRkFYVmk3eXNSMTNpQkpQRW1TRm1YOGFVbE1lWmN4cGZaNC05MjBJOEg0X0ZueUtZTFhIRWpURkpPY2c?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjZSRUlHWmtTVWFXOVBkWmhRaE1kbWFLeWw4T0ZvVFJiXzFsTUtfMGlMbjhSMDlmV2p0LVNyUmhxdHhEeS12czhIRUZsa2ZpWlViNG5hU2RuNkREemNEUDBwS1ktdldkWFRyajRwQ1dJVEdVa2xwUVZCWlVHa2Jya2lwRVUxUDFaR0YySWxn?oc=5",
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5EVTBSY1B4RTBnMEoxN3BNcTVFN2YySGFPeFJmbU5tRERPVTRNNkVhNG9hWnNKVFI1N1VV?oc=5",
-        "https://itmedia.co.jp/news/article/2612/11/2000003939",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cURoOXFaS0RBcTNRNXVreDYxQWJlOEhaMzBuMGhSMjlOY2dCZUJpRkFYVmk3eXNSMTNpQkpQRW1TRm1YOGFVbE1lWmN4cGZaNC05MjBJOEg0X0ZueUtZTFhIRWpURkpPY2c?oc=5"
-      ],
-      "eventTitles": [
-        "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に (ITmedia NEWS) - Yahoo!ニュース",
-        "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に - Howl.Link",
-        "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-        "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に - ITmedia"
-      ]
-    },
-    {
-      "id": "google-news-global-policy-blue-virginia-23e902bcff8c6136dc37",
-      "rank": 7,
-      "title": "Video: Gov. Abigail Spanberger Announces What She Touts as \"nation-leading package of A.I. regulation and safety proposals\" - Blue Virginia",
-      "originalTitle": "Video: Gov. Abigail Spanberger Announces What She Touts as \"nation-leading package of A.I. regulation and safety proposals\" - Blue Virginia",
-      "summary": "Video: Gov. Abigail Spanberger Announces What She Touts as \"nation-leading package of A.I. regulation and safety proposals\" Blue Virginia",
-      "points": [
-        "Abigail Spanberger Announces What She Touts as \"nation-leading package of A.I.",
-        "regulation and safety proposals\" Blue Virginia",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Blue Virginia",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-10T21:26:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSjlQdjZRSHBVN3p6cXJEZld0dG9YckhnX3FZSGtOX0JKemM4d1VCR19WM3BxUzBya2E2NHRHZXg2ZTQxTG1HQlRveEVmZVRnOTdJeldJWjlWbU40R01zNEhoQmpzUFF4WllPUFpVeGhwV1dZaWFEOVhsTkJGckR4MTlJaThWZ0IycVZvQWljSFlBcTItZmI4TE9hTG5RXzRkY211eHNVdjd4M2FtcENnSlNJbmVQd0V1SFlycTFjOGIxZzlkT2IzcHB5V2xaNU9mMUQzZmZWY1hURFFzNHd6MkZXaklfZw?oc=5",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "C-SPAN",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2VyN3k1S0hiY0NnVGJ6TF9fS3I0TVJ4QnN1cFFCajJ6MjUzamVWXzFQTmxoUzNYM2FiUkFwdDYySzFNekZrM3h1ZHFKZUVxOEM3aF9yaWFWYXk1SDNNMXdNVVZHQ002dU4tUTc4RHhPR2puM1V4MU9fRHpBZzNuckd1Q1JxZEF1d0tTVkpzcTNHYXFmUDBFUFQ4MVdIS2pQWHlBdFVhR18yQXlJVFNveVRZTWplZVJFZk8zTDRtdGlOUEdR?oc=5"
-        },
-        {
-          "name": "WSLS",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpab2M4RlBUc1FEb01mMEUycW1NUHl0SFFYNEVoaWZmZWpiSkVLSjR3QVFiaXFjNV8yWGFmYjRWd3RySldZOGJrNzNJZmZQM1h0cEZ0NmVCN1p6VGctZUgxODlnQjNQTl9ELVVtNUFoYWREU0FBSzRfX1hwYndsbHA3blFlV3Y0RnBjTzlJam5XRTZtdnc?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSjlQdjZRSHBVN3p6cXJEZld0dG9YckhnX3FZSGtOX0JKemM4d1VCR19WM3BxUzBya2E2NHRHZXg2ZTQxTG1HQlRveEVmZVRnOTdJeldJWjlWbU40R01zNEhoQmpzUFF4WllPUFpVeGhwV1dZaWFEOVhsTkJGckR4MTlJaThWZ0IycVZvQWljSFlBcTItZmI4TE9hTG5RXzRkY211eHNVdjd4M2FtcENnSlNJbmVQd0V1SFlycTFjOGIxZzlkT2IzcHB5V2xaNU9mMUQzZmZWY1hURFFzNHd6MkZXaklfZw?oc=5",
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2VyN3k1S0hiY0NnVGJ6TF9fS3I0TVJ4QnN1cFFCajJ6MjUzamVWXzFQTmxoUzNYM2FiUkFwdDYySzFNekZrM3h1ZHFKZUVxOEM3aF9yaWFWYXk1SDNNMXdNVVZHQ002dU4tUTc4RHhPR2puM1V4MU9fRHpBZzNuckd1Q1JxZEF1d0tTVkpzcTNHYXFmUDBFUFQ4MVdIS2pQWHlBdFVhR18yQXlJVFNveVRZTWplZVJFZk8zTDRtdGlOUEdR?oc=5",
-        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpab2M4RlBUc1FEb01mMEUycW1NUHl0SFFYNEVoaWZmZWpiSkVLSjR3QVFiaXFjNV8yWGFmYjRWd3RySldZOGJrNzNJZmZQM1h0cEZ0NmVCN1p6VGctZUgxODlnQjNQTl9ELVVtNUFoYWREU0FBSzRfX1hwYndsbHA3blFlV3Y0RnBjTzlJam5XRTZtdnc?oc=5"
-      ],
-      "eventTitles": [
-        "Video: Gov. Abigail Spanberger Announces What She Touts as \"nation-leading package of A.I. regulation and safety proposals\" - Blue Virginia",
-        "Gov. Abigail Spanberger (D-VA) Announces AI Regulation and Safety Proposals - C-SPAN",
-        "Gov. Spanberger announces A.I regulation and safety agenda - WSLS"
-      ]
-    },
-    {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-new-updates-to-synthid-detector-",
-      "rank": 8,
-      "title": "New updates to SynthID Detector",
-      "originalTitle": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what&#x27;s new.",
-      "points": [
-        "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
-        "See what&#x27;s new.",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "Google AI",
-      "sourceType": "official",
-      "category": "開発者向け",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "impactScore": 73,
-      "impactLabel": "大",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "impactScore": 71,
+      "impactLabel": "中",
       "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview"
       ],
       "eventTitles": [
-        "New updates to SynthID Detector"
+        "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-09-2000003851",
-      "rank": 9,
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "originalTitle": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "id": "google-news-global-policy-modern-ghana-5c2c4f309cf4ec46e692",
+      "rank": 3,
+      "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - Modern Ghana",
+      "originalTitle": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - Modern Ghana",
+      "summary": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation Modern Ghana",
       "points": [
-        "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+        "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation Modern Ghana",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "ITmedia AI+",
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Modern Ghana",
       "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-09T05:33:05.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/09/2000003851",
+      "category": "安全性",
+      "publishedAt": "2026-12-12T01:20:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtaFROZTU5RjZiWkd2WEpoX0xsdmdNOUZkdzRaOFRHZXk4OVQxY1RaNWlvNmxtZWZmSklqTW1KbmNWd2ZrZERoaEVuWGdkTF82bjNGR2Vwak5IcExYajFz0gFcQVVfeXFMTU1pMHNYRnRSakI3OEdVaDR3TXlpOUZRVi1EQmJJYzZ5bUo3cXlxdGpEUVFtRHJWM3pKQ1NhNGxPeWdxX21LaHJPUHN0dktMTjR2MHR5dmpKVmNBWG4?oc=5",
       "impactScore": 70,
       "impactLabel": "中",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "ASCII.jp",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Nb0toSUItazV2U3NxM1cwTUUzdGl4WnlhSG9aUHJNWFRwN2dzTEZ0NkwyejZMcUdMd1QxbS1QV2c5UlN3WDhSWnpxcDZ3WHNuZnkzbg?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydnZUdk9HdFdFS3ZudDMyRHN5RDhQeGkwSDlNbzRsTEVKdlNrMHpncW5CcUtkQU5UVXNDcE1pOUNQRmhiLVgtUWlXQVh4dkc0WmxPSHMtZVJFY29wWll0YW9rYkNqaEdHTnhoSGdJQWVqWTV1NVVZaXRmMHp6YW8?oc=5"
-        },
-        {
-          "name": "ITmedia AI+",
-          "url": "https://itmedia.co.jp/aiplus/article/2612/09/2000003861"
+          "name": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Nb0toSUItazV2U3NxM1cwTUUzdGl4WnlhSG9aUHJNWFRwN2dzTEZ0NkwyejZMcUdMd1QxbS1QV2c5UlN3WDhSWnpxcDZ3WHNuZnkzbg?oc=5",
-        "https://itmedia.co.jp/news/article/2612/09/2000003851",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydnZUdk9HdFdFS3ZudDMyRHN5RDhQeGkwSDlNbzRsTEVKdlNrMHpncW5CcUtkQU5UVXNDcE1pOUNQRmhiLVgtUWlXQVh4dkc0WmxPSHMtZVJFY29wWll0YW9rYkNqaEdHTnhoSGdJQWVqWTV1NVVZaXRmMHp6YW8?oc=5",
-        "https://itmedia.co.jp/aiplus/article/2612/09/2000003861",
-        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WLVBSazFZb1JjMXNmbk1LWE1QckllWkhaUUxEa2ZScG1OS3JnUF85YUhTOC1FNjZySUJLeE4tb0dQOWtxTnNyeG9MaXktbTNqQjk4?oc=5",
-        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XY3dfRVRKYlJFaUNzVm9pM3BBUGVfeFhqelNuLTYyTmNlRzFCZnZXSExjeHlCd01SZU9iUVhzbUtYemtKMUluZ2pfV1Fxa1kxdFppcmp6NUlBZHFPWnc?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vX0xyRjFadXFnOXF4MWJUVEZnQkdTWHVERmF6QjdQRlNqNVJxYnBzdzREWFJjbjE2MUMtazliREJGcUFjbGd0MDI0aldmd0Qzdy1UOEVmVUZCaGt3LVJnLW1hZVc4OG5URndlY2NTZHVsWEJPbS1uTWdMaTRvM00?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE13MXRQYWZ4ckg4ZDBtckQwTGRid3cyTUJoZEZXcTVkLVBGYkFLWE1QdmgxQmpWSDB2dFZIM2cyaUlwLUN1MXZQNTBieEo1NlE1ejBqMTBFZi1sM21aT083SE9PTkU2dnpHVkhjOGNWNkc5X2k4LUIyeFl1SjVHdU0?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaExNeWtoZVdhOW9paU1BbEJBTUtydmVtSmM4WjhabWNRekZiVXNKMGdPTGgxX194MzVuQWh5UkZMME8tSnlvVnhEcWU3TVZScVFneEl2dDhyRll1a3Z3dVB6OFFBaWRNT0FaMGh4OEQ2VmppZ09BdGVzREVadmkxajk2bHlHR3dXWVR6VTBR?oc=5",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa1JaZWtoaXJMZ3FFQlRRMG4welhWLVo2R0U3YXdGa0t5ZEF4WFJXeUxub2ozT2JrTXJqYWkzUEZwclhaQW55eDZVMXYxbVdwVy1IeEFzemE2NTczTVhpb293TEFBdjA?oc=5",
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZSTRzZ25vbW9JcVROT1RHc21fS1NNMkp1ZXB2cXYxOHVRNFNJcEZNbTg3NHRHc1RDRk9kbGxLcVRrazhBU011cFlsLVo4b1lGSHE4eEhWano0RmtiZEpXaHdfSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqVGpLZHBUQmNCd1o2VFB6VS1qc3I3QUZyZVBaMTlvQ0ZpSmNhazAtTE9nTk9sSDEtNldLYl82MXdOQnFrek5TNDFfMjAtVFF2eTVoRg?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kZjZzaTdmSWdwRnhDSGVtUTRWM18xejduWUZRWTFTOUY4SkctcWcwSG5TckFaYnJTNW83ajFOMEhPZHFXTjdiaVNkazd4S295QU8wRkNhMW44dWJkZklqOG5aemk?oc=5",
-        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcVhGUWpfeTlMMmdPTnBJLUJqWVFBdmxJNkVfZUptM3pvM0VNOGg5RDVWNkNVVE9ncFM5MS1iWm9iTDR6U0Exd2JkYUpwRWVRTjI4Y1VUVm9UaHRLUWZqNHlNbUlWVl9XajJDWThYU3ZlU0NTUGxNTGtIRDU0SXp1czYzeFdILWIxTHhQd2J3?oc=5",
-        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kZ2JacTRQY2hHcnZ2TDItVlBiR3U5QXpnZ1lOTnBZakd0TGo2QXFDeHZVVlBHQzlQaXh5MHNpMGxuUQ?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT0ZvNkoyNzFMOGtraHBXZVVVZXpLbFEyTG9laGFlal9jZWI3THI2aGJLWTVfOVFFQV9pQ1h0aWpRclFTWXRUel92WjByVy14V3Y3eEFFaEtMTWFYSmdJcVhIdzRLUVJmZHc1UnlrcWRVaWlPLTg4M19sdHBHTDVyN3FxNlBnYzN5bWlTU01n?oc=5",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMV9uMXZHbjdWa29OV1AzVkJ4czNmdEltelZ4ZHZ6cXI1TXhUcU1wMXVCWTZtSmhvbV94SElMZWxlRFZmaEc2S2xtWTJObzBXQVlVa0lVTmwwdUlIQk9iOVRsN0xDdmhyV0E?oc=5"
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtaFROZTU5RjZiWkd2WEpoX0xsdmdNOUZkdzRaOFRHZXk4OVQxY1RaNWlvNmxtZWZmSklqTW1KbmNWd2ZrZERoaEVuWGdkTF82bjNGR2Vwak5IcExYajFz0gFcQVVfeXFMTU1pMHNYRnRSakI3OEdVaDR3TXlpOUZRVi1EQmJJYzZ5bUo3cXlxdGpEUVFtRHJWM3pKQ1NhNGxPeWdxX21LaHJPUHN0dktMTjR2MHR5dmpKVmNBWG4?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5"
       ],
       "eventTitles": [
-        "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々 - ASCII.jp",
-        "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-        "グーグル、画像生成AI「Nano Banana 3」発表 物体を選んで部分編集、背景透過に対応（ビジネス＋IT） - Yahoo!ニュース",
-        "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
-        "グーグル、画像生成AI「Nano Banana 3」発表 物体を選んで部分編集、背景透過に対応 - ビジネス+IT",
-        "Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能 - GIGAZINE",
-        "Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応（PC Watch） - Yahoo!ニュース",
-        "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応 一般向けもまもなく（ケータイ Watch） - Yahoo!ニュース",
-        "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応 一般向けもまもなく (ケータイ Watch) - Yahoo!ニュース",
-        "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応 一般向けもまもなく - ケータイ Watch",
-        "Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応 - PC Watch",
-        "グーグル画像生成AI「Nano Banana 3」発表 レイヤー分けや背景透過に対応し、制作現場で使いやすく - ASCII.jp",
-        "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch",
-        "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 (Impress Watch) - Yahoo!ニュース",
-        "Googleの画像生成AI「Nano Banana 3」、業務用Workspaceにも展開 レイヤー編集に対応 - BOXIL（ボクシル）",
-        "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 (ITmedia NEWS) - Yahoo!ニュース",
-        "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 - ITmedia"
+        "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - Modern Ghana",
+        "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News"
       ]
     },
     {
-      "id": "aws-machine-learning-540a445a3f0fd351859e0ab299eb74ad462819a8",
-      "rank": 10,
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "originalTitle": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "summary": "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC supports real-time communication over the internet, which makes it ",
+      "id": "google-news-global-policy-shattered-io-4bf5f2de798b351eeff0",
+      "rank": 4,
+      "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io",
+      "originalTitle": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io",
+      "summary": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation shattered.io",
       "points": [
-        "Users judge a conversational voice agent in the first few seconds.",
-        "If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is.",
-        "WebRTC supports real-time communication over the internet, which makes it a natural fit for voice agents."
+        "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation shattered.io",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "AWS Machine Learning",
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "shattered.io",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-12T07:35:58.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Ticker News",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelV1XzlsOGF6czNjdjVCLVVUM1l0Vk9JLWlBYnBrZS1RQTN4YTlBeEpYRVRrNnN5a3Q1WDc2MnU1bm1GeC0zLWFET3IyZWZ2bkRUaVAwLUdLRjhETkowRG1YQV9PWlNjVS01enBrQUYxUVRQTWFPUHUweU1la1FqNXBjUjBVZmpndWlCbUZR?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelV1XzlsOGF6czNjdjVCLVVUM1l0Vk9JLWlBYnBrZS1RQTN4YTlBeEpYRVRrNnN5a3Q1WDc2MnU1bm1GeC0zLWFET3IyZWZ2bkRUaVAwLUdLRjhETkowRG1YQV9PWlNjVS01enBrQUYxUVRQTWFPUHUweU1la1FqNXBjUjBVZmpndWlCbUZR?oc=5"
+      ],
+      "eventTitles": [
+        "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io",
+        "Poll finds majority back assault weapons ban and AI regulation - Ticker News"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-yahoo-1276b1155b9e4ab63eed",
+      "rank": 5,
+      "title": "California lawmakers return to Capitol with AI regulation, cost of living on agenda - Yahoo",
+      "originalTitle": "California lawmakers return to Capitol with AI regulation, cost of living on agenda - Yahoo",
+      "summary": "California lawmakers return to Capitol with AI regulation, cost of living on agenda Yahoo",
+      "points": [
+        "California lawmakers return to Capitol with AI regulation, cost of living on agenda Yahoo",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Yahoo",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-11T20:17:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmN4QXVDQUZDaFJheHludmRVTzBGVDJieW9Ubjg5MmdMVFIyX0ZzVnh0eUp4cDFSaTI5QnZRd2xCQnFQT0pOMURzdTZGMm1TcFdHUzJtVWsycnNtT0dqWHNDZW1CUUh2YTQ1aWdaMzIzVHBfaTZrcjRqRnNiZTRqellPTGhLeFJ1Z2FZeTF5T2M?oc=5",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemtKMDdfcGZzUGhVdG5NNXpNV3RkTnlwMXloVm05ZW5Edy1RRWVRUHNGOVhXd2M2TzV6X0dicDdUMXVJcU1VM000VXZWdnZldkdOMVVvWnhpMzFEUkVrNW12SDVZM09PeTFEVk9DOThxVHJ4aXctUkpJX1RpdUQyVlVTejVzaHo4SWF2R2tTZ3NoaEdfZlAyaWgwSnBHMEFWTDQ2SF9Oa3JhRnJ3UVpCSGRWY0EtOGQ1NkdjTnJXaElzUjJySHEyNjg3QTJxLTY2?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmN4QXVDQUZDaFJheHludmRVTzBGVDJieW9Ubjg5MmdMVFIyX0ZzVnh0eUp4cDFSaTI5QnZRd2xCQnFQT0pOMURzdTZGMm1TcFdHUzJtVWsycnNtT0dqWHNDZW1CUUh2YTQ1aWdaMzIzVHBfaTZrcjRqRnNiZTRqellPTGhLeFJ1Z2FZeTF5T2M?oc=5",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPemtKMDdfcGZzUGhVdG5NNXpNV3RkTnlwMXloVm05ZW5Edy1RRWVRUHNGOVhXd2M2TzV6X0dicDdUMXVJcU1VM000VXZWdnZldkdOMVVvWnhpMzFEUkVrNW12SDVZM09PeTFEVk9DOThxVHJ4aXctUkpJX1RpdUQyVlVTejVzaHo4SWF2R2tTZ3NoaEdfZlAyaWgwSnBHMEFWTDQ2SF9Oa3JhRnJ3UVpCSGRWY0EtOGQ1NkdjTnJXaElzUjJySHEyNjg3QTJxLTY2?oc=5"
+      ],
+      "eventTitles": [
+        "California lawmakers return to Capitol with AI regulation, cost of living on agenda - Yahoo",
+        "California lawmakers return to Capitol with AI regulation, cost of living on agenda - NewsBreak: Local News & Alerts"
+      ]
+    },
+    {
+      "id": "wired-ai-6b19aadeaa8da585b62c976a",
+      "rank": 6,
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "originalTitle": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "points": [
+        "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "WIRED",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
+      ],
+      "eventTitles": [
+        "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-business-customer-stories-mozilla-firefox-security",
+      "rank": 7,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "points": [
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
+        "Its browser engineers assess the findings and review fixes before they reach users.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "OpenAI",
       "sourceType": "official",
-      "category": "開発者向け",
-      "publishedAt": "2026-12-10T21:29:28.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
-      "impactScore": 69,
+      "category": "安全性",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "impactScore": 61,
       "impactLabel": "中",
       "verification": "公式発表",
       "relatedSources": [],
       "eventUrls": [
-        "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs"
+        "https://openai.com/business/customer-stories/mozilla-firefox-security"
       ],
       "eventTitles": [
-        "Build conversational voice agents on WebRTC with Amazon IVS"
+        "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      ]
+    },
+    {
+      "id": "google-deepmind-https-deepmind-google-blog-canos-pst-and-canos-switch-easing-power-grid-congestion-",
+      "rank": 8,
+      "title": "Easing power grid congestion",
+      "originalTitle": "Easing power grid congestion",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "points": [
+        "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "Google DeepMind",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+      ],
+      "eventTitles": [
+        "Easing power grid congestion"
+      ]
+    },
+    {
+      "id": "cloudflare-ai-01M9EA2X45CQ4D8QQMSFJHDW67",
+      "rank": 9,
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "originalTitle": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "summary": "Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they ",
+      "points": [
+        "Last year, we introduced Infire , Cloudflare’s high-performance inference engine.",
+        "Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity.",
+        "GPUs were expensive then, and they still are."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Cloudflare AI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.cloudflare.com/open-sourcing-infire"
+      ],
+      "eventTitles": [
+        "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+      ]
+    },
+    {
+      "id": "google-news-genai-innovatopia-CBMiU0FVX3lxTE94aGFub1RSSDN2RlNEV3pNV21kX3VyRG1KV1NibzMtVkhoRUI2R0lYT0",
+      "rank": 10,
+      "title": "AIエージェントInstinct、WhatsAppから自社アプリへ 英CMAがMetaを調査 - innovaTopia",
+      "originalTitle": "AIエージェントInstinct、WhatsAppから自社アプリへ 英CMAがMetaを調査 - innovaTopia",
+      "summary": "AIエージェントInstinct、WhatsAppから自社アプリへ 英CMAがMetaを調査 innovaTopia",
+      "points": [
+        "AIエージェントInstinct、WhatsAppから自社アプリへ 英CMAがMetaを調査 innovaTopia",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "innovaTopia",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-11T23:15:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94aGFub1RSSDN2RlNEV3pNV21kX3VyRG1KV1NibzMtVkhoRUI2R0lYT0RCUDdEWFJnUHhYY1RrWlFXcktKRk5iRVM3cHU0LU5Ta3Fz?oc=5",
+      "impactScore": 58,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTJOQXRBWE5JdUstRjZBUlNKWWVtMnlidkRLbGtfTlFUdGEtZzU1STVJcDdnLTdZTHpHUGh1TUpFVE43Q19UaXFkTFRpUTNHWXlZdTNMTjFoVFJxZ0hPdVBzMXZETjVhc182eDFab01PY0pvb08zZlk1dDhWWGRlMEI5dWVtTEpoWGVuYXV6RWhkeEJZb0dPRTJBTVRRQQ?oc=5"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uaDBJX3lxVXd2UDk3SGRKcFBqWWlGMkdhXy1iNHpDX2lXeUFLTWh5bk94M2R3Z25oSkV0NHg3eWlhclFIa055R1RvYy16WUhHdmVtZl9wa0E4dzJjcnJfQ1Rtb0lPTE0wb2VpNkY4RU1odThR?oc=5"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80Q0VlQWYyMXZJdTR6TVluVzlRZmtCOUdlNTZaZUk0VjEzcWFfUGdnVXlOb3h4RUVkNkRMQmhvT0lSaWNVOGVtMkU4ZEx2M1Z0REkxdTlORU02bkhmUERfWnB1UG9TMV9OUlprYmU2UENMTzlvQWQ4?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94aGFub1RSSDN2RlNEV3pNV21kX3VyRG1KV1NibzMtVkhoRUI2R0lYT0RCUDdEWFJnUHhYY1RrWlFXcktKRk5iRVM3cHU0LU5Ta3Fz?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTJOQXRBWE5JdUstRjZBUlNKWWVtMnlidkRLbGtfTlFUdGEtZzU1STVJcDdnLTdZTHpHUGh1TUpFVE43Q19UaXFkTFRpUTNHWXlZdTNMTjFoVFJxZ0hPdVBzMXZETjVhc182eDFab01PY0pvb08zZlk1dDhWWGRlMEI5dWVtTEpoWGVuYXV6RWhkeEJZb0dPRTJBTVRRQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uaDBJX3lxVXd2UDk3SGRKcFBqWWlGMkdhXy1iNHpDX2lXeUFLTWh5bk94M2R3Z25oSkV0NHg3eWlhclFIa055R1RvYy16WUhHdmVtZl9wa0E4dzJjcnJfQ1Rtb0lPTE0wb2VpNkY4RU1odThR?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE80Q0VlQWYyMXZJdTR6TVluVzlRZmtCOUdlNTZaZUk0VjEzcWFfUGdnVXlOb3h4RUVkNkRMQmhvT0lSaWNVOGVtMkU4ZEx2M1Z0REkxdTlORU02bkhmUERfWnB1UG9TMV9OUlprYmU2UENMTzlvQWQ4?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lWW1od1JMcGMxbVNKVmVQZDZQMXJUc1RFeTR2SjIxaS1wbzc4V20zdi1KaGxUemJBVm9qaThPRmhWTmVIelZFNmdPa2VJSEw4RWhPbVFtRm4tR1VPdkcwOGd2dFd0Q00?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEJtdGxCcENxODJHRDFJT1NUcU00T0FWZkF1MEFMWnJteW11YmlBNndrSnlEbFhwWnhibnJ4aW56LXQ4dG9NVW4xWHFBaWN1WjRfLUE4ck1BMnBOQkg2bGZZMnJPZG84cDVqcjEyVW5qbUtLbGktU2xDNWFRS2oyMHVyeEtQX0xJYTdvVlh3?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrbDM0aHI3OXJtTWVJZ2VZU0pPaW9BMGVPYmFUNE9MVzRqV01RY0s1T0RLUmxCbjFzUERyMVBPbTJqT2JidE1jY19rX0s0OHQyWkJIUEpqNjd3bGVGN3owX0x2LUJBSno1c2Y5eUNDS1FSXy1D?oc=5"
+      ],
+      "eventTitles": [
+        "AIエージェントInstinct、WhatsAppから自社アプリへ 英CMAがMetaを調査 - innovaTopia",
+        "MetaがWhatsAppでInstinctを14日に遮断、欧州は対象外 - Pasquale Pillitteri",
+        "Meta、WhatsAppで競合AIを遮断…EU・英の規制当局が調査に着手 - BigGo ファイナンス",
+        "英当局がWhatsAppから競合AIエージェントをMetaが締め出した疑いで調査開始、暫定措置も検討 1枚目の写真・画像 - GameBusiness.jp",
+        "英当局がWhatsAppから競合AIエージェントをMetaが締め出した疑いで調査開始、暫定措置も検討 - テクノエッジ TechnoEdge",
+        "英当局がWhatsAppから競合AIエージェントをMetaが締め出した疑いで調査開始、暫定措置も検討 (テクノエッジ) - Yahoo!ニュース",
+        "英当局がWhatsAppから競合AIエージェントをMetaが締め出した疑いで調査開始、暫定措置も検討 1枚目の写真・画像 - テクノエッジ TechnoEdge"
       ]
     }
   ]
