@@ -1,27 +1,239 @@
 {
-  "edition": "2026-12-13T06:30:00+09:00",
-  "generatedAt": "2026-12-13T09:14:37.858Z",
-  "periodStart": "2026-12-10T21:14:37.858Z",
+  "edition": "2026-12-14T06:30:00+09:00",
+  "generatedAt": "2026-12-14T09:37:35.092Z",
+  "periodStart": "2026-12-11T21:37:35.092Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 39,
-  "freshSources": 35,
+  "successfulSources": 35,
+  "freshSources": 31,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 10,
-  "candidateCount": 1082,
+  "candidateCount": 592,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-13-2000003981",
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-scenix",
       "rank": 1,
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "originalTitle": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "title": "World Labs Acquires SceniX",
+      "originalTitle": "World Labs Acquires SceniX",
+      "summary": "Advancing Spatial Intelligence for Robotics",
       "points": [
-        "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+        "Advancing Spatial Intelligence for Robotics",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/scenix",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/scenix"
+      ],
+      "eventTitles": [
+        "World Labs Acquires SceniX"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-taxonomy-of-world-models",
+      "rank": 2,
+      "title": "A Functional Taxonomy of World Models",
+      "originalTitle": "A Functional Taxonomy of World Models",
+      "summary": "Renderers, Simulators, Planners, and the Loop That Connects Them",
+      "points": [
+        "Renderers, Simulators, Planners, and the Loop That Connects Them",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/taxonomy-of-world-models",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/taxonomy-of-world-models"
+      ],
+      "eventTitles": [
+        "A Functional Taxonomy of World Models"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-14-2000003986",
+      "rank": 3,
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "originalTitle": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+      "points": [
+        "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-13T22:52:31.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/14/2000003986",
+      "impactScore": 71,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00bHdpOTcwRGZoVGlvcWRndHVIWVJZWFVoWW9iR016eU5HdTFKRXhLemR1UGhFVHlwWGJvNHFxZW9VSEU2N2p6TDlxUExTOTJPbHlQYTJ0Zmp0Ny1fdDdpVUtpUVJOemNlZkE?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/14/2000003986",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE00bHdpOTcwRGZoVGlvcWRndHVIWVJZWFVoWW9iR016eU5HdTFKRXhLemR1UGhFVHlwWGJvNHFxZW9VSEU2N2p6TDlxUExTOTJPbHlQYTJ0Zmp0Ny1fdDdpVUtpUVJOemNlZkE?oc=5"
+      ],
+      "eventTitles": [
+        "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+        "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」 - ITmedia"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-3d-as-code",
+      "rank": 4,
+      "title": "3D as code",
+      "originalTitle": "3D as code",
+      "summary": "Text became the universal interface for software; 3D is becoming the universal interface for space. It’s the medium that allows humans and AI systems to generate, edit, simulate, and share worlds together.",
+      "points": [
+        "Text became the universal interface for software; 3D is becoming the universal interface for space.",
+        "It’s the medium that allows humans and AI systems to generate, edit, simulate, and share worlds together.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/3d-as-code",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/3d-as-code"
+      ],
+      "eventTitles": [
+        "3D as code"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-amd-announcement",
+      "rank": 5,
+      "title": "World Labs is Joining AMD",
+      "originalTitle": "World Labs is Joining AMD",
+      "summary": "Accelerating the future of AI research and compute",
+      "points": [
+        "Accelerating the future of AI research and compute",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/amd-announcement",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/amd-announcement"
+      ],
+      "eventTitles": [
+        "World Labs is Joining AMD"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-bigger-better-worlds",
+      "rank": 6,
+      "title": "Generating Bigger and Better Worlds",
+      "originalTitle": "Generating Bigger and Better Worlds",
+      "summary": "Announcing our latest breakthrough in 3D world generation with larger, more detailed environments and improved fidelity.",
+      "points": [
+        "Announcing our latest breakthrough in 3D world generation with larger, more detailed environments and improved fidelity.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/bigger-better-worlds",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "World Labs",
+          "url": "https://worldlabs.ai/blog/generating-worlds"
+        }
+      ],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/bigger-better-worlds",
+        "https://worldlabs.ai/blog/generating-worlds",
+        "https://worldlabs.ai/blog/real-to-sim-to-real"
+      ],
+      "eventTitles": [
+        "Generating Bigger and Better Worlds",
+        "Generating Worlds",
+        "Building Worlds That Train Robots"
+      ]
+    },
+    {
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-spark-2-0",
+      "rank": 7,
+      "title": "Streaming 3DGS worlds on the web",
+      "originalTitle": "Streaming 3DGS worlds on the web",
+      "summary": "A technical deep dive into Spark 2.0&#x27;s streamable, Level-of-Detail system for 3D Gaussian Splatting.",
+      "points": [
+        "A technical deep dive into Spark 2.0&#x27;s streamable, Level-of-Detail system for 3D Gaussian Splatting.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-14T08:15:43.497Z",
+      "url": "https://worldlabs.ai/blog/spark-2.0",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/spark-2.0"
+      ],
+      "eventTitles": [
+        "Streaming 3DGS worlds on the web"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-14-2000003950",
+      "rank": 8,
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "originalTitle": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
+      "points": [
+        "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
@@ -29,335 +241,73 @@
       "source": "ITmedia AI+",
       "sourceType": "media",
       "category": "研究",
-      "publishedAt": "2026-12-12T22:57:07.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/13/2000003981",
-      "impactScore": 82,
-      "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMk9UZFNBdmdqNHVscGI0U1ZRQzFrN2oxbUJQc0tyS3VyOHdWblZEcWpWRmVYaWRXYWtiQ2tTc0oxMXVnR1pvV2h2YkdfcS1ya2dHdk52SUhJUjZwRlZTQTJCdFE0N0FoTm11NG1zMm84dE1CN2dzNUYtcEdMQQ?oc=5"
-        },
-        {
-          "name": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1VrRGMyY3Zib3R5cUEyTXUzSlkwOFFoVmJmN1FzMVF4bFVxSG94SEpxTjNoTGc0SjUyWEtTOTFDVUx6YktHNTYyMnJJVzV2TG1DSlVOXzU2NGs3cW9OZU9Kc0t3amtCMmY0aU5aSk5MckdDMHc1Q0xDUXZZSXNWOFhRaFJlcGNnalQzTnl3?oc=5"
-        },
-        {
-          "name": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2clpZdFY4TzA1N1RoYzVtQ01YREhZUGZhbjRWaDVYTFRZRXFBX1ZjVm5nNkljQURMRGJrVnhvdEk5b2NDT29GLS1sZklTbmFDR0pUQVB5a1dZbkdOYWx4WHFLLUJFSHZ1NnlfYU9fUkRGX3RCeWdGT0JYZFfSAXxBVV95cUxQNnJaWXRWOE8wNTdUaGM1bUNNWERIWVBmYW40Vmg1WExUWUVxQV9WY1ZuZzZJY0FETERia1Z4b3RJOW9jQ09vRi0tbGZJU25hQ0dKVEFQeWtXWW5HTmFseFhxSy1CRUh2dTZ5X2FPX1JERl90QnlnRk9CWGRX?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KMk9UZFNBdmdqNHVscGI0U1ZRQzFrN2oxbUJQc0tyS3VyOHdWblZEcWpWRmVYaWRXYWtiQ2tTc0oxMXVnR1pvV2h2YkdfcS1ya2dHdk52SUhJUjZwRlZTQTJCdFE0N0FoTm11NG1zMm84dE1CN2dzNUYtcEdMQQ?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zNC1obHY5bXphaXU1Mm01YXZqeU1ZQUs1ZnZGNzFCbUJXZGZiczlRSzlkLUhsakZSZmg4TmFONmYySlZ1UTgyNFo0VzBveU43bnE4eEM5dkw0bWh5UmxZWnRtcTRDRldFUy0wMk1UclBvTmxtVG5ZTlhfNFY0UQ?oc=5",
-        "https://news.google.com/rss/articles/CBMifkFVX3lxTE91R1I1bFZrbXNwM2pnU0hra2hhUlM1RFUtbjdwTFpQMmRCaVNKUXQ0RWhpVTlhckxWZ0NaOUlFRGY5ZGpSWVBQVXVMaF9SdWsxZjMwbFQ4Z3FkM29HVXBjNjJ3bG9RQTUyWXZDVVJfa0JTUDZINkZrZEdKcTRCZw?oc=5",
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1VrRGMyY3Zib3R5cUEyTXUzSlkwOFFoVmJmN1FzMVF4bFVxSG94SEpxTjNoTGc0SjUyWEtTOTFDVUx6YktHNTYyMnJJVzV2TG1DSlVOXzU2NGs3cW9OZU9Kc0t3amtCMmY0aU5aSk5MckdDMHc1Q0xDUXZZSXNWOFhRaFJlcGNnalQzTnl3?oc=5",
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2clpZdFY4TzA1N1RoYzVtQ01YREhZUGZhbjRWaDVYTFRZRXFBX1ZjVm5nNkljQURMRGJrVnhvdEk5b2NDT29GLS1sZklTbmFDR0pUQVB5a1dZbkdOYWx4WHFLLUJFSHZ1NnlfYU9fUkRGX3RCeWdGT0JYZFfSAXxBVV95cUxQNnJaWXRWOE8wNTdUaGM1bUNNWERIWVBmYW40Vmg1WExUWUVxQV9WY1ZuZzZJY0FETERia1Z4b3RJOW9jQ09vRi0tbGZJU25hQ0dKVEFQeWtXWW5HTmFseFhxSy1CRUh2dTZ5X2FPX1JERl90QnlnRk9CWGRX?oc=5",
-        "https://itmedia.co.jp/news/article/2612/13/2000003981",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qRUR3X2JYdFNSUko5UGszTGdwcW9OcXU2dWVMZEZPYU0tVHZBRFdhYUNGaGwzX2dSUmhiWmlRZHNzMmo2aE95OUpHWExpZjByTWFDdDU5UHd4T3NvOUliRktjS2IyblR3RXc?oc=5"
-      ],
-      "eventTitles": [
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開（画像）（4/4枚目） - ITmedia",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開（画像）（2/4枚目） - ITmedia",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開（画像）（3/4枚目） - ITmedia",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開 (ITmedia NEWS) - Yahoo!ニュース",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開 - Infoseek",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-        "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開 - ITmedia"
-      ]
-    },
-    {
-      "id": "the-decoder-https-the-decoder-com-p-44066",
-      "rank": 2,
-      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-      "originalTitle": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier d",
-      "points": [
-        "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their resea",
-        "Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe.",
-        "The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder ."
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-12T17:18:55.000Z",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
-      "impactScore": 69,
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/14/2000003950",
+      "impactScore": 67,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models"
+        "https://itmedia.co.jp/news/article/2612/14/2000003950"
       ],
       "eventTitles": [
-        "Britain's AI safety watchdog laid out its first playbook for frontier models"
+        "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析"
       ]
     },
     {
-      "id": "the-decoder-https-the-decoder-com-p-44057",
-      "rank": 3,
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "originalTitle": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 ",
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-17741v1",
+      "rank": 9,
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "originalTitle": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "summary": "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enable",
       "points": [
-        "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D.",
-        "Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth.",
-        "It also shows clear advantages as the basis for a robot controller."
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "The Decoder",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-12T12:41:15.000Z",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
-      "impactScore": 66,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models"
-      ],
-      "eventTitles": [
-        "Molmo 3 brings open-source 3D spatial understanding to compact vision models"
-      ]
-    },
-    {
-      "id": "meta-ai-research-sitemap-https-research-meta-ai-blog-psival",
-      "rank": 4,
-      "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
-      "originalTitle": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
-      "summary": "A benchmark for personal agents that create lasting value amid the messiness of real life.",
-      "points": [
-        "A benchmark for personal agents that create lasting value amid the messiness of real life.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+        "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents.",
+        "First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices.",
+        "Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions."
       ],
       "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
-      "source": "Meta AI Research",
-      "sourceType": "official",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
       "category": "研究",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "url": "https://research.meta.ai/blog/psival",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17741",
       "impactScore": 66,
       "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UbjlXanBualpuVW82WG9HZnAyTXdOMTVaTVRTSWNQMWlIY2prM3RPWjhCVWxYYXZISDJB?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UbjlXanBualpuVW82WG9HZnAyTXdOMTVaTVRTSWNQMWlIY2prM3RPWjhCVWxYYXZISDJB?oc=5",
-        "https://research.meta.ai/blog/psival"
-      ],
-      "eventTitles": [
-        "Meta、長期エージェント評価「PSIVal」を公開 — 37シナリオで数か月の生活を模擬、最強でも通過率27.6% - Howl.Link",
-        "PSIVal: Measuring Personal Superintelligence Over Long Horizons"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-yahoo-finance-a554ecfef3596e29aff3",
-      "rank": 5,
-      "title": "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock? - Yahoo Finance",
-      "originalTitle": "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock? - Yahoo Finance",
-      "summary": "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock? Yahoo Finance",
-      "points": [
-        "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock?",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "Yahoo Finance",
-      "sourceType": "media",
-      "category": "政策・社会",
-      "publishedAt": "2026-12-13T05:15:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU9WV3dfd2tJVTBRSC1Wc0p0T3hnZGU0VmJ2X0haYkdmREtfUDBvdlctRnhDc2hWUjdDZkJiWTBaUVprZHJNUWtWSkdnV3FENjY5Zl9ieW1NX0xFMUZPZjlYdGxLY21QQlhueGYtMzUxZ25heEk4S01sRkFkR3UzcTB2RDVYWldTU0d6YWN5VTh3YmlJRG1JQ1NNV1pwLWZNZ25tekNB?oc=5",
-      "impactScore": 64,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bG9Bc2YyUFhXM1VzUi1NZE5CUkZDMUVncmktUFBZYUZVNV9VNU1QbzVsell6N3dJLWRVSW9YTE9PaWlEalNmeHEyWDBnVnhJVjBvRklB?oc=5"
-        },
-        {
-          "name": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS190RWFnaEpnN25lZHlDTHJkV2pTLTZCd1JORWMySE9udWZfV3F0OE1RRUlaTjJBeVo1a0lzckVWNVZpR0RfWE5SM0s5dW9aY1J4X3VFWnZwZHVFTWozQWZoTWVrMEFrVDkzdmZoQS1LMnk5WkNDYkQyV1ZlakRCaktTa211XzJoWlQyc2pWT3dUcngwX1c4dUZqWVl2cFpxVnBLZVhNNDN0TFI5emcwU2YydDl5V05JRkl6b1ZZaVJsNXpEQU9IUmd30gHPAUFVX3lxTFBhVTFqVlY0U1dnZzNDLV9MUzNsNTRaR1lOREFFUE5rbzZ5QUlXbUU0U1VtQzZRbGdRc1pLeW94eUVPQmF4MVg1bF83c1NuYXo3UmQ2SUZkNlhCZk4xZ1RXMzRXc1MzVXIxLS1Cekx2RHJwQjVYVGlKWnU3TlBrY1NGX3lCLXhxRzlpeXNOMEZkQjBlUXA3bTVNOTlaTkJBSF95RFRKZnBVUjRDM21JdmZicEhtd3NOMTU2RnNUNWpzYlZjZ3k2d1NJcHZ2dFNTTQ?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNU9WV3dfd2tJVTBRSC1Wc0p0T3hnZGU0VmJ2X0haYkdmREtfUDBvdlctRnhDc2hWUjdDZkJiWTBaUVprZHJNUWtWSkdnV3FENjY5Zl9ieW1NX0xFMUZPZjlYdGxLY21QQlhueGYtMzUxZ25heEk4S01sRkFkR3UzcTB2RDVYWldTU0d6YWN5VTh3YmlJRG1JQ1NNV1pwLWZNZ25tekNB?oc=5",
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bG9Bc2YyUFhXM1VzUi1NZE5CUkZDMUVncmktUFBZYUZVNV9VNU1QbzVsell6N3dJLWRVSW9YTE9PaWlEalNmeHEyWDBnVnhJVjBvRklB?oc=5",
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SUTBrQng1RGMwR1FHYWx4ZDM5V2VwMVRVRXVSLWxJd3VudlpOYzNxS2c4NkpuWGhzS1M3M054Q3F3eVFzV1JPNmQyd1VpN0ZWOXc?oc=5",
-        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS190RWFnaEpnN25lZHlDTHJkV2pTLTZCd1JORWMySE9udWZfV3F0OE1RRUlaTjJBeVo1a0lzckVWNVZpR0RfWE5SM0s5dW9aY1J4X3VFWnZwZHVFTWozQWZoTWVrMEFrVDkzdmZoQS1LMnk5WkNDYkQyV1ZlakRCaktTa211XzJoWlQyc2pWT3dUcngwX1c4dUZqWVl2cFpxVnBLZVhNNDN0TFI5emcwU2YydDl5V05JRkl6b1ZZaVJsNXpEQU9IUmd30gHPAUFVX3lxTFBhVTFqVlY0U1dnZzNDLV9MUzNsNTRaR1lOREFFUE5rbzZ5QUlXbUU0U1VtQzZRbGdRc1pLeW94eUVPQmF4MVg1bF83c1NuYXo3UmQ2SUZkNlhCZk4xZ1RXMzRXc1MzVXIxLS1Cekx2RHJwQjVYVGlKWnU3TlBrY1NGX3lCLXhxRzlpeXNOMEZkQjBlUXA3bTVNOTlaTkJBSF95RFRKZnBVUjRDM21JdmZicEhtd3NOMTU2RnNUNWpzYlZjZ3k2d1NJcHZ2dFNTTQ?oc=5"
-      ],
-      "eventTitles": [
-        "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock? - Yahoo Finance",
-        "Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "Alibaba Group Holding Limited (BABA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "Surprised By Alibaba Group's Fall? What Investors Missed - Simply Wall St"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3198240",
-      "rank": 6,
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "points": [
-        "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have ",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "impactScore": 61,
-      "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+        "https://arxiv.org/abs/2612.17741"
       ],
       "eventTitles": [
-        "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+        "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
       ]
     },
     {
-      "id": "the-verge-https-www-theverge-com-p-1055420",
-      "rank": 7,
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "originalTitle": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But",
-      "points": [
-        "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
-        "In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "The Verge",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-12T19:13:02.000Z",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "impactScore": 60,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-      ],
-      "eventTitles": [
-        "Researchers derailed AI cyberattacks with video games"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-howl-link-CBMiO0FVX3lxTFBXaE9DNnY2NUxnQlFGeGQzQTQ5c1dJZEd0RFhsMDVzQ3l5Q3NlWT",
-      "rank": 8,
-      "title": "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com - Howl.Link",
-      "originalTitle": "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com - Howl.Link",
-      "summary": "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com Howl.Link",
-      "points": [
-        "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com Howl.Link",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Howl.Link",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-12T17:08:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXaE9DNnY2NUxnQlFGeGQzQTQ5c1dJZEd0RFhsMDVzQ3l5Q3NlWTZNdkVQY0cwbjlHUGhR?oc=5",
-      "impactScore": 60,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBXaE9DNnY2NUxnQlFGeGQzQTQ5c1dJZEd0RFhsMDVzQ3l5Q3NlWTZNdkVQY0cwbjlHUGhR?oc=5"
-      ],
-      "eventTitles": [
-        "Tracebit Finds Game Lures Can Delay AI Agents in AWS Security Tests · cyber.hendryadrian.com - Howl.Link"
-      ]
-    },
-    {
-      "id": "google-news-global-policy-india-s-news-net-147bebc9be3e1cc5c1c8",
-      "rank": 9,
-      "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - India's News.Net",
-      "originalTitle": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - India's News.Net",
-      "summary": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs India's News.Net",
-      "points": [
-        "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs India's News.Net",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "India's News.Net",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-12T19:41:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcVkxUkpTcHpYcHNicFBfRU1VdDFGdU83UHlFTVNjSFk1Q0labkh2ZzVmeDltYktGM2FOTlJYZHBGZjQ4dFNXRmNBTVBScVdQcTRtZHBsY3hGdjFNMUI1c1l3bXVOOEpYRzNXWkt3c3p5MC1namowUWNrYWRfX29qYWVHMzJFdDVFM2ZIdEYwR1dMd0FxMjZpb29RQkhSNlJfV0QwTV9wcjhsVkF5cXpVSWk4YXpZcEVZWmoyTUtuRmtSUjBTeDB1VVlQX2F4X2pvakF2TDdadw?oc=5",
-      "impactScore": 58,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbGJjNU5aZnBUOUQ2eWdGT1BMdWU2ZVR3XzVRMHZiWFNWTmlaV19ZSXUwcU9xSXZrSERNOEhpM2RqRHkyb0Z5b21vQXhRNWIwVDVzUjZMMDFoVzBESEpsT1QtV0U2UTFDWHotRWdPMG9tNUNvOVNmU0dBaW40MlV1Z0NuOEJ3SEJubFphdmczcm1PVDg0UklkTnRCTmxIQ1E0U0ZDZjN5UFJwUVBmVzdEZ1hnS282dVBDSTRvV0NrUHhyWDFhVnItRnpsWDJWZVl1TnEzSGhCUnJ1NEM0cjR0S0poQ1djZVJvSGRUelpSQjJGOHl3NDA4U0NVX2E0dWsydlJSR0lWUkZSRmQxcVpLNA?oc=5"
-        },
-        {
-          "name": "The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWUt3M3BLc3J0TXI2UEFsMWI0Z3dOR2Q3NnJqYVZMeW1waXJoR0VFZDZvX0VOYUV6N1ZSRGpFZFlwUjdaM1F6UmdBZ0I2RFNjRGFIYXBONnZNOVZFQ1VWQXVCN3dhS09VeFhYbWl6WmpQY3dBQjA5bE5NZEtCTmxhNWV6c1ZLMG84Z3VnUldFbGd5S1R4VXdrbzVzVU5wQ0doUHRaY0c0Z0g0R1lCSXliU2g0eDViQjZoQjc5dGVzb0tBb1ZEMzZTdENWVV9YaGlfYllwOVdkWV93Y3MyQWfSAd4BQVVfeXFMT1lLdzNwS3NydE1yNlBBbDFiNGd3TkdkNzZyamFWTHltcGlyaEdFRWQ2b19FTmFFejdWUkRqRWRZcFI3WjNRelJnQWdCNkRTY0RhSGFwTjZ2TTlWRUNVVkF1Qjd3YUtPVXhYWG1pelpqUGN3QUIwOWxOTWRLQk5sYTVlenNWSzBvOGd1Z1JXRWxneUtUeFV3a281c1VOcENHaFB0WmNHNGdINEdZQkl5YlNoNHg1YkI2aEI3OXRlc29LQW9WRDM2U3RDVlVfWGhpX2JZcDlXZFlfd2NzMkFn?oc=5"
-        },
-        {
-          "name": "https://www.indiagazette.com/",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1F6UnVLOFJOSTBsd3F4aV9iLUNwRXRoTGhYdHlrZnNPdzI0OW5sUTVmbUtQcDZSU1Z1LU52OGk3c2xEMm1JTVNGNml1MEJNcndnRUZrMWVBejgzcjY4VmZMMmI0OWwwQXo0a3duQU9pNzR6dzR5ZVZrdllpYktzdDVoR3hYMVZfalQ4eU8zQzE4VTlPVXVyam52SDQ4cWV6ZUZUdUZ6TElwczJXdXk1VjJJbnJCcEJqQzJ4dFNmMDdNeU5WNmpOQUdHMjJtQzNROFp0TFpUdVM5UQ?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcVkxUkpTcHpYcHNicFBfRU1VdDFGdU83UHlFTVNjSFk1Q0labkh2ZzVmeDltYktGM2FOTlJYZHBGZjQ4dFNXRmNBTVBScVdQcTRtZHBsY3hGdjFNMUI1c1l3bXVOOEpYRzNXWkt3c3p5MC1namowUWNrYWRfX29qYWVHMzJFdDVFM2ZIdEYwR1dMd0FxMjZpb29RQkhSNlJfV0QwTV9wcjhsVkF5cXpVSWk4YXpZcEVZWmoyTUtuRmtSUjBTeDB1VVlQX2F4X2pvakF2TDdadw?oc=5",
-        "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbGJjNU5aZnBUOUQ2eWdGT1BMdWU2ZVR3XzVRMHZiWFNWTmlaV19ZSXUwcU9xSXZrSERNOEhpM2RqRHkyb0Z5b21vQXhRNWIwVDVzUjZMMDFoVzBESEpsT1QtV0U2UTFDWHotRWdPMG9tNUNvOVNmU0dBaW40MlV1Z0NuOEJ3SEJubFphdmczcm1PVDg0UklkTnRCTmxIQ1E0U0ZDZjN5UFJwUVBmVzdEZ1hnS282dVBDSTRvV0NrUHhyWDFhVnItRnpsWDJWZVl1TnEzSGhCUnJ1NEM0cjR0S0poQ1djZVJvSGRUelpSQjJGOHl3NDA4U0NVX2E0dWsydlJSR0lWUkZSRmQxcVpLNA?oc=5",
-        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWUt3M3BLc3J0TXI2UEFsMWI0Z3dOR2Q3NnJqYVZMeW1waXJoR0VFZDZvX0VOYUV6N1ZSRGpFZFlwUjdaM1F6UmdBZ0I2RFNjRGFIYXBONnZNOVZFQ1VWQXVCN3dhS09VeFhYbWl6WmpQY3dBQjA5bE5NZEtCTmxhNWV6c1ZLMG84Z3VnUldFbGd5S1R4VXdrbzVzVU5wQ0doUHRaY0c0Z0g0R1lCSXliU2g0eDViQjZoQjc5dGVzb0tBb1ZEMzZTdENWVV9YaGlfYllwOVdkWV93Y3MyQWfSAd4BQVVfeXFMT1lLdzNwS3NydE1yNlBBbDFiNGd3TkdkNzZyamFWTHltcGlyaEdFRWQ2b19FTmFFejdWUkRqRWRZcFI3WjNRelJnQWdCNkRTY0RhSGFwTjZ2TTlWRUNVVkF1Qjd3YUtPVXhYWG1pelpqUGN3QUIwOWxOTWRLQk5sYTVlenNWSzBvOGd1Z1JXRWxneUtUeFV3a281c1VOcENHaFB0WmNHNGdINEdZQkl5YlNoNHg1YkI2aEI3OXRlc29LQW9WRDM2U3RDVlVfWGhpX2JZcDlXZFlfd2NzMkFn?oc=5",
-        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1F6UnVLOFJOSTBsd3F4aV9iLUNwRXRoTGhYdHlrZnNPdzI0OW5sUTVmbUtQcDZSU1Z1LU52OGk3c2xEMm1JTVNGNml1MEJNcndnRUZrMWVBejgzcjY4VmZMMmI0OWwwQXo0a3duQU9pNzR6dzR5ZVZrdllpYktzdDVoR3hYMVZfalQ4eU8zQzE4VTlPVXVyam52SDQ4cWV6ZUZUdUZ6TElwczJXdXk1VjJJbnJCcEJqQzJ4dFNmMDdNeU5WNmpOQUdHMjJtQzNROFp0TFpUdVM5UQ?oc=5"
-      ],
-      "eventTitles": [
-        "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - India's News.Net",
-        "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - Dailyhunt",
-        "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - The Tribune",
-        "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - https://www.indiagazette.com/"
-      ]
-    },
-    {
-      "id": "simon-willison-https-simonwillison-net-2026-Dec-12-datasette-auth-atproto-",
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-17823v1",
       "rank": 10,
-      "title": "datasette-auth-atproto 0.1",
-      "originalTitle": "datasette-auth-atproto 0.1",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lo",
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "originalTitle": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "summary": "arXiv:2612.17823v1 Announce Type: new Abstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to",
       "points": [
-        "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video .",
-        "It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.",
-        "The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off"
+        "arXiv:2612.17823v1 Announce Type: new Abstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained networ",
+        "This study applies WSP to the input representation of text classifiers.",
+        "The test case is the identification of silent security patches."
       ],
-      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
-      "source": "Simon Willison",
-      "sourceType": "media",
-      "category": "開発者向け",
-      "publishedAt": "2026-12-12T23:35:39.000Z",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "impactScore": 56,
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "モデル",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17823",
+      "impactScore": 66,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+        "https://arxiv.org/abs/2612.17823"
       ],
       "eventTitles": [
-        "datasette-auth-atproto 0.1"
+        "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers"
       ]
     }
   ]
