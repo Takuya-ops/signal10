@@ -1,22 +1,81 @@
 {
   "edition": "2026-12-16T06:30:00+09:00",
-  "generatedAt": "2026-12-15T15:33:57.878Z",
-  "periodStart": "2026-12-13T03:33:57.878Z",
+  "generatedAt": "2026-12-16T09:35:48.342Z",
+  "periodStart": "2026-12-13T21:35:48.342Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 40,
-  "freshSources": 37,
+  "successfulSources": 34,
+  "freshSources": 31,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 10,
-  "candidateCount": 1828,
+  "candidateCount": 2017,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "openai-https-openai-com-index-meet-skydive",
+      "id": "google-deepmind-https-deepmind-google-blog-gemini-decision-2-a-frontier-decision-model-",
       "rank": 1,
+      "title": "Gemini Decision 2: A frontier decision model",
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "points": [
+        "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Google DeepMind",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "impactScore": 94,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "株式会社インプレス",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kNFh5bkNpREZPUjN2U2hrcWYtS3htUzUtaEFNQlRYVDRGVmRHM1pLUlNrSWF3NDBrYlM5ZmwyUnl2bXAyZE10bzBxWmw4a09Yc0M5OTM3MUZjWXlwbGlNT0VmZw?oc=5"
+        },
+        {
+          "name": "shiritomo",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92Q2NvV3pIZlJLQVdPVTRKZnplcVNSMDhKNV9fbUhMcEl5WmxUcW1sZDlpWVh4SktBSk5QcmZtSmdCZw?oc=5"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ME1qMUZKLVU2d2xwNzZLaWZrVmV3QlpFOG45UFIwM0VSbnhySzdfcmJLVzJGMVhMdXRxWVBEV0xTbm1yay1JYTZhdFk4RGJmVFAw?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kNFh5bkNpREZPUjN2U2hrcWYtS3htUzUtaEFNQlRYVDRGVmRHM1pLUlNrSWF3NDBrYlM5ZmwyUnl2bXAyZE10bzBxWmw4a09Yc0M5OTM3MUZjWXlwbGlNT0VmZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92Q2NvV3pIZlJLQVdPVTRKZnplcVNSMDhKNV9fbUhMcEl5WmxUcW1sZDlpWVh4SktBSk5QcmZtSmdCZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ME1qMUZKLVU2d2xwNzZLaWZrVmV3QlpFOG45UFIwM0VSbnhySzdfcmJLVzJGMVhMdXRxWVBEV0xTbm1yay1JYTZhdFk4RGJmVFAw?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ab0tfeW1Va0dzRm1FUno1N3I4R1BadHUyOU5sVTZpUVg5M3QwcVZNc0VKRkVHejVmNUkzYlpsczJmV0VVRURLM0J1X3Q4cWRLSy1vMTlYZjlSaFhUZVA1cUdieXlYejQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xcktMRUVQNzdjemQ5WlRURFdhNDFIaXFKX0JRVTVhMVhJOFVSU0oyNm1YUzJCdmwtQk5KSHhWaW9WQ20zSE5id0lVbEpDc0dOQWFQTzROd0R2eF9fOUotU0NadnB1aVFaZDBST2lOTU5JN2Fl?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0VReHBFQjIxSF9aSkJWU0dtNWZJWFpGOVJTaURudFR3WThtYWpVdW9EMTV3V3lsVGlabUpmSkVPV2R2Uk5TcERWMUFCWE1NLWs2anJvMlJlblAwWmNYQ3YxcVhPUFJLZDR1T1hQQjdPQ3ZUcEd1dUNZVWhWN1kxYQ?oc=5",
+        "https://itmedia.co.jp/aiplus/article/2612/16/2000004066",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hYkRXVXBmUlFFb0gtb3c0N0oycGlLQl93S09mcnpBZUpNRjhhUU1wdW1OaUdZcjFOVXMyR1VROEd2aGFpeXMzd1o5czVZUGRkc0x0UHZsRlVtd3NNQ1NoWVBvT0ZvV1ROUlpYaQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa1V2NWxxc1Y4a3Zlanc1NlhITW5ORUcwR2t6YUpxNDhNLTlFal83TS1RcXV5b3l6SFdUMUxEdFVHZ1ZOX0VEZXM3cGJPeWg1YzlmMndaOWxWemVUclJ3emJuM1d4QlRHT3B0RmNYZWI4OGNYMDUxS0JjWXB3T0E5LWprQ1ZJOTl6QkNpX1Utc3NZeU5RZEQ1Yg?oc=5",
+        "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+      ],
+      "eventTitles": [
+        "Google、数百の質問を数ミリ秒で判断する「Gemini Decision 2」 - 株式会社インプレス",
+        "価格そのままで精度13ポイント上昇、Google新型AI「Gemini Decision 2」が契約書チェックを高速化 - shiritomo",
+        "グーグル、判定AI「Gemini Decision 2」発表、料金据え置きで第三者評価首位タイ - ビジネス+IT",
+        "「はい／いいえ」の確率だけ返す分類器AI、Googleが「Gemini Decision 2」公開 契約書100件の署名確認を1秒未満で - テクノエッジ TechnoEdge",
+        "「はい／いいえ」の確率だけ返す分類器AI、Googleが「Gemini Decision 2」公開 契約書100件の署名確認を1秒未満で 1枚目の写真・画像 - テクノエッジ TechnoEdge",
+        "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮（画像）（2/3枚目） - ITmedia",
+        "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+        "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮 - ITmedia",
+        "Google、確率に基づくAI判断を実現するGemini Decision 2をリリース - Unite.AI",
+        "Gemini Decision 2: A frontier decision model"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-index-meet-skydive",
+      "rank": 2,
       "title": "Meet Skydive",
       "originalTitle": "Meet Skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
@@ -31,24 +90,26 @@
       "category": "モデル",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "url": "https://openai.com/index/meet-skydive",
-      "impactScore": 96,
+      "impactScore": 88,
       "impactLabel": "特大",
       "verification": "複数ソース",
       "relatedSources": [
         {
+          "name": "ZDNET Japan",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRU5MQjdNajktX2J2R2pqUUFCNDV5ODdGczVldDY2aHlNRnJ4YUJBMG5VQl9xUHBoSlZXTm5SWURVWlRXd0lMSGtUQjJUcHYwLTNr?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KZkF1MDVwRGs5ZkI1QzByb2VMc2VnUHNQRkNjLUdBR2VOeDBBTm9jTkIyczQ0VUxLX2c1NE9NbUJJVjFrVEU4bkx4TmpSREFGLUFsWTdvUnE0YWJmeF9BNXgtNFZHXzNRd243TVBweEVJZzJOeFpfSE9jZVFpUEE?oc=5"
+        },
+        {
           "name": "Howl.Link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hNWxEa3BzOHRpRjZaQkJRSFR6TDJ2cm9TRC1xTGpuYlA0ck92QUJ4S0YzNXFzcGdNZzF3?oc=5"
-        },
-        {
-          "name": "gihyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KM3pldG5ZMWswM1BkWi05N2dMY3N0TlVnZlp2azlmc1pGRktrWTN3YnBTM2p1SkJIUWwydFJRdlhwWjVSSFk3RjR0SVZ2b280R1NXRmo3ZUpsSHc?oc=5"
-        },
-        {
-          "name": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaVZxSzlSeTRkX3ZtTWpOaU1CSUlvQkJZTUxmWkdrUDFkZDhaUGhMMVVva05ZMjd2M3IwRGpMQmZ1U1FvY002SC01LWlRVzM1Yl81dTBmcEJ1S21XTVNqVmZLcE1DeW9Qc3JyRUdZaHQ3Q2t3eXhQbGR4WQ?oc=5"
         }
       ],
       "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRU5MQjdNajktX2J2R2pqUUFCNDV5ODdGczVldDY2aHlNRnJ4YUJBMG5VQl9xUHBoSlZXTm5SWURVWlRXd0lMSGtUQjJUcHYwLTNr?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KZkF1MDVwRGs5ZkI1QzByb2VMc2VnUHNQRkNjLUdBR2VOeDBBTm9jTkIyczQ0VUxLX2c1NE9NbUJJVjFrVEU4bkx4TmpSREFGLUFsWTdvUnE0YWJmeF9BNXgtNFZHXzNRd243TVBweEVJZzJOeFpfSE9jZVFpUEE?oc=5",
         "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hNWxEa3BzOHRpRjZaQkJRSFR6TDJ2cm9TRC1xTGpuYlA0ck92QUJ4S0YzNXFzcGdNZzF3?oc=5",
         "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KM3pldG5ZMWswM1BkWi05N2dMY3N0TlVnZlp2azlmc1pGRktrWTN3YnBTM2p1SkJIUWwydFJRdlhwWjVSSFk3RjR0SVZ2b280R1NXRmo3ZUpsSHc?oc=5",
         "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UaVZxSzlSeTRkX3ZtTWpOaU1CSUlvQkJZTUxmWkdrUDFkZDhaUGhMMVVva05ZMjd2M3IwRGpMQmZ1U1FvY002SC01LWlRVzM1Yl81dTBmcEJ1S21XTVNqVmZLcE1DeW9Qc3JyRUdZaHQ3Q2t3eXhQbGR4WQ?oc=5",
@@ -63,6 +124,8 @@
         "https://openai.com/index/meet-skydive"
       ],
       "eventTitles": [
+        "OpenAI、新AIエージェント「Skydive」を発表--実用化には課題も - ZDNET Japan",
+        "OpenAI、新AIエージェント「Skydive」を発表--実用化には課題も - Yahoo!ニュース",
         "OpenAI launches Skydive Mac agent running 17x to 26x faster, and 18 more stories - Howl.Link",
         "OpenAI、リアルタイムで対話しながらデスクトップ操作をAIに任せられる「Skydive」を発表 ——macOS版から提供 - gihyo.jp",
         "これこそが真の“AIパソコン”でしょ！ OpenAIの新機能「Skydive」がコンピューターの使い方を根本から変えそう - ニコニコニュース",
@@ -78,8 +141,64 @@
       ]
     },
     {
+      "id": "openai-https-openai-com-index-dynamic-weird-machine-programming",
+      "rank": 3,
+      "title": "Dynamic Weird Machine Programming",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "points": [
+        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+        "Some flaws may be more reliably exploitable than previously thought.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "impactScore": 81,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "eventTitles": [
+        "Dynamic Weird Machine Programming"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-0f0d09214a8252119b79be27231777f552c92b70",
+      "rank": 4,
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "originalTitle": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "summary": "AI agents exchange information with tools, other models, and users as they complete tasks. However, tool responses and model-generated replies might include content that runs contrary to policies specified by the designer of the agentic system. We expanded Pol",
+      "points": [
+        "AI agents exchange information with tools, other models, and users as they complete tasks.",
+        "However, tool responses and model-generated replies might include content that runs contrary to policies specified by the designer of the agentic system.",
+        "We expanded Policy Authoring in Amazon Bedrock AgentCore to help teams express these controls in natural language and translate them into Dogwood policies for enforcement"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring"
+      ],
+      "eventTitles": [
+        "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
+      ]
+    },
+    {
       "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-15-2000004039",
-      "rank": 2,
+      "rank": 5,
       "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
       "originalTitle": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
       "summary": "�e�N�m���W�[�֘A�̃j���[�X�y�ё���𒆐S�ɁA���r���[����W�L�����f�ځB",
@@ -94,7 +213,7 @@
       "category": "開発者向け",
       "publishedAt": "2026-12-15T04:43:58.000Z",
       "url": "https://itmedia.co.jp/aiplus/article/2612/15/2000004039",
-      "impactScore": 83,
+      "impactScore": 75,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
@@ -122,26 +241,30 @@
       ]
     },
     {
-      "id": "google-news-asia-models-ai-weekly-b9d7f344c2b79c87476c",
-      "rank": 3,
-      "title": "Apple Intelligence Launches in China With Alibaba's Qwen - AI Weekly",
-      "originalTitle": "Apple Intelligence Launches in China With Alibaba's Qwen - AI Weekly",
-      "summary": "Apple Intelligence Launches in China With Alibaba's Qwen AI Weekly",
+      "id": "google-news-asia-models-startup-fortune-a90abe8a2dcbf84c5084",
+      "rank": 6,
+      "title": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking - Startup Fortune",
+      "originalTitle": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking - Startup Fortune",
+      "summary": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking Startup Fortune",
       "points": [
-        "Apple Intelligence Launches in China With Alibaba's Qwen AI Weekly",
+        "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking Startup Fortune",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "AI Weekly",
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Startup Fortune",
       "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-15T10:59:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
-      "impactScore": 75,
+      "category": "モデル",
+      "publishedAt": "2026-12-16T01:12:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
+      "impactScore": 73,
       "impactLabel": "大",
       "verification": "複数ソース",
       "relatedSources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5"
+        },
         {
           "name": "Global Times",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KNGI1Yy10OVFiQ0RoUXFZSENNM1RlbWdLZ2dOTHlBNldjc0FoNTRLVndsajRYTVNpMjlReE5xVlF4cVloWVdMYVVvVXdUVGI2YkJGUVlBMG5TN2FnTFQxQklR?oc=5"
@@ -149,19 +272,17 @@
         {
           "name": "Tech Times",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5"
-        },
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5"
         }
       ],
       "eventUrls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
         "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUm5DS2dRT0NfeGdPbk1QeGRPd2RtSWUzOEw5SUc2Z1dtdk42ZGhKZVJIUldxUEVSUUJySkNYT0ZkLXdlemdwdGtNTTRTYUZEYjRiN1pVaWExRkxUWXRPYzF1YThRZGdwbkR3Rk5Fam9QQmxCSU1yejdOTG82TGtfYkU1dE0xVUNtR0E?oc=5",
         "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KNGI1Yy10OVFiQ0RoUXFZSENNM1RlbWdLZ2dOTHlBNldjc0FoNTRLVndsajRYTVNpMjlReE5xVlF4cVloWVdMYVVvVXdUVGI2YkJGUVlBMG5TN2FnTFQxQklR?oc=5",
         "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
         "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHJCU1RLeEZza0hmN0ZmNEpRNmFMRDlUTUdSVldTU1JDTE43NzRUc2hIZTY5eDRhaUd5LWppc2lkbHdnYzlkUEdtVFI2c29rNnNvdllkVXBWSUR4ZWtoVktpdW9TVXlhYTY3MmxUNlJ3SUttbnJuRURUVnNwMkphT0s3bVpyN3ZOYjRvaG1CWUtLMlR3REk3WmJJOHV1SkV5dHAw?oc=5"
       ],
       "eventTitles": [
+        "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking - Startup Fortune",
         "Apple Intelligence Launches in China With Alibaba's Qwen - AI Weekly",
         "Apple Intelligence is embed with Qwen model, but Chinese users question performance, storage - Global Times",
         "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld - Tech Times",
@@ -169,213 +290,148 @@
       ]
     },
     {
-      "id": "cloudflare-ai-01M9KZC2XCV7V0ACEXN93AHMQF",
-      "rank": 4,
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "originalTitle": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "summary": "Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-16-2000004070",
+      "rank": 7,
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "originalTitle": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
       "points": [
-        "Both the Internet and the practice of cybersecurity are undergoing a massive shift.",
-        "AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
-        "The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and qu"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Cloudflare AI",
-      "sourceType": "official",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-14T17:16:25.000Z",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blog.cloudflare.com/terms-and-privacy-policy-update"
-      ],
-      "eventTitles": [
-        "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements"
-      ]
-    },
-    {
-      "id": "nvidia-generative-ai-https-blogs-nvidia-com-p-100562",
-      "rank": 5,
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "originalTitle": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical way",
-      "points": [
-        "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build speci",
-        "Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents.",
-        "Models improve every few months, giving product teams a better foundation to build with."
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "NVIDIA",
-      "sourceType": "official",
-      "category": "安全性",
-      "publishedAt": "2026-12-14T17:00:57.000Z",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
-      ],
-      "eventTitles": [
-        "What Should Companies Invest in When AI Models Keep Getting Better?"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-atmarkit-itmedia-co-jp-ait-articles-2612-15-news031-html",
-      "rank": 6,
-      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-      "originalTitle": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-      "summary": "�e�b�N�^�b�`�́AAI�G�[�W�F���g���Ɩ���ʂ�ʂ��ăV�X�e���𑀍삷��uTechtouch UI Agent�v�𔭕\\�����BAPI���Ȃ�Web�V�X�e���ł����C�s�v�œ��͂���Y�t�܂ł��������s�ł���B",
-      "points": [
-        "�e�b�N�^�b�`�́AAI�G�[�W�F���g���Ɩ���ʂ�ʂ��ăV�X�e���𑀍삷��uTechtouch UI Agent�v�𔭕\\�����BAPI���Ȃ�Web�V�X�e���ł����C�s�v�œ��͂���Y�t�܂ł��������s�ł���B",
+        "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
       "source": "ITmedia AI+",
       "sourceType": "media",
-      "category": "開発者向け",
-      "publishedAt": "2026-12-15T03:45:00.000Z",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
-      "impactScore": 71,
+      "category": "プロダクト",
+      "publishedAt": "2026-12-16T02:22:44.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/16/2000004070",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tNFcwZkJOWFhLbGZQZmJqZ0tER19sZ0prRXhlRXd2MDl5cGdFLWNKS215aXFOSFhaWTNtU2RjNVh6S1hPaXdUOEF2cFJGNDR2STZCNlRoWmxSd24wWklXV0Z3dHdrV1NRMlE?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/16/2000004070",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tNFcwZkJOWFhLbGZQZmJqZ0tER19sZ0prRXhlRXd2MDl5cGdFLWNKS215aXFOSFhaWTNtU2RjNVh6S1hPaXdUOEF2cFJGNDR2STZCNlRoWmxSd24wWklXV0Z3dHdrV1NRMlE?oc=5"
+      ],
+      "eventTitles": [
+        "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+        "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 - ITmedia"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-globe-and-mail-690e8e13cf962d9affe4",
+      "rank": 8,
+      "title": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency - The Globe and Mail",
+      "originalTitle": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency - The Globe and Mail",
+      "summary": "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency The Globe and Mail",
+      "points": [
+        "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency The Globe and Mail",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The Globe and Mail",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-16T04:40:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc0pXQnd0VVFpX3ZnVExXNmZtcHBpTmJZS1dBMy1LYjl3NUlYazF4aE9DWlpFUERfOXFHUDN2UmRyLWQ2cDNwSnVtS0pLOERLX3QwQ1dVcVAzNThQWG9TQmZ6YkhNNGh4RkRzZXhCVGR2aVl2aEJnMjN2TEJsdkNrcUJpd1NpQWxQNGZUWC1QTVNINjMweVZyeVhPbklzSEg0VG83M3VoWldJWUx1MHp1VlNTVXJLUVlFOFk2MGI3bmI0UENvNGZtNUMtNzJoTUtRSDdtZlNXWXdMVzB5dEJmalMxcUFzRnB0bFcyM2I0SnkwaTdL?oc=5",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUlLMHAxcXlMRVQ5RlJIMGU2VkZOVGRHcndDRGlBcFZ2c19reUY0VklCMU1DVzE0Mm1zalNRQVd3Tjl5ZGxrZ29seWpxTTBsbXVOV1F4RmhmNzhtLVR1dmYzVXVmUjZHNHhjbDhQd0gwb2xEY29TSVlkWU1wQjFHQTZ6ajJQWGNiZkwxZA?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5"
+        },
+        {
+          "name": "bsinews.id",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TYTNJWW1vaGdtZ2QxZkpkeHZYa3MwLVlLTVNNb1pMNTN4S2RpcC1vRkNqS3ZQN0lZWWdxeHdLMF9haUhlaHB5U2RCaVJnUkVGejhmbVI1dm10MmtKdk1zd04yems4VzJoRWdHcFZR?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc0pXQnd0VVFpX3ZnVExXNmZtcHBpTmJZS1dBMy1LYjl3NUlYazF4aE9DWlpFUERfOXFHUDN2UmRyLWQ2cDNwSnVtS0pLOERLX3QwQ1dVcVAzNThQWG9TQmZ6YkhNNGh4RkRzZXhCVGR2aVl2aEJnMjN2TEJsdkNrcUJpd1NpQWxQNGZUWC1QTVNINjMweVZyeVhPbklzSEg0VG83M3VoWldJWUx1MHp1VlNTVXJLUVlFOFk2MGI3bmI0UENvNGZtNUMtNzJoTUtRSDdtZlNXWXdMVzB5dEJmalMxcUFzRnB0bFcyM2I0SnkwaTdL?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUlLMHAxcXlMRVQ5RlJIMGU2VkZOVGRHcndDRGlBcFZ2c19reUY0VklCMU1DVzE0Mm1zalNRQVd3Tjl5ZGxrZ29seWpxTTBsbXVOV1F4RmhmNzhtLVR1dmYzVXVmUjZHNHhjbDhQd0gwb2xEY29TSVlkWU1wQjFHQTZ6ajJQWGNiZkwxZA?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TYTNJWW1vaGdtZ2QxZkpkeHZYa3MwLVlLTVNNb1pMNTN4S2RpcC1vRkNqS3ZQN0lZWWdxeHdLMF9haUhlaHB5U2RCaVJnUkVGejhmbVI1dm10MmtKdk1zd04yems4VzJoRWdHcFZR?oc=5"
+      ],
+      "eventTitles": [
+        "OpenAI’s Sam Altman Pushes for Federal AI Regulation and New Oversight Agency - The Globe and Mail",
+        "AI Regulation Push as OpenAI Pitches New US Federal Agency - Gotrade",
+        "OpenAI's Altman, Brockman try to shape DC's AI regulation push - CNBC",
+        "Former OpenAI and Anthropic Researchers Push AI Regulation - bsinews.id"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3199281",
+      "rank": 9,
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "originalTitle": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "points": [
+        "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+      ],
+      "eventTitles": [
+        "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-16-2000004059",
+      "rank": 10,
+      "title": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+      "originalTitle": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+      "summary": "�e�N�m���W�[�֘A�̃j���[�X�y�ё���𒆐S�ɁA���r���[����W�L�����f�ځB",
+      "points": [
+        "�e�N�m���W�[�֘A�̃j���[�X�y�ё���𒆐S�ɁA���r���[����W�L�����f�ځB",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "url": "https://itmedia.co.jp/aiplus/article/2612/16/2000004059",
+      "impactScore": 69,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [
         {
           "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YQUFxX2tDT29LcnJaQmUwaEdudHRjaUtmQTdubnZYZTV2cDllRkx3bThwLWp3OHNDU3pONDZ4dkF2X3MxT2NCOC1UdE9RYkFNaFp2N2xNM2pTX2pyNVdhQmRzY2s3T2p4bTdyTXRheDZxZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRWFRd3M2eWVlU0RwZnYxY0htS0cwTkZ5Qk1EX09BSWYycXVGWENYNE8wbWJ5NDBBUEc1aDhlSlo2SUg2NC1QNkRiZEdETDVORmFZR0tKVW05cjQ2WWl1MUJqaWNBVl83cU9PcA?oc=5"
         }
       ],
       "eventUrls": [
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
-        "https://news.google.com/rss/articles/CBMickFVX3lxTE1YQUFxX2tDT29LcnJaQmUwaEdudHRjaUtmQTdubnZYZTV2cDllRkx3bThwLWp3OHNDU3pONDZ4dkF2X3MxT2NCOC1UdE9RYkFNaFp2N2xNM2pTX2pyNVdhQmRzY2s3T2p4bTdyTXRheDZxZw?oc=5"
+        "https://itmedia.co.jp/aiplus/article/2612/16/2000004059",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VRWFRd3M2eWVlU0RwZnYxY0htS0cwTkZ5Qk1EX09BSWYycXVGWENYNE8wbWJ5NDBBUEc1aDhlSlo2SUg2NC1QNkRiZEdETDVORmFZR0tKVW05cjQ2WWl1MUJqaWNBVl83cU9PcA?oc=5"
       ],
       "eventTitles": [
-        "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-        "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法：AIエージェント導入の壁を解消 - ITmedia"
-      ]
-    },
-    {
-      "id": "anthropic-sitemap-https-anthropic-com-research-economic-index-data-release-december-2026",
-      "rank": 7,
-      "title": "Anthropic Economic Index data release: December 2026",
-      "originalTitle": "Anthropic Economic Index data release: December 2026",
-      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
-      "points": [
-        "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time.",
-        "This release covers data through October 2026.",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "Anthropic",
-      "sourceType": "official",
-      "category": "政策・社会",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "url": "https://anthropic.com/research/economic-index-data-release-december-2026",
-      "impactScore": 71,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [
-        {
-          "name": "Anthropic",
-          "url": "https://anthropic.com/research/economic-index-december-2026-report"
-        }
-      ],
-      "eventUrls": [
-        "https://anthropic.com/research/economic-index-data-release-december-2026",
-        "https://anthropic.com/research/economic-index-december-2026-report"
-      ],
-      "eventTitles": [
-        "Anthropic Economic Index data release: December 2026",
-        "Anthropic Economic Index report: Undercurrents"
-      ]
-    },
-    {
-      "id": "ars-technica-ai-https-arstechnica-com-tech-policy-2026-12-ai-vultures-devour-remains-of-bankrupt-com",
-      "rank": 8,
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "originalTitle": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "When Spirit Airlines went bankrupt, its employees probably didn't expect their workplace emails, messages, and personnel records to become a multimillion-dollar asset. But Google offered $10 million for the airline's trove of corporate data, hoping to use it t",
-      "points": [
-        "When Spirit Airlines went bankrupt, its employees probably didn't expect their workplace emails, messages, and personnel records to become a multimillion-dollar asset.",
-        "But Google offered $10 million for the airline's trove of corporate data, hoping to use it to train AI models.",
-        "Shocked to learn of the sale just before a court was set to approve it, many workers, including flight attendants , pilots, air traffic controllers, machinists, and other"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "Ars Technica",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-14T12:00:59.000Z",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "impactScore": 71,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
-      ],
-      "eventTitles": [
-        "AI vultures devour remains of bankrupt companies and feast on employee data"
-      ]
-    },
-    {
-      "id": "openai-https-openai-com-index-enterprise-ai-in-2027",
-      "rank": 9,
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "originalTitle": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "points": [
-        "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-        "See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "OpenAI",
-      "sourceType": "official",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-15T06:00:00.000Z",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "impactScore": 70,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://openai.com/index/enterprise-ai-in-2027"
-      ],
-      "eventTitles": [
-        "AI use is accelerating. So is the gap between companies."
-      ]
-    },
-    {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-ai-science-research-december-2026-",
-      "rank": 10,
-      "title": "How scientists really use AI, according to new data",
-      "originalTitle": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "points": [
-        "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
-      "source": "Google AI",
-      "sourceType": "official",
-      "category": "研究",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "impactScore": 69,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"
-      ],
-      "eventTitles": [
-        "How scientists really use AI, according to new data"
+        "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+        "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有 - ITmedia"
       ]
     }
   ]
