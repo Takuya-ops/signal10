@@ -1,0 +1,353 @@
+{
+  "edition": "2026-12-18T06:30:00+09:00",
+  "generatedAt": "2026-12-18T00:53:35.921Z",
+  "periodStart": "2026-12-15T12:53:35.921Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 41,
+  "freshSources": 39,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1932,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "mistral-https-mistral-ai-news-mistral-5-",
+      "rank": 1,
+      "title": "Mistral 5. Nano and Flash",
+      "originalTitle": "Mistral 5. Nano and Flash",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "points": [
+        "The most powerful AI platform for enterprises.",
+        "Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Mistral AI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "url": "https://mistral.ai/news/mistral-5",
+      "impactScore": 100,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "au Webポータル",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15enZTWU55emVNM3hqeWpFN01RSHZlR0lxR1AxMGJtSHdGS0VDYUMwSUUxVjIwOXUyUzVqWnc3YWRnSnpYbGsycXVOakRJQUxlNDhPVUJKS1BWeHF1MTlSal9yTFFhU3g1enlEWkJB?oc=5"
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FR1YwVUoxUHE1bmVNSFU3bm50c19BbmhvNzdsRmo2SzBWOEtPaHNXVFpkY2VCcGplanBpVnRHMXEzeHRTRzMxZnNxWkNhXzBiWUlqSVo2TTZFVWNyYktlMFlQRzlKc0VWYVpkQjhXYUtIX01ZRTFxODZoOA?oc=5"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWFJmYUl4bmlvVFU2UU5nUzJHM1JwZjFaQUxubXR4elU5UXh1T2xWd2tiQnZPSklHR3otZ2RXY3RsRE9PN0F3TXp0dlZhNU9JWTd2VlpOUXV6ZFV0T2YxR0FTdzhFSGdsbE5VdndkMFhlbmw0WHZHSHBqUG5UMnlTN0pwV0wwZ29CZFRtN0pteEFuSVFw?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE15enZTWU55emVNM3hqeWpFN01RSHZlR0lxR1AxMGJtSHdGS0VDYUMwSUUxVjIwOXUyUzVqWnc3YWRnSnpYbGsycXVOakRJQUxlNDhPVUJKS1BWeHF1MTlSal9yTFFhU3g1enlEWkJB?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FR1YwVUoxUHE1bmVNSFU3bm50c19BbmhvNzdsRmo2SzBWOEtPaHNXVFpkY2VCcGplanBpVnRHMXEzeHRTRzMxZnNxWkNhXzBiWUlqSVo2TTZFVWNyYktlMFlQRzlKc0VWYVpkQjhXYUtIX01ZRTFxODZoOA?oc=5",
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYkJqZDl5YmZNYVdlc3BMWG14Q0ZIWHdRSlVXRFpUMkZxdDJPYnRxOWdyclV4NmpiVm9QdVRwUXhma2RsTW54dUZ4TmhaelItUnZVb0U2UV81U3EySTZINlZ3VWI0TlEzLUx3d09SeEdTUFZEVVEyNE8wMU0?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWFJmYUl4bmlvVFU2UU5nUzJHM1JwZjFaQUxubXR4elU5UXh1T2xWd2tiQnZPSklHR3otZ2RXY3RsRE9PN0F3TXp0dlZhNU9JWTd2VlpOUXV6ZFV0T2YxR0FTdzhFSGdsbE5VdndkMFhlbmw0WHZHSHBqUG5UMnlTN0pwV0wwZ29CZFRtN0pteEFuSVFw?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbmh6bGhTT3lmYmlTMF9vY0F0R2RKUjJBZVktb3JsOWN0SEZpeHBZckFzcmFuZTVIalRRSlBkeU5QaDJuSzFibUFhM0hFVnNxTHlJRl9yYXBHeVlrd3JOeU5ndGpkeUFEZVRRbVlleDBTdlU?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1sRGNHNlVMZnJzWngxaHZFeUpQOVM2ZWV6XzkwUmVJaEl1U2NJaDlNbVRRUGpsSWNlNDk4cU1mODFpM0xlMkpQUThoRFYzU08ybjFYNFFCbXV0aXh6U1hibVAxSFQ0OFVBVEp5aWRzRi1nUQ?oc=5",
+        "https://mistral.ai/news/mistral-5"
+      ],
+      "eventTitles": [
+        "MistralがNVIDIAと共同開発のオープンウェイト「Mistral 5」をプレビュー公開、GPU 1基で動く950億パラメータのNanoと4220億のFlash - au Webポータル",
+        "Mistral 5 NanoとFlash：オープンウェイト、ただし条件あり - OrcaRouter",
+        "Mistral 5 Flash 公式：オープンウェイト向けの Independent 40 - OrcaRouter",
+        "MistralがNemoChonk、Mistral 5 FlashとNanoをオープンウェイトで公開 - Pasquale Pillitteri",
+        "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi - Startup Fortune",
+        "Mistral 5.0 Flashが予告なしに公開：スペックと価格 - OrcaRouter",
+        "Mistral 5 Flash vs Qwen 3.8 Flash: Ceiling vs Proof - OrcaRouter",
+        "Mistral 5. Nano and Flash"
+      ]
+    },
+    {
+      "id": "meta-ai-research-sitemap-https-research-meta-ai-blog-muse-realtime-voice",
+      "rank": 2,
+      "title": "Introducing Muse Realtime Voice",
+      "originalTitle": "Introducing Muse Realtime Voice",
+      "summary": "We&#x27;re introducing Muse Realtime Voice, a speech-to-speech model that powers fluid and expressive conversations with your AI agent.",
+      "points": [
+        "We&#x27;re introducing Muse Realtime Voice, a speech-to-speech model that powers fluid and expressive conversations with your AI agent.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Meta AI Research",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "impactScore": 85,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFhhcE5Ca1JZaExPd214UXZRdEZ6a2JjZ1NpMjhGWjlOYmNjNWRRSTZjVmVsSGJicm5qMHAxU0lXNHhYeWNpU3FvMmlPVklhUjFsb1NLNE1UR3kxdnpiQk03RXFkeFNoc216ZW5zLVJmRU0xUGx2VlA2UzNibUNvZ1JZWWUtZlJqOEZrbjZoVzc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFhhcE5Ca1JZaExPd214UXZRdEZ6a2JjZ1NpMjhGWjlOYmNjNWRRSTZjVmVsSGJicm5qMHAxU0lXNHhYeWNpU3FvMmlPVklhUjFsb1NLNE1UR3kxdnpiQk03RXFkeFNoc216ZW5zLVJmRU0xUGx2VlA2UzNibUNvZ1JZWWUtZlJqOEZrbjZoVzc?oc=5",
+        "https://research.meta.ai/blog/muse-realtime-voice"
+      ],
+      "eventTitles": [
+        "Meta、Model APIを通じてMuse Realtime Voiceを開発者に提供 - Unite.AI",
+        "Introducing Muse Realtime Voice"
+      ]
+    },
+    {
+      "id": "stability-ai-6213c340453c3f502425776e-62f2452bc121595f4d87c713-6b22f0a295458e789f9a5f73",
+      "rank": 3,
+      "title": "Make an audio model yours: Introducing Signature Models",
+      "originalTitle": "Make an audio model yours: Introducing Signature Models",
+      "summary": "TL;DR: Adapt Stable Audio 3 to your signature sound. Signature Models let you train a model on a distinct style using your music or sound effects as a reference. Start training in minutes. Upload audio files you have the rights to use, train your model, and st",
+      "points": [
+        "TL;DR: Adapt Stable Audio 3 to your signature sound.",
+        "Signature Models let you train a model on a distinct style using your music or sound effects as a reference.",
+        "Start training in minutes."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Stability AI",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-17T06:23:58.000Z",
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+      "impactScore": 81,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+      ],
+      "eventTitles": [
+        "Make an audio model yours: Introducing Signature Models"
+      ]
+    },
+    {
+      "id": "cohere-sitemap-https-cohere-com-blog-introducing-north-code",
+      "rank": 4,
+      "title": "Introducing North Code | Cohere",
+      "originalTitle": "Introducing North Code | Cohere",
+      "summary": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+      "points": [
+        "North Code: our sovereign AI coding platform for enterprises.",
+        "Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Cohere",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2dGNEdxMTB1LTZsZDk0NWVHNm9JVTBrX3hwSGNJQWR4ZWRFWmFpWk1xZDctM1U1aHVmc040aUtWb3RCallJZVlvaXpHNUh0cDJjcTlEbFduNXhhTGp2SmVXNEJhWDRTTmJwb2tHcWxZbzdZNVh6TENQX1cyWTBLOTcyR3UteFdTcmJiVnZ3?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://cohere.com/blog/introducing-north-code",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2dGNEdxMTB1LTZsZDk0NWVHNm9JVTBrX3hwSGNJQWR4ZWRFWmFpWk1xZDctM1U1aHVmc040aUtWb3RCallJZVlvaXpHNUh0cDJjcTlEbFduNXhhTGp2SmVXNEJhWDRTTmJwb2tHcWxZbzdZNVh6TENQX1cyWTBLOTcyR3UteFdTcmJiVnZ3?oc=5"
+      ],
+      "eventTitles": [
+        "Introducing North Code | Cohere",
+        "Cohere、ガバナンスを備えた企業向けAIコーディング「North Code」を発表 - Unite.AI"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-12-open-models-had-a-moment-this-year-heres-what-you-n",
+      "rank": 5,
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "originalTitle": "Open models had a moment this year: Here's what you need to know about them.",
+      "summary": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a fe",
+      "points": [
+        "There's no question that open source AI had a moment in 2026.",
+        "As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and",
+        "Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new, agentic AI-centric workflows at a large scale, gene"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-17T12:00:05.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them"
+      ],
+      "eventTitles": [
+        "Open models had a moment this year: Here's what you need to know about them."
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3200622",
+      "rank": 6,
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "points": [
+        "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights ",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-17T18:29:37.000Z",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5"
+      ],
+      "eventTitles": [
+        "Mistral takes aim at China’s open AI dominance with two new models",
+        "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-health-embeddinggemma-biomed-",
+      "rank": 7,
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "points": [
+        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"
+      ],
+      "eventTitles": [
+        "Introducing EmbeddingGemma for Biomedicine"
+      ]
+    },
+    {
+      "id": "mit-tech-review-ai-https-www-technologyreview-com-p-1153367",
+      "rank": 8,
+      "title": "These 10 charts show what changed in AI in 2026",
+      "originalTitle": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handf",
+      "points": [
+        "It’s been a crazy year for AI.",
+        "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .",
+        "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "MIT Technology Review",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "url": "https://technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://technologyreview.com/2026/12/17/1153367/charts-ai-2026"
+      ],
+      "eventTitles": [
+        "These 10 charts show what changed in AI in 2026"
+      ]
+    },
+    {
+      "id": "github-ai-ml-https-github-blog-how-github-copilot-fusion-picks-a-model-and-other-questions-from-gith",
+      "rank": 9,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination o",
+      "points": [
+        "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.",
+        "If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose.",
+        "We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower en"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "GitHub AI & ML",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "GitHub AI & ML",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
+        }
+      ],
+      "eventUrls": [
+        "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+        "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
+      ],
+      "eventTitles": [
+        "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "How GitHub Copilot Fusion can save energy on coding agent tasks"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-gadgets-2026-12-openai-reportedly-delays-smart-speaker-as-it-m",
+      "rank": 10,
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "originalTitle": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "summary": "OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker. The device is expected ",
+      "points": [
+        "OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over ",
+        "The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mob",
+        "The speaker is also expected to use moving parts (the purpose of which is unknown)."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+      ],
+      "eventTitles": [
+        "OpenAI reportedly delays smart speaker as it mulls potential business use"
+      ]
+    }
+  ]
+}
