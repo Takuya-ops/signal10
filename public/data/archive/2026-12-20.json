@@ -1,0 +1,382 @@
+{
+  "edition": "2026-12-20T06:30:00+09:00",
+  "generatedAt": "2026-12-19T23:59:03.361Z",
+  "periodStart": "2026-12-17T11:59:03.361Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 37,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1191,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "the-decoder-https-the-decoder-com-p-44459",
+      "rank": 1,
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "originalTitle": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Ratt",
+      "points": [
+        "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
+        "The research project targets a future where AI models write most of the code and its safety needs to be provable.",
+        "Rattle is explicitly not intended for production use."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-19T14:17:14.000Z",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+      "impactScore": 88,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "ai.freelance-job.com",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ySENoWDY0LUV4REJMdllBc09qci1xOVp5M2FHNjVyM1g2a1FxcnIxbzhlcFQyR1lyMzU3RkY5dFFlR3pWanFmNWxFaGQtbnp2N0RlLWEtWkwxY2R0UUl2SDMzNzJFcGdFR1lXNzhn?oc=5"
+        },
+        {
+          "name": "shiritomo",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OaUcwemlJVVdtX1RyZ2t6V2Ryc241T2paZ25WWDBfelNYWDVWeDVveFBCMVBlSnpSQmpVTm5MMzhsZw?oc=5"
+        },
+        {
+          "name": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVS0xfbkU5c2xWa0tBeU9yRmxhdXFFckRLQnN1eWdMSVJfWUYwN0xiVXM3SE53VFl6VC1ra0lhdFpWQm9RVWtYZE5BLVBEUEU3Ri1KYUlIYy1wLVlRZUJNV25yZzdrLTFndXRyeGFXUGFsWTN6?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ySENoWDY0LUV4REJMdllBc09qci1xOVp5M2FHNjVyM1g2a1FxcnIxbzhlcFQyR1lyMzU3RkY5dFFlR3pWanFmNWxFaGQtbnp2N0RlLWEtWkwxY2R0UUl2SDMzNzJFcGdFR1lXNzhn?oc=5",
+        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OaUcwemlJVVdtX1RyZ2t6V2Ryc241T2paZ25WWDBfelNYWDVWeDVveFBCMVBlSnpSQmpVTm5MMzhsZw?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVS0xfbkU5c2xWa0tBeU9yRmxhdXFFckRLQnN1eWdMSVJfWUYwN0xiVXM3SE53VFl6VC1ra0lhdFpWQm9RVWtYZE5BLVBEUEU3Ri1KYUlIYy1wLVlRZUJNV25yZzdrLTFndXRyeGFXUGFsWTN6?oc=5",
+        "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0ZlVTl2c2tqXzJnYk1zS3FEc1FQNDU4WHM2Sm95TG0yclRaaHlya0lxdkNFN3RMY0Q2NTFfZ29fR1FnZVNLVkVzMEZ5TEVoUGtPQ3MyRS1JNElQZEZBd2JXWkFmaFFBSTA0N2NmWGlpOHJwUzF0TXFZMzJVYlVwampZYw?oc=5"
+      ],
+      "eventTitles": [
+        "AnthropicがAI生成コードの正しさを数学的に証明する言語「Rattle」を公開 — 機械語レベルまで検証、LinuxとDoomが動くCPUモデルをデモに - ai.freelance-job.com",
+        "「AIがコードを書く時代の次の一手」――Anthropic新言語Rattle、1万スターの熱狂と公式の「待った」 - shiritomo",
+        "Anthropic、AIによるコード生成向けシステムプログラミング言語「Rattle」をオープンソース化――検証をマシンコードまで一貫して実施 - BigGo ファイナンス",
+        "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+        "AnthropicがRattleを公開、x86のバイトまで検証する言語 - Pasquale Pillitteri"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-20-2000004209",
+      "rank": 2,
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "originalTitle": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "points": [
+        "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-19T22:32:15.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/20/2000004209",
+      "impactScore": 81,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/20/2000004209",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5"
+      ],
+      "eventTitles": [
+        "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+        "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も - ITmedia"
+      ]
+    },
+    {
+      "id": "ieee-spectrum-ai-https-spectrum-ieee-org-california-deepfake-law",
+      "rank": 3,
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "originalTitle": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mis",
+      "points": [
+        "Generative AI has led to a global blight of deepfake media.",
+        "In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says.",
+        "The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "IEEE Spectrum",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-19T14:00:01.000Z",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "impactScore": 74,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://spectrum.ieee.org/california-deepfake-law"
+      ],
+      "eventTitles": [
+        "California Compels Big Tech to Label Media to Reveal Deepfakes"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-index-faster-inference-with-etched",
+      "rank": 4,
+      "title": "From better models to faster inference with Etched",
+      "originalTitle": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "points": [
+        "OpenAI models sped up inference on Etched chips.",
+        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpKVlpkTHM0ZXJPSlY2RzFpd0EzNnRHbWw0Y19leHJTazNYUjhySW1nMzZvODI5dUpnaFNNNHhpM21IdEtfbGZqRGlxT29zUjY1V2c4Rm5rbXQ5Q2Z0TVgzWVp5c1dEektfNHF3dUhnakFVRF93VFVnMF9JbWJ4TEJGSVRtc3VzQ2I2ZFdB?oc=5"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHNTcWQ0cXZhdTF4RzQ1dnNOekZJYzJ0eUl0WHZ2NXdDZkNmalNMU1hDQ19FcmE4enpEd1MxWnFhY1l6Z2FtMUxhYUY4VDhnWTdn?oc=5"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVc4cW1QcFdjMF9sdFB3VnpDN0hPZ2xIR3JVdktJRWtFWmtIdi1vS0o5cW1zOVpwQ0xVQ1luMGcxR3lLR3dNVmN0WkwzcVdQMU9aSE05bmRPSkoxU0dIUVl5TS02WnpIUy1jREZwbDROaVRkWlBncTdVb2wzNUQ5aEJyc3daX2w4WWtCTnB4R3Y?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHpKVlpkTHM0ZXJPSlY2RzFpd0EzNnRHbWw0Y19leHJTazNYUjhySW1nMzZvODI5dUpnaFNNNHhpM21IdEtfbGZqRGlxT29zUjY1V2c4Rm5rbXQ5Q2Z0TVgzWVp5c1dEektfNHF3dUhnakFVRF93VFVnMF9JbWJ4TEJGSVRtc3VzQ2I2ZFdB?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1JmUVJSdFgyb3djU1NlNVBfRWJuX3hDbktkS21LTm9GZnZpaHFFRExwZGtVX3ZLbXEzbnhJcERzVEhpSHJ2X3l4aVdkSHFFMmI3Y0xBaWlDWWg4YXZuTEdMOW1qWUZ6M0ZvOGp4SnlLbkp3eWtvX1dHOGktaHJQWkhIWHREZUp1MzZIb1ln?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHNTcWQ0cXZhdTF4RzQ1dnNOekZJYzJ0eUl0WHZ2NXdDZkNmalNMU1hDQ19FcmE4enpEd1MxWnFhY1l6Z2FtMUxhYUY4VDhnWTdn?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVc4cW1QcFdjMF9sdFB3VnpDN0hPZ2xIR3JVdktJRWtFWmtIdi1vS0o5cW1zOVpwQ0xVQ1luMGcxR3lLR3dNVmN0WkwzcVdQMU9aSE05bmRPSkoxU0dIUVl5TS02WnpIUy1jREZwbDROaVRkWlBncTdVb2wzNUQ5aEJyc3daX2w4WWtCTnB4R3Y?oc=5",
+        "https://openai.com/index/faster-inference-with-etched"
+      ],
+      "eventTitles": [
+        "OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成 性能上限の97％に（ビジネス＋IT） - Yahoo!ニュース",
+        "OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成 性能上限の97％に (ビジネス＋IT) - Yahoo!ニュース",
+        "OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成 性能上限の97％に - ビジネス+IT",
+        "OpenAIのモデル、未知のEtched製ハードウェア上で推論を最適化 - Unite.AI",
+        "From better models to faster inference with Etched"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-20-2000004210",
+      "rank": 5,
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "originalTitle": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "points": [
+        "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-19T23:17:45.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/20/2000004210",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/20/2000004210"
+      ],
+      "eventTitles": [
+        "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-ai-weekly-4104f3de19e04ca2c150",
+      "rank": 6,
+      "title": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
+      "originalTitle": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
+      "summary": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s AI Weekly",
+      "points": [
+        "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s AI Weekly",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "AI Weekly",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-19T20:00:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZqSXBwTXNNNkJuTThiOXQyaFhfcUFhLUp3cmJkbmRQSC1obTNKbTdxTG9ReUNDRVJtNVRrQTZMcXN1YkxNcTlmTmhlSkNpcGdlQUpPSUlTSUo0ajFxWXNvTjZ0UXVyQ25qOEdRMkdEY1JEU0ZKd3NraVNQSlZkM3pkOENuQjd1enhkbUZpaw?oc=5",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmJLNi1lUUN4ZGVEQUdWQnluQWJGeXhZcGloY2lsU1VjUnpUcGpIU0NQWHNUY0U5SldoZ1NoVTdtb1hxSW1ZTWoybE5jVDhpZ0ZPeTVyd3pYb2Z3UmRueXBGOVR1RU9aX2xPSGtDUVpSbnVqbXA2OVc5RWlIREZRZXVCUFFhTFRqREE4VVlGQ2lUektvZ2ZKWEV6bFJFMkpX?oc=5"
+        },
+        {
+          "name": "explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5"
+        },
+        {
+          "name": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T0xrQnFBM3ptbzRGaVRKZlAxTjZWYjFmU0tVckRGUTBYckpIaERxX3B6VmE3U0NrTzJqdHRsTkRURUhaTFNCbXVmR0xBbEhyME5vUVlmVnJMZWc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZqSXBwTXNNNkJuTThiOXQyaFhfcUFhLUp3cmJkbmRQSC1obTNKbTdxTG9ReUNDRVJtNVRrQTZMcXN1YkxNcTlmTmhlSkNpcGdlQUpPSUlTSUo0ajFxWXNvTjZ0UXVyQ25qOEdRMkdEY1JEU0ZKd3NraVNQSlZkM3pkOENuQjd1enhkbUZpaw?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmJLNi1lUUN4ZGVEQUdWQnluQWJGeXhZcGloY2lsU1VjUnpUcGpIU0NQWHNUY0U5SldoZ1NoVTdtb1hxSW1ZTWoybE5jVDhpZ0ZPeTVyd3pYb2Z3UmRueXBGOVR1RU9aX2xPSGtDUVpSbnVqbXA2OVc5RWlIREZRZXVCUFFhTFRqREE4VVlGQ2lUektvZ2ZKWEV6bFJFMkpX?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T0xrQnFBM3ptbzRGaVRKZlAxTjZWYjFmU0tVckRGUTBYckpIaERxX3B6VmE3U0NrTzJqdHRsTkRURUhaTFNCbXVmR0xBbEhyME5vUVlmVnJMZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnp5Qy1mTjlWUGlWLU0tT2pXaVFLQUxoNERxem1rOFdMbWlvMmVlVHhWUGY1dVpGLW5rQkFZUXpfTGRabEoxWVdhUDdfOTNxeDVHelBjOTluTk1aZlNsa2hzTmVRT2FIOGF4SXF4X2t1cWcxdTlHb0pxZ051X1RXRmd3ZU1BYkJJS1c1azFxQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUtKTHFNVlZraENWWE1OTmhPMEcwZTVDcG1WbHE0NGdFcTVsUVNLYmtVYnd0a0pfTVhWbVFGcHF0SEJEYTk2UkZ2QnJreHlqZExEcGN3U3hrT19LN2EtUHVZT2haZGNGZkEtMG1NMG4zOURVbVEtdE45YTNiaGJWbUQybE5vWXEzSWF1dGpGYU5INlVoZFZLU0JMWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbE12OHdZem1jejFyR1FfQk1KY1NnUi1oVmZqNG1RR09ZbGFVZ0RiaHBLT2dEZFI2NWlvbFg4a185UW11MWk2M3I3aFBmUTVIN0Z4VUdQcjRoemtrS2F2c1BLTTBYMUdNQ0ozMkx6Y25OemtGT1dzUlkzdnVBRUV2SHN6Wi1BTC04dHE4bHZOT1ZzYXJHenk1bkRxY0NsQU9GeVZ0eg?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3VTTGE1VTRCTHdIZG5MU2VMSFRJanh6Z0JSMHB4Z1pZa2pSUDFCclJCUjZUc2xxS2dvUlRTS3BxOWFCYUI5ZW9sWG1LTGxwY2FsUkdkRHFCakd2N284SXBfS0gxcEs0SVR5MzJpRXR5d3JTYmVrWDhkVldOWVU0VzhraS1VcGNlZXhzRmR3?oc=5",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW1TNzJQQW1rby1lbG1HblhLUk95ZlRlWjFBR0h1dmNhNGVKWWZROWRzMGR1U0IzZ292Vl8zQVdjclRfNFYtUjVLZHdRNUtLZTdqTVBhNFBlZVI5X0xMdUZMX1R3WFpCazF2anBnVS1oTENkMXdwOVlyOHJ2eHJKd1N1ejJzcUxLNjJvdWdzRkEtRWFGQnNKNm8wNjRscTVWR1hlUndhZDN2RjhQWFluNE83Wi1DNVpPdkQ3a2Q0eHFWUEF3WmdXNEVlZi1pQnM?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNC1XLTFUYmJBQ083Qi1tN0d5RGVPQlRVVFdIMXlKeW5oUXg5YVVqem5kRGlqeVZ1dWZzY3RMZXRZODNpbksyUW52S2owSW5uWmVpMm5xX0wwU084RHJ5THZWQ0RIakVvMWk1bGhMY05paUdMRzlPX0lYVFF6NExuclFLdjFvak5LQlUwQmVELU9IdUFURWlXc2pDTGlpV1FQRG5reURR?oc=5"
+      ],
+      "eventTitles": [
+        "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
+        "AMD Blog: Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash Locally With 192GB Unified Memory at 32 Tokens/sec - AI Weekly",
+        "DeepSeek V4 Pro on 11 Retail-Class GPUs: 17.8 tok/s - explainx.ai",
+        "AMD Enables Local DeepSeek V4.1 Flash on Ryzen AI Max PRO 400 Series - www.tokenpost.com",
+        "Pluralis Runs DeepSeek V4 Pro Across Seven Countries - The Defiant",
+        "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs - AMD",
+        "ESPA Runs DeepSeek-V4-Pro 1.6T on a 24GB Laptop GPU Bit-Exact and 15x Faster Than oMLX - AI Weekly",
+        "ESPA runs 1.6T DeepSeek-V4-Pro on a 24GB laptop at 15x oMLX - AI Weekly",
+        "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - The Detroit News",
+        "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - Detroit Free Press",
+        "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - MetroWest Daily News",
+        "DeepSeek V4.1 Flash vs OpenAI & Anthropic with Open‑Weight AI Agents - Red Hot Cyber"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-prlog-adb9f1fd9e80694efac6",
+      "rank": 7,
+      "title": "Angel Girl Brianna Announces Official Opposition to Centralized AI Regulation and Blanket Bans - PRLog",
+      "originalTitle": "Angel Girl Brianna Announces Official Opposition to Centralized AI Regulation and Blanket Bans - PRLog",
+      "summary": "Angel Girl Brianna Announces Official Opposition to Centralized AI Regulation and Blanket Bans PRLog",
+      "points": [
+        "Angel Girl Brianna Announces Official Opposition to Centralized AI Regulation and Blanket Bans PRLog",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "PRLog",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-19T16:40:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWs3cXp6aE1vS0hoTU5hczhzdUU3YUp6WV9CREhGZXg4TzgtdUxxRC0xQWVteFNRM2Zrd2xfZ1NSbzRSR1RHWTRZbDJ3RFpvZlBYc082UHNRa1pkQkNjaVRobkx3TG5mX1hmVUo3bGxOWWxMUnNQOTFYYV93QTlHcklBcm5aU2RHZVpHOVJSMkhnaGJGQTliQTFHVWJ2eE1GbUZPMWhCRnBhblNRQ3duNGFGanJhSUlNTzQxdUZ5OXpxNlI5RGlLTlVR?oc=5",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWs3cXp6aE1vS0hoTU5hczhzdUU3YUp6WV9CREhGZXg4TzgtdUxxRC0xQWVteFNRM2Zrd2xfZ1NSbzRSR1RHWTRZbDJ3RFpvZlBYc082UHNRa1pkQkNjaVRobkx3TG5mX1hmVUo3bGxOWWxMUnNQOTFYYV93QTlHcklBcm5aU2RHZVpHOVJSMkhnaGJGQTliQTFHVWJ2eE1GbUZPMWhCRnBhblNRQ3duNGFGanJhSUlNTzQxdUZ5OXpxNlI5RGlLTlVR?oc=5"
+      ],
+      "eventTitles": [
+        "Angel Girl Brianna Announces Official Opposition to Centralized AI Regulation and Blanket Bans - PRLog"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-19-maciej-ceglowski-",
+      "rank": 8,
+      "title": "Quoting Maciej Cegłowski",
+      "originalTitle": "Quoting Maciej Cegłowski",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology",
+      "points": [
+        "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
+        "Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social scie",
+        "It was hard to argue across this code/text divide without sounding condescending or like a cult member."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "impactScore": 63,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/19/maciej-ceglowski"
+      ],
+      "eventTitles": [
+        "Quoting Maciej Cegłowski"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-44433",
+      "rank": 9,
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "originalTitle": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasonin",
+      "points": [
+        "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI.",
+        "He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally.",
+        "He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai"
+      ],
+      "eventTitles": [
+        "Google Deepmind safety researcher steps down, warns we could lose control of AI"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3201736",
+      "rank": 10,
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "points": [
+        "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+      ],
+      "eventTitles": [
+        "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+      ]
+    }
+  ]
+}
