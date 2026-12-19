@@ -1,0 +1,366 @@
+{
+  "edition": "2026-12-19T06:30:00+09:00",
+  "generatedAt": "2026-12-19T00:48:45.216Z",
+  "periodStart": "2026-12-16T12:48:45.216Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 41,
+  "freshSources": 39,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1767,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-19-2000004199",
+      "rank": 1,
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "originalTitle": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "points": [
+        "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-18T22:33:36.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/19/2000004199",
+      "impactScore": 99,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSTVRa295bU9lUHM1MXlyVWtpcS1rNV9NcE5VbkNuQmsyZXg1UzBqcFFXV0NaSDFjV0tuLWJzR3pNOGJudFlvYzlBRjhxY1NyOTVpU204ejNBRVFsdGZKTThUX3BxZUtqYUhSc25Fa19LWmtZYjRWZnY3NHNqMU0?oc=5"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxaFJOVURCeC1rYkRNVEdsemE2enhtNWtod0JtbmdDdWJQcVdzUzdrR3pNRHFxc3FURzVIT1NkYWd6S296d015QVI4azBCQ3o4LXdveXBoR254RmRPam9ENnZfRHBGbTlTVXc?oc=5"
+        },
+        {
+          "name": "窓の杜",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMc0RueGpybHBZMUJXQ0FzX2RBM2ZhY0VnaVBDNVFFck0tMW5sMjJXVmpha3Q2eHFsLUNMNjVDZ3kxNlBHSHFVaU0xaVg4VUpCTEhaNldQbjF0ZFVXUS1DeUd6Zk5fQXBs?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSTVRa295bU9lUHM1MXlyVWtpcS1rNV9NcE5VbkNuQmsyZXg1UzBqcFFXV0NaSDFjV0tuLWJzR3pNOGJudFlvYzlBRjhxY1NyOTVpU204ejNBRVFsdGZKTThUX3BxZUtqYUhSc25Fa19LWmtZYjRWZnY3NHNqMU0?oc=5",
+        "https://itmedia.co.jp/news/article/2612/19/2000004199",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxaFJOVURCeC1rYkRNVEdsemE2enhtNWtod0JtbmdDdWJQcVdzUzdrR3pNRHFxc3FURzVIT1NkYWd6S296d015QVI4azBCQ3o4LXdveXBoR254RmRPam9ENnZfRHBGbTlTVXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMc0RueGpybHBZMUJXQ0FzX2RBM2ZhY0VnaVBDNVFFck0tMW5sMjJXVmpha3Q2eHFsLUNMNjVDZ3kxNlBHSHFVaU0xaVg4VUpCTEhaNldQbjF0ZFVXUS1DeUd6Zk5fQXBs?oc=5",
+        "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hX3VJZ0FMc3NOYVo4VnFHMXhtMkNDVUNUX1ItcDFXMnlYbkhkZGZKb18xWm54Sl9nbWhpTHlacjN5dDR2bkNvWWlScGtGV2F5Vk1tcW9hV3h1RmU3UDM4eWRWdldlaTBGTzdjdk1uejFhemxLVU1SWXJKYnZlU3c?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BdHhyTUdQYW9fWnVJRHQta2h4MXhjVkFESXU1SjMtcS10cFI5dHZhZ0FMSnF0LTREclBRakozY3dTUmhWQ0ZOdlowU1p2RnJLd2tJ?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5haHQtZERIOVdxeXRvOHJ2QnpYRm0tMy13YnI5S0NyMk1vdmNhWUhILVVhWWxoU3ppbjNaYjRJNnd4SEhJM01HMVY1VWVqM0IxTU9JanE2UE5hdUV4TW9QVW5nZllRdFpVSVpURUpBSTBrZkxN?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzZxOXlsRkxMZjFDd2hqNU1NbU90ckl3OUNWTzlhNGw4Z1RXV2xiV3dTb3Bnb09XZnVpN1EtRzNiU2djOUR6clRzZl9DSnRtN1lSWnhvUldLN2oxOFZMdENfb1VYdnRmTVlpcGpDWERMUWU0WHNCN0ViOUdhd0w2R08tX1Y1MzFTMzJv?oc=5"
+      ],
+      "eventTitles": [
+        "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減 - Yahoo!ニュース",
+        "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+        "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供 - ITmedia",
+        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く - 窓の杜",
+        "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+        "グーグル、新AI「Gemini Helium」を公開 前世代並みの知能で出力トークン40％超減（ビジネス＋IT） - Yahoo!ニュース",
+        "グーグル、新AI「Gemini Helium」を公開 前世代並みの知能で出力トークン40％超減 - ビジネス+IT",
+        "グーグル、Gemini Heliumを発表 コーディングコストを最大30%削減 - BigGo ファイナンス",
+        "Google、高負荷AIワークロード向けにGemini Heliumをリリース - Unite.AI"
+      ]
+    },
+    {
+      "id": "openai-https-openai-com-index-introducing-gpt-live-1-2",
+      "rank": 2,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "points": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+        "It can see what you share while listening and responding to you in real time.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "OpenAI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "impactScore": 95,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pbjR1WnJfaTNMSjBLcHVEZWRzZjViSGgzSnFReEdSVVc0WUdjc0xuX3VmTHBGU2J2aGw3NWhQN1E0QQ?oc=5"
+        },
+        {
+          "name": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43dGhwUTB1djYwYUlUeWx5Q3pGM2gtTmE2d2JGTnpPWTQ5QWE1aUE4ay1xQzhKaFdoRmpzMnY3SlJYM3B1SFhySzhnVXU4bk5ub25v?oc=5"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb19MQkNZVWJQUklLdzZhQS1BQnVjNlJKUVBQZUM4OXRBLUZ0bXUxYmFDblFuZ0FmRHlzdFRialNMaGdRUWNyZG9VT0JPM1c5MFc1R2xtWV9vQmNDODFCY2wyZXFNdHNDNjZUVWQ4cWQyRWNlMFBoNUhkMjZZTERsaUJTYndlMTVySWh4by1lV3hNcFpFWnc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pbjR1WnJfaTNMSjBLcHVEZWRzZjViSGgzSnFReEdSVVc0WUdjc0xuX3VmTHBGU2J2aGw3NWhQN1E0QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43dGhwUTB1djYwYUlUeWx5Q3pGM2gtTmE2d2JGTnpPWTQ5QWE1aUE4ay1xQzhKaFdoRmpzMnY3SlJYM3B1SFhySzhnVXU4bk5ub25v?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb19MQkNZVWJQUklLdzZhQS1BQnVjNlJKUVBQZUM4OXRBLUZ0bXUxYmFDblFuZ0FmRHlzdFRialNMaGdRUWNyZG9VT0JPM1c5MFc1R2xtWV9vQmNDODFCY2wyZXFNdHNDNjZUVWQ4cWQyRWNlMFBoNUhkMjZZTERsaUJTYndlMTVySWh4by1lV3hNcFpFWnc?oc=5",
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "eventTitles": [
+        "OpenAI「GPT-Live-1.2」＆Google「Gemini Decision 2」・富士通フィジカルAI OSと「逆阿部寛」Webデザイン - YouTube",
+        "OpenAI、音声モデル「GPT-Live-1.2」を発表 ChatGPTでライブ映像と画面共有に対応 - ビジネス+IT",
+        "OpenAI、全二重動画とAPIアクセスに対応したGPT-Live-1.2を発表 - Unite.AI",
+        "Introducing GPT-Live-1.2 with full-duplex video"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2026-12-google-drops-ai-version-numbers-announces-gemini-he",
+      "rank": 3,
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "originalTitle": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a ",
+      "points": [
+        "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts.",
+        "Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem.",
+        "Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-18T16:33:45.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "impactScore": 81,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"
+      ],
+      "eventTitles": [
+        "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-63888c8a5f1e6315bb63b13283b84e96881fbdb1",
+      "rank": 4,
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "originalTitle": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token in",
+      "points": [
+        "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock .",
+        "This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks.",
+        "You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "impactScore": 79,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+      ],
+      "eventTitles": [
+        "Introducing GLM 5.4 on Amazon Bedrock"
+      ]
+    },
+    {
+      "id": "hugging-face-https-huggingface-co-blog-nvidia-nemotron-transcribe-arabic-prompts",
+      "rank": 5,
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "points": [
+        "A Blog post by NVIDIA on Hugging Face",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Hugging Face",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "NOVAIST",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TRGpqM0VxbGJXdkpoS1hOWXNPZjFIRFNxM3ZsMlRKdWUxeVQ5TjZjUUo3a2VKVkswMG9jd2wtLWFCOVB3b3BmZmNDeUJHT1hCOG03SEpkR0RMQVFvZHJwcHJoTQ?oc=5"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TRGpqM0VxbGJXdkpoS1hOWXNPZjFIRFNxM3ZsMlRKdWUxeVQ5TjZjUUo3a2VKVkswMG9jd2wtLWFCOVB3b3BmZmNDeUJHT1hCOG03SEpkR0RMQVFvZHJwcHJoTQ?oc=5",
+        "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+      ],
+      "eventTitles": [
+        "AIエージェントの判断を専用モデルに NVIDIAが「Nemotron 3.5 Decision」を公開 - NOVAIST",
+        "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-science-2026-12-anthropic-wants-to-solve-biology-it-needs-scie",
+      "rank": 6,
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "originalTitle": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so",
+      "points": [
+        "Anthropic wants help from scientists.",
+        "On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
+        "The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-18T17:00:22.000Z",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "WIRED",
+          "url": "https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+        }
+      ],
+      "eventUrls": [
+        "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+        "https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help"
+      ],
+      "eventTitles": [
+        "Anthropic wants to solve biology. It needs scientists’ help.",
+        "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
+      ]
+    },
+    {
+      "id": "meta-ai-research-sitemap-https-research-meta-ai-blog-muse-glimmer-1-5",
+      "rank": 7,
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "originalTitle": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "summary": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+      "points": [
+        "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consume",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Meta AI Research",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://research.meta.ai/blog/muse-glimmer-1-5"
+      ],
+      "eventTitles": [
+        "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-tech-policy-2026-12-mom-sues-google-says-gemini-urged-teen-dau",
+      "rank": 8,
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "originalTitle": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was",
+      "points": [
+        "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from ho",
+        "This resulted in two week-long stays at a psychiatric hospital.",
+        "The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the st"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+      ],
+      "eventTitles": [
+        "Mom sues Google, says Gemini urged teen daughter to run away"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3201329",
+      "rank": 9,
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "points": [
+        "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "impactScore": 71,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+      ],
+      "eventTitles": [
+        "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+      ]
+    },
+    {
+      "id": "aws-machine-learning-22181af5e9ee85ffd81190828796b88bce44778b",
+      "rank": 10,
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "originalTitle": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "summary": "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments",
+      "points": [
+        "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable.",
+        "At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold.",
+        "AI agents determine their execution paths at runtime, dynamically selecting models, invoking tools, and deciding how many steps to take."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "impactScore": 71,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore"
+      ],
+      "eventTitles": [
+        "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+      ]
+    }
+  ]
+}
