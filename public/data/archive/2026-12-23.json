@@ -1,0 +1,390 @@
+{
+  "edition": "2026-12-23T06:30:00+09:00",
+  "generatedAt": "2026-12-23T01:34:16.982Z",
+  "periodStart": "2026-12-20T13:34:16.982Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 42,
+  "freshSources": 40,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 2961,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "anthropic-sitemap-https-anthropic-com-research-oss-scanner-dec-2026",
+      "rank": 1,
+      "title": "OSS Scanner: Early results and updates",
+      "originalTitle": "OSS Scanner: Early results and updates",
+      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and depe",
+      "points": [
+        "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches.",
+        "We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Anthropic",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "url": "https://anthropic.com/research/oss-scanner-dec-2026",
+      "impactScore": 92,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Alignment Forum",
+          "url": "https://alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXhXT3pZQ3VwS2Z4RWlkd2g5dVlPY0NpRVBucWN6MVF6SEtpNnJtejhoUW5nRmxPYWticTYxdVo0eHJDQjZFcWJsd1VBQXN1di1uLThPWW4yY3JnUGRpb1hMcjUzRWVienZZejM4Uk1WTl9JRFpOWktxek9ielJ3SVVWR3hpU0FLSGVKdjRHNHlJdw?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+        "https://anthropic.com/research/oss-scanner-dec-2026",
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXhXT3pZQ3VwS2Z4RWlkd2g5dVlPY0NpRVBucWN6MVF6SEtpNnJtejhoUW5nRmxPYWticTYxdVo0eHJDQjZFcWJsd1VBQXN1di1uLThPWW4yY3JnUGRpb1hMcjUzRWVienZZejM4Uk1WTl9JRFpOWktxek9ielJ3SVVWR3hpU0FLSGVKdjRHNHlJdw?oc=5"
+      ],
+      "eventTitles": [
+        "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+        "OSS Scanner: Early results and updates",
+        "Anthropic、OSS Scannerのパッチ適用状況と自動化の限界を報告 - Unite.AI"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-23-2000004317",
+      "rank": 2,
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "originalTitle": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+      "points": [
+        "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-22T22:01:37.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/23/2000004317",
+      "impactScore": 90,
+      "impactLabel": "特大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "ｄメニューニュース",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHBCc3IxdDlySkRsU3ZmSU9Ba3M3QVRqaklpSlpEZFJ6MXVReVZZR2JPM1RGVi1RRk4xNmhrclhLLUhMdDduZFBSX2ZFS1pnc0FXNVNaeTNKSmZrSUxsb0dqOWVOSC1LaWQ5WVJBOGZSLUZlLXpGVnNia1pBS2E4SGM4UEUzT2lJVUduemJMWUJNZlVRTzZzY0Y4dGoyczjSAZsBQVVfeXFMTWlCM1V3U0FQVmJUMDZNQWFoNzljS3pCUHVQVUsxWFd6ZWZmOFB4UzlaY3VORzVNTU05TEpyd3QzSHRjY1FZak1GLWYycU0wV2tVcDNWS0gtRy05N1hkTGYwcnZKeFNLaUx6TnFSUTROSENXWUM0N2xnMzBlYlBCRXdOQ1JJaVBJUkpJNTdpRjhDSTYwbndFRFVxMXM?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QUnZSOFVUb1JEOUV6LXFfZUZHcnZxZ0dfQjlZdl9aVHZMTzRENUhhWlBqZkEwR0lnUFd5NXYzSFJ6NlRHMUNza1lEZTFXb3M3NU9wbjlTd2JMRENoYU5aZU1mczZBWk5TVFdCYkpkaUE1MFVTTXdrMkxaVnNselk?oc=5"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GRnY2SnhjbDg2ZUs4VW5PeE11alVRcThRUXdCMEdhUzk2YWVfdnBvVzBQOXJDcmk0YUt0aGZucHBTYmx2eGJ5SlA2OE0wMl9haXVxWmlUUEVNZTJnOFVkeGNkVTlYcGJHaXVyNWowQk1RM2J2UURuUGdCaU8tQQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHBCc3IxdDlySkRsU3ZmSU9Ba3M3QVRqaklpSlpEZFJ6MXVReVZZR2JPM1RGVi1RRk4xNmhrclhLLUhMdDduZFBSX2ZFS1pnc0FXNVNaeTNKSmZrSUxsb0dqOWVOSC1LaWQ5WVJBOGZSLUZlLXpGVnNia1pBS2E4SGM4UEUzT2lJVUduemJMWUJNZlVRTzZzY0Y4dGoyczjSAZsBQVVfeXFMTWlCM1V3U0FQVmJUMDZNQWFoNzljS3pCUHVQVUsxWFd6ZWZmOFB4UzlaY3VORzVNTU05TEpyd3QzSHRjY1FZak1GLWYycU0wV2tVcDNWS0gtRy05N1hkTGYwcnZKeFNLaUx6TnFSUTROSENXWUM0N2xnMzBlYlBCRXdOQ1JJaVBJUkpJNTdpRjhDSTYwbndFRFVxMXM?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QUnZSOFVUb1JEOUV6LXFfZUZHcnZxZ0dfQjlZdl9aVHZMTzRENUhhWlBqZkEwR0lnUFd5NXYzSFJ6NlRHMUNza1lEZTFXb3M3NU9wbjlTd2JMRENoYU5aZU1mczZBWk5TVFdCYkpkaUE1MFVTTXdrMkxaVnNselk?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GRnY2SnhjbDg2ZUs4VW5PeE11alVRcThRUXdCMEdhUzk2YWVfdnBvVzBQOXJDcmk0YUt0aGZucHBTYmx2eGJ5SlA2OE0wMl9haXVxWmlUUEVNZTJnOFVkeGNkVTlYcGJHaXVyNWowQk1RM2J2UURuUGdCaU8tQQ?oc=5",
+        "https://itmedia.co.jp/news/article/2612/23/2000004317"
+      ],
+      "eventTitles": [
+        "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず - ｄメニューニュース",
+        "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず（ITmedia NEWS） - Yahoo!ニュース",
+        "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず（画像）（2/3枚目） - ITmedia",
+        "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-23-2000004319",
+      "rank": 3,
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "originalTitle": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+      "points": [
+        "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-22T23:39:45.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/23/2000004319",
+      "impactScore": 79,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIaWZuN0tVQWNkaFZXeGJwUWU4MWlyWU1NUXp3ZDdONTNyU2ZNOGhURGEyZlJ2MC1qR0RBbU81SlZ5eXFreUNFLTFFaDhZNTVEc0lSYUlxS0pLT2V3RlM1MnVrSEF3NGR3Unozdzd6S3ZIU0ppWjVTZ2lmb0xhdw?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIaWZuN0tVQWNkaFZXeGJwUWU4MWlyWU1NUXp3ZDdONTNyU2ZNOGhURGEyZlJ2MC1qR0RBbU81SlZ5eXFreUNFLTFFaDhZNTVEc0lSYUlxS0pLT2V3RlM1MnVrSEF3NGR3Unozdzd6S3ZIU0ppWjVTZ2lmb0xhdw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNG5TWDRTblV2SHFNQTRDQ1hWZTNQY0hhTGpwNFI5TGlBZEZ0aHhZd3RPcnpaN1hPblJGbEhSSFlBbzd0WmpoYi12YjRiX3FTalpYMGFVRkg1eVlQYURWakotS2RrU0VzaFI0OFdoVlpQbFlRUFBfNi01b3FIUQ?oc=5",
+        "https://itmedia.co.jp/news/article/2612/23/2000004319",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE11NnpyeHBzcTJWcXQ4ZXBlZ0F3OWdRaTlXa0IzWDhTZXFOWUUxOEFUR3VnN1BRa05tOXBhOF9WR0p4bzY4M0tyWnFfUWVZSm9sRjVpcVoydjQzQTYwaVVySTFXdFhDbURsMUE?oc=5"
+      ],
+      "eventTitles": [
+        "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開（画像）（2/2枚目） - ITmedia",
+        "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開（画像）（1/2枚目） - ITmedia",
+        "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+        "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 - ITmedia"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-0fdb8132872036cdb35b241e4701db22affd4135",
+      "rank": 4,
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "originalTitle": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "summary": "Text-to-SQL has a production gap. There is no shortage of blog posts explaining what a good natural-language-to-SQL system should do, validate queries before execution, recover from errors, cache repeated questions. But try to find a deployable reference imple",
+      "points": [
+        "Text-to-SQL has a production gap.",
+        "There is no shortage of blog posts explaining what a good natural-language-to-SQL system should do, validate queries before execution, recover from errors, cache repeated",
+        "But try to find a deployable reference implementation that actually does all of it, end to end, with infrastructure-as-code and a working repository."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey"
+        },
+        {
+          "name": "The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZF9PYVV2NXN1aUtoUU13WUU0eVotNmJfa0hpYjdXalRIWmhMbGJkdjNtZHRJNjZ3blBxTEJlaTU4ejBxU1ZoR2NZWk5sd1llNmtOa1p6YTI5UGVKb05WR1lZbG1IU0ZEdHVMWE55cWhwc2FXSWgtdjVCZklUR3JDQ0FFUEhhQUozUHZsYVBnbkpkbmJUOUctZVc1Snk0Uk5NMFRoZFNNYUVyYVNqZ01QNHI1dnVvM1BoeThtUm9HcVhjazF0NXI4SVJSZ3hwSEQzdmxRa0ttbWVKUHdnZkdpejJScVdfby1STFUxempSeHBuWXFNOUt2ZUZEdWN4TDdUeG1TOERVVGVNSFJuMms3ZnFn?oc=5"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOY0htM3lzaEtxbTZGZk03SEo0VjJZeEluNXZyUmVLYXU4eDg1RlZMZ3pveVpNaFFmRXlBTjh3UW93NExRRXRFbTBIQ2FIRDlEaFdvaWNQX3pMOUx5ckhEMjVOZ3R2cnRhcXJ4TmcyUjJpU3BWYU4yQmc1V1hma2JNUjZYWTRRNGJwQ3paZzZPbnVDd2JEaHIyR2pRVmtHd2M1SVphYUFTVlRjOUM1bVkwUk1hV24xckJXRjZBdjVzdmwtblBiZ2pNdHJMOTdCRkVqaUIwT0hld01jMVVHbWF5Rm5fNTlfTXN0U21TVEI4aWcyVmgteHEzUFFaUFlsQmhHVWh1bGVBSmR4dmQyLTE2bjdPRldBUVZ1cS1xYVFSMWtLWFRxY24xUkRlWQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+        "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZF9PYVV2NXN1aUtoUU13WUU0eVotNmJfa0hpYjdXalRIWmhMbGJkdjNtZHRJNjZ3blBxTEJlaTU4ejBxU1ZoR2NZWk5sd1llNmtOa1p6YTI5UGVKb05WR1lZbG1IU0ZEdHVMWE55cWhwc2FXSWgtdjVCZklUR3JDQ0FFUEhhQUozUHZsYVBnbkpkbmJUOUctZVc1Snk0Uk5NMFRoZFNNYUVyYVNqZ01QNHI1dnVvM1BoeThtUm9HcVhjazF0NXI4SVJSZ3hwSEQzdmxRa0ttbWVKUHdnZkdpejJScVdfby1STFUxempSeHBuWXFNOUt2ZUZEdWN4TDdUeG1TOERVVGVNSFJuMms3ZnFn?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOY0htM3lzaEtxbTZGZk03SEo0VjJZeEluNXZyUmVLYXU4eDg1RlZMZ3pveVpNaFFmRXlBTjh3UW93NExRRXRFbTBIQ2FIRDlEaFdvaWNQX3pMOUx5ckhEMjVOZ3R2cnRhcXJ4TmcyUjJpU3BWYU4yQmc1V1hma2JNUjZYWTRRNGJwQ3paZzZPbnVDd2JEaHIyR2pRVmtHd2M1SVphYUFTVlRjOUM1bVkwUk1hV24xckJXRjZBdjVzdmwtblBiZ2pNdHJMOTdCRkVqaUIwT0hld01jMVVHbWF5Rm5fNTlfTXN0U21TVEI4aWcyVmgteHEzUFFaUFlsQmhHVWh1bGVBSmR4dmQyLTE2bjdPRldBUVZ1cS1xYVFSMWtLWFRxY24xUkRlWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PRjdVcWlnTHZ0Zm1ZSkpabGpMR3ZYWXBOeHFfdkh6Z05GM3JKbnV6Y1NuT2NVSS04MFp3dmgwSzVoQ2xId3FFM3VvY2xlMW1IU1RTVmJWV09yTjV6ZTBCZ0s0MEw?oc=5"
+      ],
+      "eventTitles": [
+        "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+        "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+        "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026 - The Malaysian Reserve",
+        "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026 - PR Newswire",
+        "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026 - PR Newswire APAC - PR Newswire Asia"
+      ]
+    },
+    {
+      "id": "cloudflare-ai-01MAFQBDWXXVWJMYWVG0KB51M4",
+      "rank": 5,
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "originalTitle": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single re",
+      "points": [
+        "Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack?",
+        "A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before ",
+        "Cloudflare Managed Rules answer that question for every request that is processed by our WAF."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Cloudflare AI",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-22T20:50:57.000Z",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.cloudflare.com/autonomous-waf"
+      ],
+      "eventTitles": [
+        "Introducing Autonomous WAF: The attack is in the pattern"
+      ]
+    },
+    {
+      "id": "google-news-asia-models--yicai-global-3258d546206680c8f044",
+      "rank": 6,
+      "title": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says - 一财全球Yicai Global",
+      "originalTitle": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says - 一财全球Yicai Global",
+      "summary": "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says 一财全球Yicai Global",
+      "points": [
+        "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says 一财全球Yicai Global",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "一财全球Yicai Global",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-22T11:10:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVpZYV83TVdfTzBLRXhpOUJIUDdtQkpOU2pHbFo3MzUwYm1yUmkyRlZFc0V2OGs3emNRaVBfYkRDd3p4clkwaW5fVWxkdzRFNGo1UGh5V3Zlanp2d0J5UVp5WTUzSE42aFZmdzBWTlpVZWRBWVltWnFESFJ4ZXNfVHJRR0lDRGtPaXh6M2cxWDlrdnN3NXc?oc=5"
+        },
+        {
+          "name": "explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGVXNkc5b3lxVEVhOWFNbXZEWVVhTFJ1czdzd0o5cFF4dkhoMkQ2UkR6SmlfOW5uVklUQlR1ZnNJR1pvOW03T211a3F0R0Ezemd4LXVUYWVJS0VONWRFUjJGUUdLaS1FQ2RwOUNxTXJCbURoTlpqVEhicTJscmNQaXpiRzNlQW04ZV8tQWxlZGRkYU9OSjVNU214c1JvU1F1eUdzYmtrNA?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc0N0N2NzR041UnA3dWtOSVlYZXFQRGFDS2VsVTJCWWp2ZDBnQW9RdzlTdk5vYnpSMXFOWUpibHhsMHdOc0wyNDR1X1pmYk9PU2JYR3l2NFVnWFVhazhIVHpwTU13dDdnQzA0Ql9EaEw5YVd0M3VSc1I4OGJpSTY5a21qTVlXNklzXzBuRFhoa3FoeExNOEpzS2t3VDNLN3l4LXduUjlHVjJPdw?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sY3dhbHF2TFhEUFpQamczREtUcG1xTmh3M1ZHM0lQZENqMDJFTFhBSXdFQ1BiRzI2RGxWdm1hWFhRemVuclk1bXV3RTd4bFBWVmlWTUJibVFSdG94OHZvbVhtRElFUXlCVzA0MkRqcE5kUS0tX3c?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVpZYV83TVdfTzBLRXhpOUJIUDdtQkpOU2pHbFo3MzUwYm1yUmkyRlZFc0V2OGs3emNRaVBfYkRDd3p4clkwaW5fVWxkdzRFNGo1UGh5V3Zlanp2d0J5UVp5WTUzSE42aFZmdzBWTlpVZWRBWVltWnFESFJ4ZXNfVHJRR0lDRGtPaXh6M2cxWDlrdnN3NXc?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGVXNkc5b3lxVEVhOWFNbXZEWVVhTFJ1czdzd0o5cFF4dkhoMkQ2UkR6SmlfOW5uVklUQlR1ZnNJR1pvOW03T211a3F0R0Ezemd4LXVUYWVJS0VONWRFUjJGUUdLaS1FQ2RwOUNxTXJCbURoTlpqVEhicTJscmNQaXpiRzNlQW04ZV8tQWxlZGRkYU9OSjVNU214c1JvU1F1eUdzYmtrNA?oc=5",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzRSMDJtbFpiTnAySHN3U0x6MjZtM01XLVNpVjlFY2c4WElSTXdEemtaOWR3alRYVlp4bU1KbTROeFRuODVXald5Snp2bF84LWpkdmlqVHp3MnZ4UXZHLUJSbjJrWDcwOWZyS0g0Rk0yRXNZSUI4aXFFRjVrR1BaQnJQVzROMGtlZ2NMVTVTODhwS2QxMENybFVNRUtiVHlDUHBR?oc=5"
+      ],
+      "eventTitles": [
+        "China’s DeepSeek May Start Charging Users for AI Chat Services, Report Says - 一财全球Yicai Global",
+        "DeepSeek to Charge Ordinary Users for the First Time: Pay-as-You-Go Model Debuts, Users Can Switch After Free Quota Runs Out - BigGo Finance",
+        "DeepSeek Could Start Charging Users Ahead of a $250 Billion IPO - Coinpaper",
+        "DeepSeek Plans Pay-As-You-Go Billing for Web and App Users: What Is Reported vs Confirmed - explainx.ai",
+        "DeepSeek reportedly plans pay-as-you-go billing for web and mobile chatbot users - MLQ.ai"
+      ]
+    },
+    {
+      "id": "google-deepmind-https-deepmind-google-blog-bringing-real-time-security-oversight-to-ai-agents-",
+      "rank": 7,
+      "title": "Bringing real-time security oversight to AI agents",
+      "originalTitle": "Bringing real-time security oversight to AI agents",
+      "summary": "Securing the future of AI agents June 2026 Responsibility & Safety Learn more",
+      "points": [
+        "Securing the future of AI agents June 2026 Responsibility & Safety Learn more",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Google DeepMind",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "impactScore": 75,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+      ],
+      "eventTitles": [
+        "Bringing real-time security oversight to AI agents"
+      ]
+    },
+    {
+      "id": "mistral-https-mistral-ai-news-mistral-discovery-",
+      "rank": 8,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "points": [
+        "Mistral Discovery is our new research team for science.",
+        "Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Mistral AI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-22T12:00:42.000Z",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "impactScore": 74,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0RmUTdBREtMTEljV3pVYXgzbTFfM0xGMkNtN3FkQWJBU09sRkZlOXBHQUN1eG9WY0ZlXzFGcWRLb0dheFpveE9mNzFUalEzZmVTYjBJZDlXVm5VRHVsQ2FLUS16RjR0djZoVVhnVWwxUjdkZlVYci1TeDFhZmhqTjBxMm5JSlk0a1lITUJmcmJRZw?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0RmUTdBREtMTEljV3pVYXgzbTFfM0xGMkNtN3FkQWJBU09sRkZlOXBHQUN1eG9WY0ZlXzFGcWRLb0dheFpveE9mNzFUalEzZmVTYjBJZDlXVm5VRHVsQ2FLUS16RjR0djZoVVhnVWwxUjdkZlVYci1TeDFhZmhqTjBxMm5JSlk0a1lITUJmcmJRZw?oc=5",
+        "https://mistral.ai/news/mistral-discovery"
+      ],
+      "eventTitles": [
+        "Mistral AI、科学向けオープンAIの構築を目指すDiscoveryチームを発足 - Unite.AI",
+        "Mistral Discovery: Frontier AI in the hands of scientists"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-44637",
+      "rank": 9,
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "originalTitle": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos ",
+      "points": [
+        "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source co",
+        "It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2.",
+        "For now, only select companies have access through OpenAI's expanded Daybreak security program."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-22T19:11:10.000Z",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help"
+      ],
+      "eventTitles": [
+        "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+      ]
+    },
+    {
+      "id": "cloudflare-ai-01MAFBE9Y3Q6P5T5T6T1D3RJBV",
+      "rank": 10,
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "originalTitle": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged. By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using the",
+      "points": [
+        "In the month since we published our blog post on ARTEX , AI-enabled cyber attacks have surged.",
+        "By early December, we observed that multiple threat actors were using agentic offensive frameworks (AOFs) to accelerate their campaigns, with nation-states using them to ",
+        "Our REACT Incident Response Unit has seen a 3,000% increase in incident response calls since December 1."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "Cloudflare AI",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "impactScore": 71,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+      ],
+      "eventTitles": [
+        "Lessons from the front lines: Defending against AI-powered cyber attacks"
+      ]
+    }
+  ]
+}
