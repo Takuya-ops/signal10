@@ -1,0 +1,415 @@
+{
+  "edition": "2026-12-24T06:30:00+09:00",
+  "generatedAt": "2026-12-24T01:40:30.652Z",
+  "periodStart": "2026-12-21T13:40:30.652Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 37,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 2421,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "aws-machine-learning-d2b1ee129f23d5b8f96626300f1e9ac290adc6ec",
+      "rank": 1,
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "originalTitle": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "summary": "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents. The hard part is getting that provider in front of every agent. Each provider has its own API,",
+      "points": [
+        "If your security team already uses a provider to catch prompt injection, sensitive data, and harmful content, you might want to apply those checks to your AI agents.",
+        "The hard part is getting that provider in front of every agent.",
+        "Each provider has its own API, credentials, result format, and retry behavior."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "impactScore": 79,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore"
+      ],
+      "eventTitles": [
+        "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-mlq-ai-3468867d6aa22a41fc9f",
+      "rank": 2,
+      "title": "Alibaba public code masks banned Nvidia B300 chips as 'L20D,' researcher finds - MLQ.ai",
+      "originalTitle": "Alibaba public code masks banned Nvidia B300 chips as 'L20D,' researcher finds - MLQ.ai",
+      "summary": "Alibaba public code masks banned Nvidia B300 chips as 'L20D,' researcher finds MLQ.ai",
+      "points": [
+        "Alibaba public code masks banned Nvidia B300 chips as 'L20D,' researcher finds MLQ.ai",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "MLQ.ai",
+      "sourceType": "media",
+      "category": "研究",
+      "publishedAt": "2026-12-23T16:22:55.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1dmU2JQSTFmREV4d0hfeS1Rd0JadXp0eVB0RDBYRmJwVUlCaDd4ZGlRREVQaHJDSU82UmYxX05IM01OZW9WeFZoU3U3cEhLWU53UGhKdjdsTnZTUTdWekpaMW11ZjNuRUtLNnRWT21paEVkQjE1RXYyOERpS1Y3WmpVRjlMWkN1T3JsbWlEOUh3RVc5YzJrREVmM0c?oc=5",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFBXdGR4TWFvbVNscEZ2T0xPeXBwNTVscjU3MzVCV0lTTlp3cjhFWEJjNGFidkFkLVl2Q0RLVWFJYWVTTGlDdFpoaE9GSnNvYVlJbDBPRW0wY3hfSnlWNFZfMXRHUmJZcDNRaHlMdVlQLXZ3SHJBUElIVkMxQ3ZxMVExem1jUUtB?oc=5"
+        },
+        {
+          "name": "www.techtimes.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFBJVzVHR21WamZRcEhsOGZUeU5YeTNwekp4UTg2aUhHcW5mMFpQZWFSdXhwOGd1QlhmbHp0Qkg4ekxwOW92MFYySVJQYU1KV1ZPT3JQamNaS2dMXzNHV09sMWVjaXcwUDJELXRQbi1DYXlwMTBSY3M3MUlHZ1YwWnZ6Z0pYdjVVTjMyU2EtZw?oc=5"
+        },
+        {
+          "name": "Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkNURmMxQnoyODl2SmVzdFppUXhPZ1NicFphYnoxS0ZHWXN6Rng2QnU1Z3hIeG9EUEp3dEtwR18zTjF2OEtGbnp5ZWhnT2VGXzZQckt6Y2V1eUljVUFvMXFfOHZndUVEVmRZc2Z4VkdXenlpWWd2UzVpRVQySXlzOThKSl9DNlhMdHRJRzVLeFN1b1VYM1BZNEFqWGdxdG9i?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1dmU2JQSTFmREV4d0hfeS1Rd0JadXp0eVB0RDBYRmJwVUlCaDd4ZGlRREVQaHJDSU82UmYxX05IM01OZW9WeFZoU3U3cEhLWU53UGhKdjdsTnZTUTdWekpaMW11ZjNuRUtLNnRWT21paEVkQjE1RXYyOERpS1Y3WmpVRjlMWkN1T3JsbWlEOUh3RVc5YzJrREVmM0c?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFBXdGR4TWFvbVNscEZ2T0xPeXBwNTVscjU3MzVCV0lTTlp3cjhFWEJjNGFidkFkLVl2Q0RLVWFJYWVTTGlDdFpoaE9GSnNvYVlJbDBPRW0wY3hfSnlWNFZfMXRHUmJZcDNRaHlMdVlQLXZ3SHJBUElIVkMxQ3ZxMVExem1jUUtB?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVEyVFNfYmxPVzItMDNhbktiM0hfRFJ6dm5peEpwd0REamIyWjBwbTVJdU1QLWVldTdYeDZYRFJhQzhTWTUxMFl2cENYRDNhd2x5eUw0SkhMZEN5OHJpbXQzUDVGNWtDTkEwdVI4MkFqb2xicnEyUkhxS3ZPVWdobzJCc3hvd3Z3bmNXU29zNjFQYzA3YmdOcUhGUDU0ZGRmNXpORTd3?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFBJVzVHR21WamZRcEhsOGZUeU5YeTNwekp4UTg2aUhHcW5mMFpQZWFSdXhwOGd1QlhmbHp0Qkg4ekxwOW92MFYySVJQYU1KV1ZPT3JQamNaS2dMXzNHV09sMWVjaXcwUDJELXRQbi1DYXlwMTBSY3M3MUlHZ1YwWnZ6Z0pYdjVVTjMyU2EtZw?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkNURmMxQnoyODl2SmVzdFppUXhPZ1NicFphYnoxS0ZHWXN6Rng2QnU1Z3hIeG9EUEp3dEtwR18zTjF2OEtGbnp5ZWhnT2VGXzZQckt6Y2V1eUljVUFvMXFfOHZndUVEVmRZc2Z4VkdXenlpWWd2UzVpRVQySXlzOThKSl9DNlhMdHRJRzVLeFN1b1VYM1BZNEFqWGdxdG9i?oc=5"
+      ],
+      "eventTitles": [
+        "Alibaba public code masks banned Nvidia B300 chips as 'L20D,' researcher finds - MLQ.ai",
+        "Alibaba Code Masks Nvidia B300 as 'L20D,' Researcher Says - AI Weekly",
+        "WSJ Profiles Researcher Who Spotted Banned Nvidia B300 Chips Labeled 'L20D' in Alibaba Code - AI Weekly",
+        "26-Year-Old Founder Uses 10,000 AI Agents to Uncover Banned Nvidia B300 Chips at Alibaba - www.techtimes.co.uk",
+        "AI Safety Experiment Uncovers Use of Restricted Nvidia Chips in China - Equitypandit"
+      ]
+    },
+    {
+      "id": "mit-tech-review-ai-https-www-technologyreview-com-p-1154786",
+      "rank": 3,
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in ",
+      "points": [
+        "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+        "The investigator on the phone walked Ramírez through the results of the autopsy.",
+        "Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "MIT Technology Review",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "url": "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out"
+      ],
+      "eventTitles": [
+        "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203388",
+      "rank": 4,
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "originalTitle": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "points": [
+        "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+      ],
+      "eventTitles": [
+        "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-tech-policy-2026-12-chip-crunch-expected-to-worsen-in-2027-as-",
+      "rank": 5,
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "originalTitle": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported . If that happened, ",
+      "points": [
+        "After the US passed sweeping export controls to crack down on Chinese chip smuggling , China may retaliate with an outright export ban that cuts the US off from its rare ",
+        "If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls",
+        "Two people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are im"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-23T17:22:03.000Z",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+      ],
+      "eventTitles": [
+        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-news-international-2c588279957203266d4c",
+      "rank": 6,
+      "title": "AI copyright battles set to intensify in 2027 as key court rulings loom - The News International",
+      "originalTitle": "AI copyright battles set to intensify in 2027 as key court rulings loom - The News International",
+      "summary": "AI copyright battles set to intensify in 2027 as key court rulings loom The News International",
+      "points": [
+        "AI copyright battles set to intensify in 2027 as key court rulings loom The News International",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The News International",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-23T11:52:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGtuR0ttbkoyU1BMRUZUakQ5YnFtLU9mMkJGMnY3SU9UcDBwUTBjQTdZQUJvMjctRWx4SVFKSUZIUkVtSGhmR3NGS3k2djdReTdJX2V3eFFjSmRNemhQZHF5S2duMHlfZS1pY0NBYjZ6R2VQTmV4blU2NE5jWEtyVkhHZ2dzWGdRUmp2dFNHODF5Rkc0NDI1LXc2aHExZWFJWjh0LW5jZzZOa2Q3eWR4RTgtQdIBrwFBVV95cUxOc25QeUdxeXdxNUx0MmlESG9SSE1LTU41bUZTcWpZMnVkZGM3OXlhVm1YdlFyWThHdklHNmYwTkdWbVE2a0hHREtzb3doOW9aWVV2ZnFteGI5Y09HZHBVQXJVU09kYlVYNm93eXlRX2NJZU5QT29zSnZsVkQzeDZRZFQ3WkZvY1g2em10V3YtNWdDaUIxZ2k2NzZ2Wm1DOGRJcnNOTWtpZEJhdEk2ZXpz?oc=5",
+      "impactScore": 68,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRjBxOU0yQ293VE9pMy1BRWM0YWhGSFJtRjY4TXQ3TGZRR1k1bVRGR09YSl9iVERLbUQtdmZRektpcnkwaTB2R2h6SlA5RWRvV1R1ZkFmLXZYN3o3N0ZDRXRHN1hybTZIdC1icUM5TDY3WU9JbGI1V0pNbUZWYmplY2VxZDZnRzRmSVBfUjVLSjlKQXl4X1pBTnprTUtDdVJnRV85UnJqeWg2clV6MzJaVjcyTmZVaTFXQzlVNVR0ZnROQk5NSDRkM256RUNMdEVpM1E?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGtuR0ttbkoyU1BMRUZUakQ5YnFtLU9mMkJGMnY3SU9UcDBwUTBjQTdZQUJvMjctRWx4SVFKSUZIUkVtSGhmR3NGS3k2djdReTdJX2V3eFFjSmRNemhQZHF5S2duMHlfZS1pY0NBYjZ6R2VQTmV4blU2NE5jWEtyVkhHZ2dzWGdRUmp2dFNHODF5Rkc0NDI1LXc2aHExZWFJWjh0LW5jZzZOa2Q3eWR4RTgtQdIBrwFBVV95cUxOc25QeUdxeXdxNUx0MmlESG9SSE1LTU41bUZTcWpZMnVkZGM3OXlhVm1YdlFyWThHdklHNmYwTkdWbVE2a0hHREtzb3doOW9aWVV2ZnFteGI5Y09HZHBVQXJVU09kYlVYNm93eXlRX2NJZU5QT29zSnZsVkQzeDZRZFQ3WkZvY1g2em10V3YtNWdDaUIxZ2k2NzZ2Wm1DOGRJcnNOTWtpZEJhdEk2ZXpz?oc=5",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRjBxOU0yQ293VE9pMy1BRWM0YWhGSFJtRjY4TXQ3TGZRR1k1bVRGR09YSl9iVERLbUQtdmZRektpcnkwaTB2R2h6SlA5RWRvV1R1ZkFmLXZYN3o3N0ZDRXRHN1hybTZIdC1icUM5TDY3WU9JbGI1V0pNbUZWYmplY2VxZDZnRzRmSVBfUjVLSjlKQXl4X1pBTnprTUtDdVJnRV85UnJqeWg2clV6MzJaVjcyTmZVaTFXQzlVNVR0ZnROQk5NSDRkM256RUNMdEVpM1E?oc=5"
+      ],
+      "eventTitles": [
+        "AI copyright battles set to intensify in 2027 as key court rulings loom - The News International",
+        "AI copyright battles head into 2027 with key court rulings looming - Reuters",
+        "AI copyright battles head into 2027 with key court rulings looming - TradingView"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-mid-day-7ada9108ddaccc05cf61",
+      "rank": 7,
+      "title": "Intel eyes $20 billion China AI chip opportunity as Nvidia faces export curbs - Mid-Day",
+      "originalTitle": "Intel eyes $20 billion China AI chip opportunity as Nvidia faces export curbs - Mid-Day",
+      "summary": "Intel eyes $20 billion China AI chip opportunity as Nvidia faces export curbs Mid-Day",
+      "points": [
+        "Intel eyes $20 billion China AI chip opportunity as Nvidia faces export curbs Mid-Day",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "Mid-Day",
+      "sourceType": "media",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-23T03:53:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM3VKR3NrcU54b3VZRVFPLU1xaVVaZ3oxTWJrMzc1X0w1bGRaekllSUxYX2NocFZudS11NmxlX0g5R1ZSWVMzTUpVcVlGQVVBWHU5SzhEbXJyU2NZNjU2UnlxRHFnTVFvSFlvMGEybDloLUZublNWLWtJdU54ZTd3Q0Raci1INTBLWm8yR2RlaW9leVo0SGcxcHR6LTVhWUN6VnVxNFI5U0NoNDU1NlZORHQyR2ZycUxDU3hTQkZqM3NuaWJ6WVMzT1duWENYVDlMNTM1SkMxbw?oc=5",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdUI4aG1JRHV0SGtMM0xJd2VoQmR5UzBLRjFRLXg4bFZwU093ZDdCVFVPbldlbEtQTEM5Q0dGM2hyWUllSEFjcmhmQUp1TFRDRlhTNUk0N005RmpLTVluQmpOLWduQzZsVERWRmktM0REdlUxcl9RcHQ0MzQ5cFh6ZjZoOFAzdy1LaVV1elQyMG1CdHpaOVlCU01pVE8zOGJNRV9HLTIyNmQ1Z29wTmluSG1sYVZ2VGctQ3RibGRubThXOHBPY1pUSGJ3bnFvSm5UNllPaTdhbFU1WDhFSWpGVEhVLWFIYXQ2Y0VPUUs5QXJCY3NuVnNXV196WdIBgAJBVV95cUxOemd6MjZSM1ZQM2lleWhqOUY2R0tscTBfODJzZDJhWVhwTlp1QTZRQnJzRXhzSWZqLWx2RFJUUnpsMklYUTdLc1NwZkFubUVNMGo2ZVFIcjhwNzJVMm5KZ2JEWjdKWFlaWVhYWll5ZjQ1N3NSNlQ1dUljaEM5Ui1CX3VobWZKUndnSDVSNnJRR2djZEFxN1N2T0NoZmJRR2t6ZDZnMlVwaTlCeHlNMHdfOVU4Wmtka1FFNjA5RjM3RmRlTzVDTUZ1bGVZSk5TRG9wLTVnamhYdjlncUdJaTFETkRncHV1c0gwTFhkSXlxZExhRktiamxmOERGN1hXLVZ6?oc=5"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVJFS3hrQi1FeU0xbkRnVTg0TnhuSjBuV3BtN0xKdFQ4VV9fd0tlUUw1STJBZ3ZFSkNRWS1ycnN2OFdmWXo5elZqZm51Ykg4V0FDbzFBY2R3dUJVc1pVV1I5NW5RZUEzRUhDTDBocGVGQkZmeldkTGJBZjlFUDdPYkVHOTE2c1RLUzJGenlHX0ZGMFhFaGNsZ1RDYWZORDQ?oc=5"
+        },
+        {
+          "name": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUhJUjIwSk9ZdHR4UVlTdGx1LVRNTXdGa05lQS1VV1lDX0M1SXlZVDhMVEhGVkdxb0c2NW5ncjBEbzl0VnBwWjRRTGFTWXJpbDJ2ZjBLaHpzZ1M5cTluVEp1SHVoQ0F4c1JtZ3NpdlJKU2VCUVZOdE5wNWwyakRhZHJ1d3lfSlloaVVrckdIQl9la1Nfc0ZoMXVxRjc2Mnp3ZzhuaFVLOGR2XzNDNGVwYk5UTGVWSGJQYkh2aHhqZXF6QkRnQkxuM3hzS09TSGhOYThLOEd1cjhZcHNQM1NpTDRkOG4yZF9ya2tn0gHwAUFVX3lxTE90VDMzdXFWN3FLSmxZd0RZalpfaWVlbUtQYUN0QnJuV0drVVpVSUxaUlZiZFBPYWFNWUJwdTlrQ25iU0RWMXhqelVXS0o3WjYteHB2c1g1WlNNSWEtWFhJVjV6WFBUWjRGU0tOZWdmNmEyc0ItUU5aalJmb1V6WlMzeGdKdzBRRWhCa3FqLTF4dkN4RDhEQWQtcXU1OGxaRlNnNFZXRTB4a3hpZjZET2FrbWd6a3ZWTlJ6WUxocld0VVM2RTloYmsxUDBwRXJhdG15MHA5WU1rY3Qxb1Jyd3ZkMkxMMV9FeGp6SHBBeHA3OQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM3VKR3NrcU54b3VZRVFPLU1xaVVaZ3oxTWJrMzc1X0w1bGRaekllSUxYX2NocFZudS11NmxlX0g5R1ZSWVMzTUpVcVlGQVVBWHU5SzhEbXJyU2NZNjU2UnlxRHFnTVFvSFlvMGEybDloLUZublNWLWtJdU54ZTd3Q0Raci1INTBLWm8yR2RlaW9leVo0SGcxcHR6LTVhWUN6VnVxNFI5U0NoNDU1NlZORHQyR2ZycUxDU3hTQkZqM3NuaWJ6WVMzT1duWENYVDlMNTM1SkMxbw?oc=5",
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdUI4aG1JRHV0SGtMM0xJd2VoQmR5UzBLRjFRLXg4bFZwU093ZDdCVFVPbldlbEtQTEM5Q0dGM2hyWUllSEFjcmhmQUp1TFRDRlhTNUk0N005RmpLTVluQmpOLWduQzZsVERWRmktM0REdlUxcl9RcHQ0MzQ5cFh6ZjZoOFAzdy1LaVV1elQyMG1CdHpaOVlCU01pVE8zOGJNRV9HLTIyNmQ1Z29wTmluSG1sYVZ2VGctQ3RibGRubThXOHBPY1pUSGJ3bnFvSm5UNllPaTdhbFU1WDhFSWpGVEhVLWFIYXQ2Y0VPUUs5QXJCY3NuVnNXV196WdIBgAJBVV95cUxOemd6MjZSM1ZQM2lleWhqOUY2R0tscTBfODJzZDJhWVhwTlp1QTZRQnJzRXhzSWZqLWx2RFJUUnpsMklYUTdLc1NwZkFubUVNMGo2ZVFIcjhwNzJVMm5KZ2JEWjdKWFlaWVhYWll5ZjQ1N3NSNlQ1dUljaEM5Ui1CX3VobWZKUndnSDVSNnJRR2djZEFxN1N2T0NoZmJRR2t6ZDZnMlVwaTlCeHlNMHdfOVU4Wmtka1FFNjA5RjM3RmRlTzVDTUZ1bGVZSk5TRG9wLTVnamhYdjlncUdJaTFETkRncHV1c0gwTFhkSXlxZExhRktiamxmOERGN1hXLVZ6?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVJFS3hrQi1FeU0xbkRnVTg0TnhuSjBuV3BtN0xKdFQ4VV9fd0tlUUw1STJBZ3ZFSkNRWS1ycnN2OFdmWXo5elZqZm51Ykg4V0FDbzFBY2R3dUJVc1pVV1I5NW5RZUEzRUhDTDBocGVGQkZmeldkTGJBZjlFUDdPYkVHOTE2c1RLUzJGenlHX0ZGMFhFaGNsZ1RDYWZORDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUhJUjIwSk9ZdHR4UVlTdGx1LVRNTXdGa05lQS1VV1lDX0M1SXlZVDhMVEhGVkdxb0c2NW5ncjBEbzl0VnBwWjRRTGFTWXJpbDJ2ZjBLaHpzZ1M5cTluVEp1SHVoQ0F4c1JtZ3NpdlJKU2VCUVZOdE5wNWwyakRhZHJ1d3lfSlloaVVrckdIQl9la1Nfc0ZoMXVxRjc2Mnp3ZzhuaFVLOGR2XzNDNGVwYk5UTGVWSGJQYkh2aHhqZXF6QkRnQkxuM3hzS09TSGhOYThLOEd1cjhZcHNQM1NpTDRkOG4yZF9ya2tn0gHwAUFVX3lxTE90VDMzdXFWN3FLSmxZd0RZalpfaWVlbUtQYUN0QnJuV0drVVpVSUxaUlZiZFBPYWFNWUJwdTlrQ25iU0RWMXhqelVXS0o3WjYteHB2c1g1WlNNSWEtWFhJVjV6WFBUWjRGU0tOZWdmNmEyc0ItUU5aalJmb1V6WlMzeGdKdzBRRWhCa3FqLTF4dkN4RDhEQWQtcXU1OGxaRlNnNFZXRTB4a3hpZjZET2FrbWd6a3ZWTlJ6WUxocld0VVM2RTloYmsxUDBwRXJhdG15MHA5WU1rY3Qxb1Jyd3ZkMkxMMV9FeGp6SHBBeHA3OQ?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNRXg5Ynd0b29hZHZhYldueWJIcmlZdHdrQS1yUUFueU9lNEZvX2JtWlJwSGhVUkVXYzlqUkNhbXJRSG9CZFNlb1FhQnBTVmx1RzloNzQ4MHp3NU96X2NwbzMxOGpSNExYQjdBM19oY3c4UDQtcWZ1bkdubmlneFFLRUtQWEhXOWpESloyNWZEQ0hEOFpVbW1aNWZEemJVZ9IBpgFBVV95cUxNY0NjT3BjZWRIV05nSHVUc0ZkNmUxMjN2dHBndW8taEN1QU5wQy05M1NaUlhROW9ldVJHUUM5TENhYUFxMGJ0aHBaYzRtNVZ0bzFMTGlLV09Vdm1vTWpWZXZFRlpQWkEwb1YzZFdBcWlNRGJwaFNYRGxmaERfbk4zN1dwcE05RFB2ZWRrV3ZqanhhRnFpYkt1NzBWSGtzSTl6WTlaTDB3?oc=5",
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN29ON2htR2lRbXNUSkxuQTluTHRVSDVpSnVGNGgxZlNrOEtkNDllWkRXbHVTTUl5eFYxaklXTVJqM204dm1kN1MtY0h6UEw4NEhITVlQU1NsYmlBdnlIMTNwWlUzc1dMOHBhSEdQNG9vUy1FRnBTVEdUVDFZbUxuV2s3SmN6bURzdHBIaU1JYm5FU1g1X0FfV3ZPdG5DY2tkTGVMMURMdzJqWlBBZ0hvN0wtbzJLdUdJS18yazE1aWtmdkx3ano5V2VvT1M0UF83Sk9NYVBMRXJwdW_SAeMBQVVfeXFMT2NnUG5qWEEzZ1V5cFdYajhEWFVWUy1HeDIxQlBMVFQ0U1lsNW9VeUktZ1Y2S0xxQmw1Tlc1cTBIMlFwVXFQRzQ0bnZjbDljWklNR2RoNTJxVkVPaHlQM3YwLTZ4ZUZ4TndiNFJhdDJGTWJkdkZyS2tZU3JuTHhETkV5Q2pRUWNJeTktNjg1SkFjWHVDLU84cFNZUnltVFF6UC1XQnh6TzBEbVZwd2pySThuSEZGUEVEUEwxTjNxQzFueF9vWklCYXBSSmhjRHRRWUFWaFZ0Ui1xNTlzT0VxUHBvWVk?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxONzlfQnZCUUwxaWh3dGVhWnAyQXlwMFBEQXZxNlJzU1BIdDBYTmQxZkNrV0VlQzRhSUR1b0pTS09SRFB6R3BnUEVBNTZDWS03R2tDVU1GRnpUbGdyemtRMGtJVDNTWnYyS3NNU0s3ZEpyUWZyN2V6YkltU3RYbld2c1dYcllSRjZDZUxQOWVOa1ZMVmFteWhwZGc5WTdxbkZ6ZDU3aW0tdl9hMW1FTlhmTFBaRlMtR2c?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVNNektNa3h1VU9hSzJXSEJzR0YzSEttNFllSkdGdXpSampqLUR0VG1WQjBqSjdQNnJwQ2tlSzk1X1MtYUl6cDBhSF9Rc01vYXJwaGxQcUd4OFoyOWVydmlRU1Z0X1NwTnZZRERBZVpFZEhlUjgwRVlCeGx5SWE2OUJ0QzE3T0NZZVRVRA?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWFJN3hjVjhrYndZWTdYNkVOTFhqYWxES1RRdnJaYmk1RFJ3eWlJUHNsdkxVT2FZV21QdmJpMG1rRHlUTFpLRlRxbkJXM0lETnpDek90X1ZuSXRySl85OThVUk0zMTRWSzBuQVVFNXMwM0ZHU2Q4Z1JwaFBqUWx0Ti01WDBHQjNvUW5zMFZsa2NMNzJvVWtJQlQ1OXdpZlI2U2hPWUE4cUVTMHBGX1E5ZjdIVVdaS0tTUy1YUS1FSkdtZkNqWmfSAcYBQVVfeXFMT2VxWjhBOHFLUjVmUWpfYjEwUjhKck1Lci1qSXNWSUtPZGFiWWRmV1dDcmZleUN4VFZoazRKWVkxMWVQQlJtRUlLbjdFVkUxUHpBQXMzcy1SUWtJaU1uUGQ2bkNGUmoxTERZd2xrbkQzT0duWlFKaHQ0cXFQMmFGU1pZdXMyZTNyZFFDMkY4aFBqSEktZ2RjNzRZZ1NKamdWSVRsVHhlMTFzbTgwUXRGaXhsRy14Wmx4VHFIX3pFcUtrbmtHRjZ3?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
+      ],
+      "eventTitles": [
+        "Intel eyes $20 billion China AI chip opportunity as Nvidia faces export curbs - Mid-Day",
+        "Intel wins $22 billion in China AI chip commitments: How Nvidia’s loss is turning into its rival’s gain | Explained - Livemint",
+        "Intel AI chips draw 2M commitments in China as Nvidia halts its card - The Next Web",
+        "Nvidia loses ground in China? Alibaba, Tencent line up for Intel chips worth billions - India Today",
+        "Intel wins major China AI chip commitments as Nvidia falters - The Express Tribune",
+        "Nvidia’s China Trouble Is Intel’s $20 Bn Opportunity: ByteDance, Alibaba, Tencent Line Up For AI Chips - NDTV Profit",
+        "Banned Nvidia Chips in China: WSJ L20D Claim Checked - explainx.ai",
+        "Intel Lines Up $20B+ China AI Chip Pledges as Nvidia Stalls - AI Weekly",
+        "Intel wins major China AI chip commitments as Nvidia falters - South China Morning Post",
+        "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203042",
+      "rank": 8,
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "originalTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "points": [
+        "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
+      ],
+      "eventTitles": [
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-23-2000004323",
+      "rank": 9,
+      "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "originalTitle": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
+      "points": [
+        "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-23T02:16:25.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/23/2000004323",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ETG5oS1hlTjVfTU10Ry1rNmtCTzhwbTZfbUNNS09sQ1l0Y3c1YjN5bmE1SXNJTzNFaEwycUtPbElMem40RkRqb3ZvVGNaRlZnU05xLV9PU3hzRGpMNGVLX0F4WUg0SXZhRWNFamlwemlQSE5UWjF2ZHdNanpjZw?oc=5"
+        },
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakRCMkxKOEQyOVljM2t6ZXNUS01JYmwyeTVORHF3d0tMU3BaRmNXTkdWVWJwWFNBcWNBaE11djdES1hQcG1PWUNGZzdBM25hQmJxYVdUOUVzazNvX2VDeDhDNmhraUVFVFZoNnYtcXd5UXdFa0V5cEJDX3Bzd241Z1lYcUlaSzQwNjAxNzBR?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ETG5oS1hlTjVfTU10Ry1rNmtCTzhwbTZfbUNNS09sQ1l0Y3c1YjN5bmE1SXNJTzNFaEwycUtPbElMem40RkRqb3ZvVGNaRlZnU05xLV9PU3hzRGpMNGVLX0F4WUg0SXZhRWNFamlwemlQSE5UWjF2ZHdNanpjZw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakRCMkxKOEQyOVljM2t6ZXNUS01JYmwyeTVORHF3d0tMU3BaRmNXTkdWVWJwWFNBcWNBaE11djdES1hQcG1PWUNGZzdBM25hQmJxYVdUOUVzazNvX2VDeDhDNmhraUVFVFZoNnYtcXd5UXdFa0V5cEJDX3Bzd241Z1lYcUlaSzQwNjAxNzBR?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblJXbGd6UWdoaDY3ZW9aQkdzNjFEYjRGeDBqcmZqODRSd0FPY0lfd3czeGEySjNEY1hkcDZfMFJTZnBGR0gwUTMzQ2R5Njg5M1RpRkpVLWZnUGJNa2V1U3ZoZkF6U3VpZXRsZTlSMFBhNVliVU94QTNkVUNVaGpFSnJiZW5ESzlkQm5aZVBR?oc=5",
+        "https://itmedia.co.jp/news/article/2612/23/2000004323",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JWDIxUnZ1TTU4SEVKTk9SRWY1a3ZTRkhnajhjelFZVjZucGVfbFgtUTQ1elRSNEJrbmRtZWl3T3E3bG55R3lFWjFGbjgtb1hjdmdlMUtWeDJYbm9laVhHR29iVFhZTFN2QXc?oc=5"
+      ],
+      "eventTitles": [
+        "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ（画像）（3/3枚目） - ITmedia",
+        "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ (ITmedia NEWS) - Yahoo!ニュース",
+        "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ（ITmedia NEWS） - Yahoo!ニュース",
+        "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+        "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ - ITmedia"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-simply-wall-st-6c35b48a1a66f8b4bb1b",
+      "rank": 10,
+      "title": "Alibaba Group (BABA) Fell While Profit Rose - Simply Wall St",
+      "originalTitle": "Alibaba Group (BABA) Fell While Profit Rose - Simply Wall St",
+      "summary": "Alibaba Group (BABA) Fell While Profit Rose Simply Wall St",
+      "points": [
+        "Alibaba Group (BABA) Fell While Profit Rose Simply Wall St",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Simply Wall St",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-24T00:13:09.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenVnRHFWM0pncUpZTURMWmE4WWtWNDl3VzJZWGZjZDVEVW5YN0J5aExnTy14Vi1vRVVPNzVnS0MxNWRFQVo3enFJWFlTN29pUWlySzJSZlg5RllsQ1RzVW1za1BkRzV2UjlyTDFBVG1vdk43Sk15cVRxamRSVkZmWFp4VTVwOTBsTXhTMHIwVzUxQUMtTmdBWDdfMUZXODJoTE8td2huZUxtN1lzVnlWV0EyWnQzZnNj0gG-AUFVX3lxTE5xbGRQOFN5VnJFVVZ6UVp3UEhZdDBGYzNudjRPTXZKYVBjNV9hbUlLYTBkSmVLWVFkMGlzSXpTNmpQUHp4YVd6dlNhNG1CWW1TSFNPS0t2alVhTjJGTEJkUmFKcFFCdGRCalZrZjZtMmx0QmxVQ0xBa3BNMXd5LXJnclpGZUZkT1Y5NzRnSXI0Zzh1cW9uQk9OMmR3WXVDZXl5MzYtc1JqTk43cUlpWFl1MmlNMDlydm9mTTdEWFE?oc=5",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmVWdEZYNzY0Y25pVDdfU25PMk5kTFJlYlBxVlhTMUVldExLRExaWTFoXzBLZmpJcHE4V1piYWN5d21PcWhiTktqWEl4Qk5WQ2pMbGpDRXRpWWVETWZaaE5PVlBUVUR0QXRtTlZsRlhCdmt1QndvWVU3c0lQYnVYbTVJOUI0UjVKR0VtRXFIajBNcFVmdFVZb0ZzZzFtZ0U?oc=5"
+        },
+        {
+          "name": "news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSFlyOFA3dl9xb2JGcWI4UDZYSGZKRnVkSmxHOU1Sd1JkM3lMYWx4SWp0cFFUQ1F2Xzlhd1BRNHpGSkNoa3JERTJpVHdMa3M5S1hrbVRFdlV6bzhxVHNjN3Vwc3psMGZfTlFyem9R?oc=5"
+        },
+        {
+          "name": "News18",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXhPc3FIcUZZUTNabGJ6RmVsSFk3SnpQTUlBZ2U4bDN0SURSdjB5X0c2cW5KTnZTdnNXN1VJYWVjc0EtX2lvb1dQb1dvYldDSjhKdTM4YlZzQ1lUM1lvNzBSNlNMdjlGUUJ3TzkxV3Y0ZzU3SEc2bzVLYUJxTldMVUE2S0ZXOHZmZ3BxQXVBdVFZZmhHNm85bTB3VmxTTjhNTnhDQ3FaV0gxdTJFTUNndkRyc3B1bFBocmIxQXpDbkQ1TmFacnp3Rjc2ZWtpazjSAdQBQVVfeXFMUDNHbDdTVVkzTzJnaGVtQ0FmbTk2SUpySTRDWkhEblJxYm1Id050ZGQ3R3o4NmpldDl2NTZDd1RuR1JDUmlQY2loSm9RNkY2b3d4U3M1U2ZTUlFTUWhuSC13MjdtQnZYdmh3ejZFOU13TTM3a1dMZzVGM3M4aFJlakl2SGZtcUEwbGthTTNfSkY0WUZhYmRnaGJFU0RaVTc3TjkxZjZMNFkybktBSFhRMHZ3dGdYWmpZTWEzSkJBendvN2FJVm1GWDJZUEJiMlU5SGtUMnI?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenVnRHFWM0pncUpZTURMWmE4WWtWNDl3VzJZWGZjZDVEVW5YN0J5aExnTy14Vi1vRVVPNzVnS0MxNWRFQVo3enFJWFlTN29pUWlySzJSZlg5RllsQ1RzVW1za1BkRzV2UjlyTDFBVG1vdk43Sk15cVRxamRSVkZmWFp4VTVwOTBsTXhTMHIwVzUxQUMtTmdBWDdfMUZXODJoTE8td2huZUxtN1lzVnlWV0EyWnQzZnNj0gG-AUFVX3lxTE5xbGRQOFN5VnJFVVZ6UVp3UEhZdDBGYzNudjRPTXZKYVBjNV9hbUlLYTBkSmVLWVFkMGlzSXpTNmpQUHp4YVd6dlNhNG1CWW1TSFNPS0t2alVhTjJGTEJkUmFKcFFCdGRCalZrZjZtMmx0QmxVQ0xBa3BNMXd5LXJnclpGZUZkT1Y5NzRnSXI0Zzh1cW9uQk9OMmR3WXVDZXl5MzYtc1JqTk43cUlpWFl1MmlNMDlydm9mTTdEWFE?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmVWdEZYNzY0Y25pVDdfU25PMk5kTFJlYlBxVlhTMUVldExLRExaWTFoXzBLZmpJcHE4V1piYWN5d21PcWhiTktqWEl4Qk5WQ2pMbGpDRXRpWWVETWZaaE5PVlBUVUR0QXRtTlZsRlhCdmt1QndvWVU3c0lQYnVYbTVJOUI0UjVKR0VtRXFIajBNcFVmdFVZb0ZzZzFtZ0U?oc=5",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSFlyOFA3dl9xb2JGcWI4UDZYSGZKRnVkSmxHOU1Sd1JkM3lMYWx4SWp0cFFUQ1F2Xzlhd1BRNHpGSkNoa3JERTJpVHdMa3M5S1hrbVRFdlV6bzhxVHNjN3Vwc3psMGZfTlFyem9R?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXhPc3FIcUZZUTNabGJ6RmVsSFk3SnpQTUlBZ2U4bDN0SURSdjB5X0c2cW5KTnZTdnNXN1VJYWVjc0EtX2lvb1dQb1dvYldDSjhKdTM4YlZzQ1lUM1lvNzBSNlNMdjlGUUJ3TzkxV3Y0ZzU3SEc2bzVLYUJxTldMVUE2S0ZXOHZmZ3BxQXVBdVFZZmhHNm85bTB3VmxTTjhNTnhDQ3FaV0gxdTJFTUNndkRyc3B1bFBocmIxQXpDbkQ1TmFacnp3Rjc2ZWtpazjSAdQBQVVfeXFMUDNHbDdTVVkzTzJnaGVtQ0FmbTk2SUpySTRDWkhEblJxYm1Id050ZGQ3R3o4NmpldDl2NTZDd1RuR1JDUmlQY2loSm9RNkY2b3d4U3M1U2ZTUlFTUWhuSC13MjdtQnZYdmh3ejZFOU13TTM3a1dMZzVGM3M4aFJlakl2SGZtcUEwbGthTTNfSkY0WUZhYmRnaGJFU0RaVTc3TjkxZjZMNFkybktBSFhRMHZ3dGdYWmpZTWEzSkJBendvN2FJVm1GWDJZUEJiMlU5SGtUMnI?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHVnYzZnWkV6U0VPTWl6X251MDVSZTA4Wmh5d2dtWVBBVkZjMjJkVGpPYmxoaHd1MWpoQzNjMUpxQU9jUHY2cmQtckt3YjcwRUJoeVlDVmRISWM3WF9taE4tT3N0WTFLY1MwWkZ6dGhEYXJWZVc0QldmaWd2cmtFRTFMdFYwX0V3eUFQRnRHclJBRDJVU1Q3NC1VcUhibXptbFhCaA?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSl9UVDJvSjV6ZUlJc0hsYm5QN2stSnNHSFpKQWM0aVNZaTBJaG9Da0V2MThDWHpmZjJXY2pFTk5DSVNZbllydzlDZ2tta0RScFM0QVJZdkNOem9HSXlHdl9UeWg3b2hjVlBack1aSXZPQXpwaWxGbGFHaUJLbV80REZRN1d2MVQ0N2pIU3gxeXQ0bkotaFpIaExNWXRTU1BuQm1PZFo3WDM0dXpWMk5YbWQ4RlpYTGlvaGgwWjlXalhVVGxFYlE?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGZBNWZYREdmTk12OXpwSUJtZmhONWthQTFEclM1Qjc1b0p6UjFic1dnTnozZU05NzlIejVJU2pWaTc3dkgzWDhKS1lXOUo2SlRMYVMySGxCeEU0UjB3bzZ2SEVJNWpUREswdkh0N1R1VmxaeEdKbVpMUDRGLTFOZF9zMjRHYVQyQjh5eQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeG5nSlVaXzJVazZaNTJSZkNDRGxMS3VBTHBIUU01YTJteGV4SGlQdkVKVGJVWk5lbHZlZThIQWlMdksySWJiYU1lMzRsYmpXMUJ4YXVvWmk3aUtaa0cwY0Rtb3J4SkR6d1p2VVVSdnp5eVRnZ3hTeEFKWEcxZU5rRHoyTzVPTlBBWGVJeVlaU3RBdDN4S3ZPVXE2MS05Mmp6aEozYjVsZ2RMSW45eUR4NklsenZQTG9HYzFMbGNHbWdDSFdkVmlsalVJSk4?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEVYanBXUVUzYUtieWdZM1hqSXV3MXAxN2k5UUlkcmg1T0MzYjZqOFY0UXdJYVpJSm5qb0ozcmpoTk9GYXZBQjBRSDBIYTZkOTlxRlpsZkdmcG5DRlJFX3ptU3djWG40cnZyUllDMG56OG05YjdkUEFjczBxVkZONGdlZHFFcE1EeHMxS3MzbkYtM2JsSHc?oc=5",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXJyeTQyMXJKWS1UbHV1Vi1TVUhnMldsYk1HZVJrMUhhdXA0TDdfWjhOZVM3VDJVRG5qc0FBT2FJRTJENjRNT3Qtbl93RVNFZjNibE5qLWY4NkRUR2l4YXJJUHdOR1JnXy00ckFvdkR0eGtLZHkzQ3MyU19JVTNheFBTekdTaDh1VUFMT19LcG1nYWtkUzVaM09Hc0pqSU5fT2dvazR4VzVyZUcwR2M3S3VWQzJxMW53Vm5TZ3VkdFRtemNnNUNiMGIyLWlQbWR3ZlRIbG1TX3lENGFQTVpEaA?oc=5",
+        "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjUzYzRKWFBuYUxVeVAxYnJRS21pZmQ1eW9INzhRWklEN3lRWEZoZzVERDIzRGRUcVZfRlhSNHZtZzJCOWVrV0xScTg1ZGh5ZTRsMTg0Q3hGOFBGSEwwYmFIcjk0ZHUwTlkyVFdwazNsMHY2T1JJMy1IMXRaMmhfelhEZ1ZrYlR1YWcySzBlYTB1bUQ4Z2RRd1dxNUhBeGRvb2xVRlFwZVAwQWgzdTFSSXVZSU4xUGxyZ2ZkbzFn?oc=5"
+      ],
+      "eventTitles": [
+        "Alibaba Group (BABA) Fell While Profit Rose - Simply Wall St",
+        "Alibaba Group Holding (BABA) Commits To More Than 2 Million AI Chips - Yahoo Finance",
+        "Evidence That Alibaba Uses Nvidia's Latest Chips Discovered by Ordinary Individual - news.sbs.co.kr",
+        "ByteDance, Alibaba And Tencent Turn To Intel For AI Chips As Nvidia Faces Fresh China Setback - News18",
+        "Bloomberg: MiniMax, Alibaba and Tencent Redirect 2027 AI Spend From Nvidia to Huawei Ascend and Alibaba Chips - AI Weekly",
+        "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal - Investing.com",
+        "MiniMax, Alibaba, Tencent Pivot 2027 Chip Spend From Nvidia - AI Weekly",
+        "Reuters: Intel Has Enlisted Alibaba and Other Chinese Giants to Purchase $20 Billion Worth of AI Chips - Oninvest",
+        "Alibaba stock rises 2.9% after report of Intel AI chip commitment - PrimeXBT",
+        "Tencent jumps on report of purchase commitments for Intel AI chips; Alibaba up - TradingView",
+        "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators - Tom's Hardware",
+        "Alibaba Group stock: US Senate bill tightens AI chip access - AD HOC NEWS"
+      ]
+    }
+  ]
+}
