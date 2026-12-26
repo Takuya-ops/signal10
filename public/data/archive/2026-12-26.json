@@ -1,0 +1,331 @@
+{
+  "edition": "2026-12-26T06:30:00+09:00",
+  "generatedAt": "2026-12-26T01:29:24.607Z",
+  "periodStart": "2026-12-23T13:29:24.607Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 40,
+  "freshSources": 38,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1351,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "the-decoder-https-the-decoder-com-p-44795",
+      "rank": 1,
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "originalTitle": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 millisecond",
+      "points": [
+        "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time wi",
+        "With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.",
+        "The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder ."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-25T19:35:47.000Z",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+      "impactScore": 81,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EdXJENk1wWHRtUm5nOE5XVWFtV3hSOWxnLWRCMHI3dzhqQXpYVXF2ZWVIRTJVZm1xcGJCWFRncmhmbDRlXzhWUWZ3bGY0ektiV2pYVXlaX0lzWTRzRURhaUxhV2dqZnVNazhoLWp1YjVSOFpvM0d0c2dWbTJYd3c?oc=5"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGeVQ1ejhIYzNSUG5Ud2h6ODloSndlZWs3czJOSFZQSFB0YWRWdUFibFJ2ZjNpY1BIU3NuNmUxdVNGY3ljX18yOFRUY1JlSjJQLWhlQ28zNkhMZlVKZWdKX21fQjBFSDZwbE5UYXowUdIBaEFVX3lxTE1LeXFGWGpWYmstbmt3RVM0NkN3WWE0OE1iNnlHWFJqSE1CMkNtZlR5QTd6TXQ2RmJCeHJKZDN6SUUxSWtia2xiOUFzMXhMand2R2VwcnJIREdxS2dwcWtnOG5yckNDd1A0?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQlZUckZZRUhEUURXZHNwOUNsVlRtYThCMVJHOXBLVGVFaFJWQ2lsX1k3YmxqM2EydDVjZFZvQTdpUFlsSG1PaW5aUTJ5bHV3dGFqaE5WMXJTY0tGc2tDMGJwdlc3eWFMeUhVVms1U28xTTdRMGc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EdXJENk1wWHRtUm5nOE5XVWFtV3hSOWxnLWRCMHI3dzhqQXpYVXF2ZWVIRTJVZm1xcGJCWFRncmhmbDRlXzhWUWZ3bGY0ektiV2pYVXlaX0lzWTRzRURhaUxhV2dqZnVNazhoLWp1YjVSOFpvM0d0c2dWbTJYd3c?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGeVQ1ejhIYzNSUG5Ud2h6ODloSndlZWs3czJOSFZQSFB0YWRWdUFibFJ2ZjNpY1BIU3NuNmUxdVNGY3ljX18yOFRUY1JlSjJQLWhlQ28zNkhMZlVKZWdKX21fQjBFSDZwbE5UYXowUdIBaEFVX3lxTE1LeXFGWGpWYmstbmt3RVM0NkN3WWE0OE1iNnlHWFJqSE1CMkNtZlR5QTd6TXQ2RmJCeHJKZDN6SUUxSWtia2xiOUFzMXhMand2R2VwcnJIREdxS2dwcWtnOG5yckNDd1A0?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQlZUckZZRUhEUURXZHNwOUNsVlRtYThCMVJHOXBLVGVFaFJWQ2lsX1k3YmxqM2EydDVjZFZvQTdpUFlsSG1PaW5aUTJ5bHV3dGFqaE5WMXJTY0tGc2tDMGJwdlc3eWFMeUhVVms1U28xTTdRMGc?oc=5"
+      ],
+      "eventTitles": [
+        "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+        "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁（ITmedia PC USER） - Yahoo!ニュース",
+        "「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁（1/2 ページ） - ITmedia PC USER - ITmedia",
+        "OpenAI Unveils Skydive as ByteDance and Alibaba Large-Model ARR Both Set Records; Brokerages Say AI Commercialization and Chinese-Made Computing Power Are Accelerating in Tandem - BigGo Finance"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203654",
+      "rank": 2,
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "originalTitle": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "points": [
+        "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the r",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+      ],
+      "eventTitles": [
+        "2026 was the year AI pace-quitting became a thing"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-enterprise-articles-2612-25-news034-html",
+      "rank": 3,
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "originalTitle": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "points": [
+        "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "url": "https://itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUdFM3aVdGQVBHVGo5Smt3U0JXYzhzY01BOVpTZ0lXS1l2eV8ybjhKanl4eGUtRWFSWlhHTDk2cEFheEJCdlBncTQwUmZmb19CZVpwQ3RtajNHUjVFdTlBUE5LcHNldURCdWsydHJfSmtQdGZF?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUdFM3aVdGQVBHVGo5Smt3U0JXYzhzY01BOVpTZ0lXS1l2eV8ybjhKanl4eGUtRWFSWlhHTDk2cEFheEJCdlBncTQwUmZmb19CZVpwQ3RtajNHUjVFdTlBUE5LcHNldURCdWsydHJfSmtQdGZF?oc=5"
+      ],
+      "eventTitles": [
+        "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+        "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由 - ITmedia"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-39528v1",
+      "rank": 4,
+      "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+      "originalTitle": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+      "summary": "arXiv:2612.39528v1 Announce Type: cross Abstract: In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acquired skills, commonly known as catastrophic forgetting. Most existing methods attempt to ",
+      "points": [
+        "arXiv:2612.39528v1 Announce Type: cross Abstract: In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acq",
+        "Most existing methods attempt to solve this problem with heuristics based on regularisation, replay or policy architecture.",
+        "Instead, we propose a method which provides formal guarantees for catastrophic forgetting mitigation when training one shared policy without access to old-task data."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "安全性",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.39528",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2612.39528"
+      ],
+      "eventTitles": [
+        "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2609-36838v5",
+      "rank": 5,
+      "title": "On-Policy Visual Evidence Distillation",
+      "originalTitle": "On-Policy Visual Evidence Distillation",
+      "summary": "arXiv:2609.36838v5 Announce Type: replace-cross Abstract: Visual agents solve problems by interleaving reasoning with image operations, and on-policy distillation (OPD) provides guidance from a strong teacher on student-generated interaction trajectories. Howe",
+      "points": [
+        "arXiv:2609.36838v5 Announce Type: replace-cross Abstract: Visual agents solve problems by interleaving reasoning with image operations, and on-policy distillation (OPD) p",
+        "However, image operations change the evidence available for subsequent reasoning, so local errors in evidence acquisition (Acquire), reading (Read), or answer grounding (",
+        "Existing multimodal OPD methods primarily construct or contrast auxiliary views of the original image to strengthen supervision, without explicitly modeling the connectio"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "研究",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2609.36838",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2609.36838"
+      ],
+      "eventTitles": [
+        "On-Policy Visual Evidence Distillation"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-37838v1",
+      "rank": 6,
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "originalTitle": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevalu",
+      "points": [
+        "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work.",
+        "Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated.",
+        "In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it sti"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "モデル",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2612.37838"
+      ],
+      "eventTitles": [
+        "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-38043v1",
+      "rank": 7,
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "originalTitle": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "summary": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, a",
+      "points": [
+        "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical.",
+        "This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others.",
+        "We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "モデル",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.38043",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2612.38043"
+      ],
+      "eventTitles": [
+        "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-38062v1",
+      "rank": 8,
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "originalTitle": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "summary": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions.",
+      "points": [
+        "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior obse",
+        "Agent interaction logs offer a natural structure for both challenges.",
+        "We introduce SMASH (Structured Memory from Agent Session Hypergraphs), layering intra-session execution hyperedges and cross-session dependency links directly above unmod"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "研究",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.38062",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2612.38062"
+      ],
+      "eventTitles": [
+        "SMASH: Structured Memory from Agent Session Hypergraphs"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai-oai-arXiv-org-2612-38895v1",
+      "rank": 9,
+      "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+      "originalTitle": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+      "summary": "arXiv:2612.38895v1 Announce Type: new Abstract: AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security mode",
+      "points": [
+        "arXiv:2612.38895v1 Announce Type: new Abstract: AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and f",
+        "However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization.",
+        "Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment."
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "arXiv cs.AI",
+      "sourceType": "research",
+      "category": "研究",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.38895",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arxiv.org/abs/2612.38895"
+      ],
+      "eventTitles": [
+        "Securing Agentic AI with OS-Level Intent-Driven Capabilities"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-flipitmoney-3f553ba002b4fb3f685e",
+      "rank": 10,
+      "title": "IT Ministry releases consultation paper on AI regulation - FlipItMoney",
+      "originalTitle": "IT Ministry releases consultation paper on AI regulation - FlipItMoney",
+      "summary": "IT Ministry releases consultation paper on AI regulation FlipItMoney",
+      "points": [
+        "IT Ministry releases consultation paper on AI regulation FlipItMoney",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "FlipItMoney",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-25T01:47:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTZTV0t1dUVrR3JVN1hKQ0dwY2x4S0ZSUXZWbWpBZWhfM0YzOVNObGpaUkVucmx1d0I2Y3F4cjFlQTdPZ1Z2MlM3LXZhME4xRFBmQU5vcVNoNUJfNWtZWWxleFZub21vakNWcEZLNFFiWUxYZTh2X2JvM3pKdTQwMnZiY3hHX3VXYkhr?oc=5",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0tkMGNZV2VUQTItNE0wOERXZzRwdFphVW9yUkN0ZFVweWp6aFJoWUoxbV94VnpXUUd6WGo1NmdJa1Z3SWNKUlVrbWpIU0c0U1c2cVRob3lGTWdEU29Tb00tUDVldlI1S3c5TkFYNndaYTQxTVhhYmZ2SHI4ZWtPd2dHSFNZaDZlMUxIbEd5Mk92ZlhNSmdvX3dZcl9qMXZ3RWxUNEFVXzhWOVIta253X2VR0gG4AUFVX3lxTE9lU2EtemFSMy14Y0ZRRFdaUDNTTlBHS3ZzTkZRbnFmV0g5QTZUM19keXZ3QzVxMURfZ2UteE1zNXN1LTNWdDR4T2VYUnhPX3ktQzlwWWV1RXIwMjhzUnU4QmtQeFg5YTBDc2JIV3BGYmNfd3JSZi1fU2FISFZ0RzZWT1hycHVabjVZLU94RDlzVXFfTGpVRG5DTGdFZFEzX3V1Tkl2NXcwZFZlSDZMczU0dWtDUDdxRGM?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTZTV0t1dUVrR3JVN1hKQ0dwY2x4S0ZSUXZWbWpBZWhfM0YzOVNObGpaUkVucmx1d0I2Y3F4cjFlQTdPZ1Z2MlM3LXZhME4xRFBmQU5vcVNoNUJfNWtZWWxleFZub21vakNWcEZLNFFiWUxYZTh2X2JvM3pKdTQwMnZiY3hHX3VXYkhr?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0tkMGNZV2VUQTItNE0wOERXZzRwdFphVW9yUkN0ZFVweWp6aFJoWUoxbV94VnpXUUd6WGo1NmdJa1Z3SWNKUlVrbWpIU0c0U1c2cVRob3lGTWdEU29Tb00tUDVldlI1S3c5TkFYNndaYTQxTVhhYmZ2SHI4ZWtPd2dHSFNZaDZlMUxIbEd5Mk92ZlhNSmdvX3dZcl9qMXZ3RWxUNEFVXzhWOVIta253X2VR0gG4AUFVX3lxTE9lU2EtemFSMy14Y0ZRRFdaUDNTTlBHS3ZzTkZRbnFmV0g5QTZUM19keXZ3QzVxMURfZ2UteE1zNXN1LTNWdDR4T2VYUnhPX3ktQzlwWWV1RXIwMjhzUnU4QmtQeFg5YTBDc2JIV3BGYmNfd3JSZi1fU2FISFZ0RzZWT1hycHVabjVZLU94RDlzVXFfTGpVRG5DTGdFZFEzX3V1Tkl2NXcwZFZlSDZMczU0dWtDUDdxRGM?oc=5"
+      ],
+      "eventTitles": [
+        "IT Ministry releases consultation paper on AI regulation - FlipItMoney",
+        "IT Ministry puts out AI regulation consultation paper - The Hindu"
+      ]
+    }
+  ]
+}
