@@ -1,0 +1,332 @@
+{
+  "edition": "2026-12-28T06:30:00+09:00",
+  "generatedAt": "2026-12-28T01:28:22.662Z",
+  "periodStart": "2026-12-25T13:28:22.662Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 37,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1012,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-28-2000004449",
+      "rank": 1,
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "originalTitle": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "points": [
+        "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-27T22:58:56.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/28/2000004449",
+      "impactScore": 80,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZHMza2hEQW9RSTBHVlYtcDlnRlo2MUJIcWY2cG9EaUt2S25BSUJ5ZTdzMklCNjluN0hmVzVXRzhRTjcxZUNSeHZ1X1YxYS0xdXo3My1GVWhGVVhFVTc0X3dUQUxuVmRBbXc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/28/2000004449",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZHMza2hEQW9RSTBHVlYtcDlnRlo2MUJIcWY2cG9EaUt2S25BSUJ5ZTdzMklCNjluN0hmVzVXRzhRTjcxZUNSeHZ1X1YxYS0xdXo3My1GVWhGVVhFVTc0X3dUQUxuVmRBbXc?oc=5"
+      ],
+      "eventTitles": [
+        "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+        "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策 - ITmedia"
+      ]
+    },
+    {
+      "id": "google-deepmind-https-deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini-",
+      "rank": 2,
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMindが公開した生成AI関連の最新情報です。",
+      "points": [
+        "公開情報の詳細は、配信元の原文リンクから確認できます。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Google DeepMind",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "impactScore": 76,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZktuak9jUkhaazRzQnRaNzl0R1RTeHBxb01DWGVrc1B4LWdINldwQXc4bXN3MjE1T3VBNlI4NVpQY01QV0Z4bGFjU3JtbEtFTFphbFBEQ3BCZGd1ZDRHbTJ0UnZFX0tndG85cDNrenRrWUM3cWc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZktuak9jUkhaazRzQnRaNzl0R1RTeHBxb01DWGVrc1B4LWdINldwQXc4bXN3MjE1T3VBNlI4NVpQY01QV0Z4bGFjU3JtbEtFTFphbFBEQ3BCZGd1ZDRHbTJ0UnZFX0tndG85cDNrenRrWUM3cWc?oc=5",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+      ],
+      "eventTitles": [
+        "Google DeepMind Adds Dedicated Guardrails to Gemini to Prevent Codebreaking, Explicitly Bans Misuse - BigGo Finance",
+        "Dedicated cryptanalysis safeguards for Gemini"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-28-2000004429",
+      "rank": 3,
+      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "originalTitle": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+      "points": [
+        "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "url": "https://itmedia.co.jp/aiplus/article/2612/28/2000004429",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82MkIzMmVsY0pZdzNUZGhrTFlRdFoyS3JMTWl2WUxxN0lBcHFqS21tMUFLMVo0NWVrMjFjajBEVFh6MlRBUm41OGdRR0hKV0R6bk5NUVJXcmNZY0Q5aEZMbzJRTG9wUF9aN3pPRA?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/aiplus/article/2612/28/2000004429",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE82MkIzMmVsY0pZdzNUZGhrTFlRdFoyS3JMTWl2WUxxN0lBcHFqS21tMUFLMVo0NWVrMjFjajBEVFh6MlRBUm41OGdRR0hKV0R6bk5NUVJXcmNZY0Q5aEZMbzJRTG9wUF9aN3pPRA?oc=5"
+      ],
+      "eventTitles": [
+        "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+        "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年 - ITmedia"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-newsradio-1040-who-e2140c4f6e4767b6e161",
+      "rank": 4,
+      "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
+      "originalTitle": "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
+      "summary": "Bernie Sanders Calls For AI Regulation And Cooperation With China newsradio 1040 who",
+      "points": [
+        "Bernie Sanders Calls For AI Regulation And Cooperation With China newsradio 1040 who",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "newsradio 1040 who",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-27T18:17:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExTRktMUjBnNGhXczVwMzVDNEFZcjBrWmxCYUtfY2MzMTR4bW1PNUZYbHBMNnlDYVhQaU9mOWV6Zm51cTZTOFNFUHlMblo0ZVA5UTN2dllLUHFXcmZjSjlaRFRZM3lrNVpacDJ6RkVwOHZqRHN3OHV3eGhaM29KMHM0LS1WV25rbmdObUZCdzFKUGpwcnByUHl3RV9uVVJjR0pBYVotWkc5NjlZUnk5SlJqaw?oc=5",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "106.7 Lite FM",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG11bHlBeVdpUnVBU2R5Z0NoZi1lWGtJOVh0RkpfRkhqOFNSV0ZzZElhYnF3b1VRR3lfb3hJMXF1OWhBakQ0eHZYdlp6VC12Y0tQUGVPZy1VWjNnMkg2eHZ1VFFzSl9BbktUWWM3cU5ZVHhrNG9ZOS1tMVFhTC1pQVdqcEZaeVlkSkxtaldwT1FZN2o5VW0wUGVYZjBuM2xYR0s3N2hGaWlKbzdSZGw2eQ?oc=5"
+        },
+        {
+          "name": "93.7 KRQ",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFQ5S01UaEpvS1UzUl9xTDNDVXgzVHZPb2p1LURGcURUdFJqVFRpamdOeGNmYlNITmNuWmN2MS1tQ3ptWVFmMGJEaDk0QlFfYWFxYjdFdjFpT2NSM3ZLTGl3UnRSbUM0UjRMQkFPQTZ5d3FYRHN1cUg2WFZPUFcycjZkTzZQRFhac0pSUUdyVlZZZkl4eThNTU1iNXZvMV9xMUUxZWk5YWVqZlNW?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExTRktMUjBnNGhXczVwMzVDNEFZcjBrWmxCYUtfY2MzMTR4bW1PNUZYbHBMNnlDYVhQaU9mOWV6Zm51cTZTOFNFUHlMblo0ZVA5UTN2dllLUHFXcmZjSjlaRFRZM3lrNVpacDJ6RkVwOHZqRHN3OHV3eGhaM29KMHM0LS1WV25rbmdObUZCdzFKUGpwcnByUHl3RV9uVVJjR0pBYVotWkc5NjlZUnk5SlJqaw?oc=5",
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG11bHlBeVdpUnVBU2R5Z0NoZi1lWGtJOVh0RkpfRkhqOFNSV0ZzZElhYnF3b1VRR3lfb3hJMXF1OWhBakQ0eHZYdlp6VC12Y0tQUGVPZy1VWjNnMkg2eHZ1VFFzSl9BbktUWWM3cU5ZVHhrNG9ZOS1tMVFhTC1pQVdqcEZaeVlkSkxtaldwT1FZN2o5VW0wUGVYZjBuM2xYR0s3N2hGaWlKbzdSZGw2eQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFQ5S01UaEpvS1UzUl9xTDNDVXgzVHZPb2p1LURGcURUdFJqVFRpamdOeGNmYlNITmNuWmN2MS1tQ3ptWVFmMGJEaDk0QlFfYWFxYjdFdjFpT2NSM3ZLTGl3UnRSbUM0UjRMQkFPQTZ5d3FYRHN1cUg2WFZPUFcycjZkTzZQRFhac0pSUUdyVlZZZkl4eThNTU1iNXZvMV9xMUUxZWk5YWVqZlNW?oc=5"
+      ],
+      "eventTitles": [
+        "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
+        "Bernie Sanders Calls For AI Regulation And Cooperation With China - 106.7 Lite FM",
+        "Bernie Sanders Calls For AI Regulation And Cooperation With China - 93.7 KRQ"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203724",
+      "rank": 5,
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "points": [
+        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "impactScore": 63,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+      ],
+      "eventTitles": [
+        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-atmarkit-itmedia-co-jp-ait-articles-2612-28-news019-html",
+      "rank": 6,
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "originalTitle": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "summary": "2026�N�Ɍ��J���ꂽ�L���̒�����A�uAI�v����œ��ɒ��ڂ��ꂽ10�{�������L���O�`���ŏЉ�܂��B�����ǎ҂̊֐S���������̂ł��傤���B",
+      "points": [
+        "2026�N�Ɍ��J���ꂽ�L���̒�����A�uAI�v����œ��ɒ��ڂ��ꂽ10�{�������L���O�`���ŏЉ�܂��B�����ǎ҂̊֐S���������̂ł��傤���B",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "impactScore": 62,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+      ],
+      "eventTitles": [
+        "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-28-2000004409",
+      "rank": 7,
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "originalTitle": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+      "points": [
+        "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "url": "https://itmedia.co.jp/aiplus/article/2612/28/2000004409",
+      "impactScore": 62,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://itmedia.co.jp/aiplus/article/2612/28/2000004409"
+      ],
+      "eventTitles": [
+        "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-kn-itmedia-co-jp-kn-article-2612-28-2000004416",
+      "rank": 8,
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "originalTitle": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+      "points": [
+        "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416",
+      "impactScore": 62,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416"
+      ],
+      "eventTitles": [
+        "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203711",
+      "rank": 9,
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "points": [
+        "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal informat",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+      ],
+      "eventTitles": [
+        "Asia-Pacific ends 2026 on high cyber alert"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-27-2000004423",
+      "rank": 10,
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "originalTitle": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "points": [
+        "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Scre",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/27/2000004423",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/27/2000004423"
+      ],
+      "eventTitles": [
+        "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究"
+      ]
+    }
+  ]
+}
