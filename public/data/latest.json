@@ -1,173 +1,244 @@
 {
-  "edition": "2026-12-28T06:30:00+09:00",
-  "generatedAt": "2026-12-28T01:28:22.662Z",
-  "periodStart": "2026-12-25T13:28:22.662Z",
+  "edition": "2026-12-29T06:30:00+09:00",
+  "generatedAt": "2026-12-29T03:52:28.905Z",
+  "periodStart": "2026-12-26T15:52:28.905Z",
   "status": "live",
   "checkedSources": 43,
   "successfulSources": 39,
-  "freshSources": 37,
+  "freshSources": 36,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 11,
-  "candidateCount": 1012,
+  "candidateCount": 579,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-28-2000004449",
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-marble-world-model",
       "rank": 1,
-      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "originalTitle": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "title": "Marble: A Multimodal World Model",
+      "originalTitle": "Marble: A Multimodal World Model",
+      "summary": "Marble, our frontier multimodal world model, is available to everyone starting today",
       "points": [
-        "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+        "Marble, our frontier multimodal world model, is available to everyone starting today",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-27T22:58:56.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/28/2000004449",
-      "impactScore": 80,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZHMza2hEQW9RSTBHVlYtcDlnRlo2MUJIcWY2cG9EaUt2S25BSUJ5ZTdzMklCNjluN0hmVzVXRzhRTjcxZUNSeHZ1X1YxYS0xdXo3My1GVWhGVVhFVTc0X3dUQUxuVmRBbXc?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://itmedia.co.jp/news/article/2612/28/2000004449",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZHMza2hEQW9RSTBHVlYtcDlnRlo2MUJIcWY2cG9EaUt2S25BSUJ5ZTdzMklCNjluN0hmVzVXRzhRTjcxZUNSeHZ1X1YxYS0xdXo3My1GVWhGVVhFVTc0X3dUQUxuVmRBbXc?oc=5"
-      ],
-      "eventTitles": [
-        "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
-        "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策 - ITmedia"
-      ]
-    },
-    {
-      "id": "google-deepmind-https-deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini-",
-      "rank": 2,
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Google DeepMindが公開した生成AI関連の最新情報です。",
-      "points": [
-        "公開情報の詳細は、配信元の原文リンクから確認できます。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Google DeepMind",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
       "sourceType": "official",
-      "category": "モデル",
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "impactScore": 76,
+      "category": "研究",
+      "publishedAt": "2026-12-28T20:37:06.230Z",
+      "url": "https://worldlabs.ai/blog/marble-world-model",
+      "impactScore": 74,
       "impactLabel": "大",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZktuak9jUkhaazRzQnRaNzl0R1RTeHBxb01DWGVrc1B4LWdINldwQXc4bXN3MjE1T3VBNlI4NVpQY01QV0Z4bGFjU3JtbEtFTFphbFBEQ3BCZGd1ZDRHbTJ0UnZFX0tndG85cDNrenRrWUM3cWc?oc=5"
-        }
-      ],
+      "verification": "公式発表",
+      "relatedSources": [],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZktuak9jUkhaazRzQnRaNzl0R1RTeHBxb01DWGVrc1B4LWdINldwQXc4bXN3MjE1T3VBNlI4NVpQY01QV0Z4bGFjU3JtbEtFTFphbFBEQ3BCZGd1ZDRHbTJ0UnZFX0tndG85cDNrenRrWUM3cWc?oc=5",
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+        "https://worldlabs.ai/blog/marble-world-model"
       ],
       "eventTitles": [
-        "Google DeepMind Adds Dedicated Guardrails to Gemini to Prevent Codebreaking, Explicitly Bans Misuse - BigGo Finance",
-        "Dedicated cryptanalysis safeguards for Gemini"
+        "Marble: A Multimodal World Model"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-28-2000004429",
-      "rank": 3,
-      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "originalTitle": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-      "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-scenix",
+      "rank": 2,
+      "title": "World Labs Acquires SceniX",
+      "originalTitle": "World Labs Acquires SceniX",
+      "summary": "Advancing Spatial Intelligence for Robotics",
       "points": [
-        "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+        "Advancing Spatial Intelligence for Robotics",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "ITmedia AI+",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-28T20:37:06.230Z",
+      "url": "https://worldlabs.ai/blog/scenix",
+      "impactScore": 72,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/scenix"
+      ],
+      "eventTitles": [
+        "World Labs Acquires SceniX"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-security-2026-12-2026-was-the-year-that-ai-changed-security-fo",
+      "rank": 3,
+      "title": "2026 was the year that AI changed security forever",
+      "originalTitle": "2026 was the year that AI changed security forever",
+      "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented s",
+      "points": [
+        "The biggest security stories of 2026 were dominated by AI.",
+        "In some cases, the AI was being hacked.",
+        "In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Ars Technica",
       "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "url": "https://itmedia.co.jp/aiplus/article/2612/28/2000004429",
-      "impactScore": 66,
+      "category": "安全性",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "impactScore": 71,
       "impactLabel": "中",
       "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82MkIzMmVsY0pZdzNUZGhrTFlRdFoyS3JMTWl2WUxxN0lBcHFqS21tMUFLMVo0NWVrMjFjajBEVFh6MlRBUm41OGdRR0hKV0R6bk5NUVJXcmNZY0Q5aEZMbzJRTG9wUF9aN3pPRA?oc=5"
-        }
-      ],
+      "relatedSources": [],
       "eventUrls": [
-        "https://itmedia.co.jp/aiplus/article/2612/28/2000004429",
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE82MkIzMmVsY0pZdzNUZGhrTFlRdFoyS3JMTWl2WUxxN0lBcHFqS21tMUFLMVo0NWVrMjFjajBEVFh6MlRBUm41OGdRR0hKV0R6bk5NUVJXcmNZY0Q5aEZMbzJRTG9wUF9aN3pPRA?oc=5"
+        "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever"
       ],
       "eventTitles": [
-        "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
-        "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年 - ITmedia"
+        "2026 was the year that AI changed security forever"
       ]
     },
     {
-      "id": "google-news-global-policy-newsradio-1040-who-e2140c4f6e4767b6e161",
+      "id": "world-labs-sitemap-https-worldlabs-ai-blog-taxonomy-of-world-models",
       "rank": 4,
-      "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
-      "originalTitle": "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
-      "summary": "Bernie Sanders Calls For AI Regulation And Cooperation With China newsradio 1040 who",
+      "title": "A Functional Taxonomy of World Models",
+      "originalTitle": "A Functional Taxonomy of World Models",
+      "summary": "Renderers, Simulators, Planners, and the Loop That Connects Them",
       "points": [
-        "Bernie Sanders Calls For AI Regulation And Cooperation With China newsradio 1040 who",
+        "Renderers, Simulators, Planners, and the Loop That Connects Them",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "newsradio 1040 who",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "World Labs",
+      "sourceType": "official",
+      "category": "研究",
+      "publishedAt": "2026-12-28T20:37:06.230Z",
+      "url": "https://worldlabs.ai/blog/taxonomy-of-world-models",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://worldlabs.ai/blog/taxonomy-of-world-models"
+      ],
+      "eventTitles": [
+        "A Functional Taxonomy of World Models"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-aebeae7c3ff6ef67e839929da8c8ff87fcdf28a5",
+      "rank": 5,
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "originalTitle": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology co",
+      "points": [
+        "This post is co-written with Dan DeLauro from WEX.",
+        "When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven.",
+        "For a regulated financial technology company, a shared service account is not an acceptable answer."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore"
+      ],
+      "eventTitles": [
+        "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
+      "rank": 6,
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "originalTitle": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permiss",
+      "points": [
+        "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models.",
+        "Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply.",
+        "Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
+      ],
+      "eventTitles": [
+        "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-varindia-ee43a953c0d533bf8d38",
+      "rank": 7,
+      "title": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks - varindia",
+      "originalTitle": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks - varindia",
+      "summary": "Google DeepMind Updates AI Policy to Address Cryptography Security Risks varindia",
+      "points": [
+        "Google DeepMind Updates AI Policy to Address Cryptography Security Risks varindia",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "varindia",
       "sourceType": "media",
-      "category": "政策・社会",
-      "publishedAt": "2026-12-27T18:17:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExTRktMUjBnNGhXczVwMzVDNEFZcjBrWmxCYUtfY2MzMTR4bW1PNUZYbHBMNnlDYVhQaU9mOWV6Zm51cTZTOFNFUHlMblo0ZVA5UTN2dllLUHFXcmZjSjlaRFRZM3lrNVpacDJ6RkVwOHZqRHN3OHV3eGhaM29KMHM0LS1WV25rbmdObUZCdzFKUGpwcnByUHl3RV9uVVJjR0pBYVotWkc5NjlZUnk5SlJqaw?oc=5",
-      "impactScore": 64,
+      "category": "安全性",
+      "publishedAt": "2026-12-28T12:23:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
+      "impactScore": 69,
       "impactLabel": "中",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "106.7 Lite FM",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG11bHlBeVdpUnVBU2R5Z0NoZi1lWGtJOVh0RkpfRkhqOFNSV0ZzZElhYnF3b1VRR3lfb3hJMXF1OWhBakQ0eHZYdlp6VC12Y0tQUGVPZy1VWjNnMkg2eHZ1VFFzSl9BbktUWWM3cU5ZVHhrNG9ZOS1tMVFhTC1pQVdqcEZaeVlkSkxtaldwT1FZN2o5VW0wUGVYZjBuM2xYR0s3N2hGaWlKbzdSZGw2eQ?oc=5"
+          "name": "Trak.in",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjJzU1BITk9wRXd0UzVoVHp2MDViNk5XN3F1MFg0VGt0aWZqSVM5V0VoVER4Y2huWFZWN0RuSWxCNGpTM1dGRDRZSFRXSXplb3cxTkRRSnFDaERTVldyTHJsQ2c0UEdDck5EMXFRSzhhMU8xRFVJME1jdGF5QzJqWUhZdWRlU1dfLWFtRk1LRDc?oc=5"
         },
         {
-          "name": "93.7 KRQ",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFQ5S01UaEpvS1UzUl9xTDNDVXgzVHZPb2p1LURGcURUdFJqVFRpamdOeGNmYlNITmNuWmN2MS1tQ3ptWVFmMGJEaDk0QlFfYWFxYjdFdjFpT2NSM3ZLTGl3UnRSbUM0UjRMQkFPQTZ5d3FYRHN1cUg2WFZPUFcycjZkTzZQRFhac0pSUUdyVlZZZkl4eThNTU1iNXZvMV9xMUUxZWk5YWVqZlNW?oc=5"
+          "name": "OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2trd2R0U21IaWQzMUltOHpUSTFKMk9LdXlKaUVwMlpZNThtNzNFWnQ0Q1Q0aGZHWWxaZ0hQYUo2OTd3T1I3UnBLbXJlY0E1Qm9nSUZial83YjZyV093SVNqN1NiWHE3MW8xXzlxS1ZXY242Y1VFU3dDTEMtTkx3S241WjJpZEI3OV9xcFJnU0xyczhiWXJGRm1YVnlNZk9hVWh3X2xFM1RsNlJOQU84U2Vyc2Zmb3JZZ2JEaEYwc3Y0UF9UQ2UyMDNNWVcwQk5nNnczbDhWTjBDWVNtMDBYdGVmTW9LU0R3V01KMTIwWlJxR0UxY1ZScXFR?oc=5"
+        },
+        {
+          "name": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UQk9IRXlRSUtwcDQ1MU52dU12MGlqTTg1OXNCRm9TM2FTU2ZmOHlVdlRxZTBOc25XR0FXbXgyRTlEaXdVSmdudDItbGJiUTl1blZtRHVXenhFMHZPaDFURFhGeU1WV0xLN1ZNeHd1U3VtOXRYdUpSMWxxWlZmLVE?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTExTRktMUjBnNGhXczVwMzVDNEFZcjBrWmxCYUtfY2MzMTR4bW1PNUZYbHBMNnlDYVhQaU9mOWV6Zm51cTZTOFNFUHlMblo0ZVA5UTN2dllLUHFXcmZjSjlaRFRZM3lrNVpacDJ6RkVwOHZqRHN3OHV3eGhaM29KMHM0LS1WV25rbmdObUZCdzFKUGpwcnByUHl3RV9uVVJjR0pBYVotWkc5NjlZUnk5SlJqaw?oc=5",
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG11bHlBeVdpUnVBU2R5Z0NoZi1lWGtJOVh0RkpfRkhqOFNSV0ZzZElhYnF3b1VRR3lfb3hJMXF1OWhBakQ0eHZYdlp6VC12Y0tQUGVPZy1VWjNnMkg2eHZ1VFFzSl9BbktUWWM3cU5ZVHhrNG9ZOS1tMVFhTC1pQVdqcEZaeVlkSkxtaldwT1FZN2o5VW0wUGVYZjBuM2xYR0s3N2hGaWlKbzdSZGw2eQ?oc=5",
-        "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFQ5S01UaEpvS1UzUl9xTDNDVXgzVHZPb2p1LURGcURUdFJqVFRpamdOeGNmYlNITmNuWmN2MS1tQ3ptWVFmMGJEaDk0QlFfYWFxYjdFdjFpT2NSM3ZLTGl3UnRSbUM0UjRMQkFPQTZ5d3FYRHN1cUg2WFZPUFcycjZkTzZQRFhac0pSUUdyVlZZZkl4eThNTU1iNXZvMV9xMUUxZWk5YWVqZlNW?oc=5"
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGo0VUp5bTZ6SFd5S3VyS19pMjdHclh4Ukw5MFhkZ2NyN0NOMnp0RnQ3OGowcTdDYmRfN1dQTndFTmxLSUUyaEVKS0QzME0ySzl0LWZHd1FwSEVTSkx6UFkyZUVxMmd4TC1FWlUyRTBhNE9kb0h0U3hrYi00dmpaVWNpZFRCMmw4WDI3a1VIdU9MWDZqWXg3bENwUXQ3a1NyMDM4Uw?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjJzU1BITk9wRXd0UzVoVHp2MDViNk5XN3F1MFg0VGt0aWZqSVM5V0VoVER4Y2huWFZWN0RuSWxCNGpTM1dGRDRZSFRXSXplb3cxTkRRSnFDaERTVldyTHJsQ2c0UEdDck5EMXFRSzhhMU8xRFVJME1jdGF5QzJqWUhZdWRlU1dfLWFtRk1LRDc?oc=5",
+        "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2trd2R0U21IaWQzMUltOHpUSTFKMk9LdXlKaUVwMlpZNThtNzNFWnQ0Q1Q0aGZHWWxaZ0hQYUo2OTd3T1I3UnBLbXJlY0E1Qm9nSUZial83YjZyV093SVNqN1NiWHE3MW8xXzlxS1ZXY242Y1VFU3dDTEMtTkx3S241WjJpZEI3OV9xcFJnU0xyczhiWXJGRm1YVnlNZk9hVWh3X2xFM1RsNlJOQU84U2Vyc2Zmb3JZZ2JEaEYwc3Y0UF9UQ2UyMDNNWVcwQk5nNnczbDhWTjBDWVNtMDBYdGVmTW9LU0R3V01KMTIwWlJxR0UxY1ZScXFR?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UQk9IRXlRSUtwcDQ1MU52dU12MGlqTTg1OXNCRm9TM2FTU2ZmOHlVdlRxZTBOc25XR0FXbXgyRTlEaXdVSmdudDItbGJiUTl1blZtRHVXenhFMHZPaDFURFhGeU1WV0xLN1ZNeHd1U3VtOXRYdUpSMWxxWlZmLVE?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQm9YTkh5LXhROUhJRjhjZnRUU3ZHZVo4SGo2ZDhfY2ZwMUt1b3gtT2FxRk5DMmx3eUxoanpRcWNkOFEyWXV6Q3BZNWx1WGFzU2VWNmpNT2hueThKZmZEOWFfNjFIODM1MVlwcmg2ZUR5aUI4WG1WaW1nVDRDS2NNcTg3RnlYaXYyZ09ZNFFpTHhUZFVt?oc=5"
       ],
       "eventTitles": [
-        "Bernie Sanders Calls For AI Regulation And Cooperation With China - newsradio 1040 who",
-        "Bernie Sanders Calls For AI Regulation And Cooperation With China - 106.7 Lite FM",
-        "Bernie Sanders Calls For AI Regulation And Cooperation With China - 93.7 KRQ"
+        "Google DeepMind Updates AI Policy to Address Cryptography Security Risks - varindia",
+        "Google DeepMind Adds Safeguards to Gemini Models Over Encryption Risks - Trak.in",
+        "Google Adds Cryptanalysis Safeguards To Gemini 4 Carbon And Neon, Joins Anthropic And OpenAI In Restricting AI Use For Breaking Cryptography - OfficeChai",
+        "GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止 - GIGAZINE",
+        "Google、Gemini 4 CarbonとNeonで暗号解読をブロック - Pasquale Pillitteri"
       ]
     },
     {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3203724",
-      "rank": 5,
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203814",
+      "rank": 8,
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "points": [
-        "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against ",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
@@ -175,83 +246,84 @@
       "source": "TechCrunch",
       "sourceType": "media",
       "category": "安全性",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "impactScore": 63,
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "impactScore": 68,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+        "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
       ],
       "eventTitles": [
-        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+        "AI’s gift to workers in 2027 could be more security holes to patch"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-atmarkit-itmedia-co-jp-ait-articles-2612-28-news019-html",
-      "rank": 6,
-      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "originalTitle": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-      "summary": "2026�N�Ɍ��J���ꂽ�L���̒�����A�uAI�v����œ��ɒ��ڂ��ꂽ10�{�������L���O�`���ŏЉ�܂��B�����ǎ҂̊֐S���������̂ł��傤���B",
+      "id": "google-news-asia-models-biggo-finance-a6440f362438e74917f6",
+      "rank": 9,
+      "title": "DeepSeek Researcher Says Huawei Chips Have Arrived in Bulk, Operator MFU Optimized Above 95% - BigGo Finance",
+      "originalTitle": "DeepSeek Researcher Says Huawei Chips Have Arrived in Bulk, Operator MFU Optimized Above 95% - BigGo Finance",
+      "summary": "DeepSeek Researcher Says Huawei Chips Have Arrived in Bulk, Operator MFU Optimized Above 95% BigGo Finance",
       "points": [
-        "2026�N�Ɍ��J���ꂽ�L���̒�����A�uAI�v����œ��ɒ��ڂ��ꂽ10�{�������L���O�`���ŏЉ�܂��B�����ǎ҂̊֐S���������̂ł��傤���B",
+        "DeepSeek Researcher Says Huawei Chips Have Arrived in Bulk, Operator MFU Optimized Above 95% BigGo Finance",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "ITmedia AI+",
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "BigGo Finance",
       "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "impactScore": 62,
+      "category": "研究",
+      "publishedAt": "2026-12-28T08:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yTUhLUjhIVnFiQnZiazAzZ3JDaTNNdE95Z2lrYUxNUWEtSzZYODhONWU0WHdhUTRra1JHNzdqRklHUzgwb0twaXBlOEVpSTAwQ1dCWU1uQzJIQVYteC1sZzByS3hwZGEtX1lxOVBtdi1VQk9Fc2c?oc=5",
+      "impactScore": 68,
       "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Analytics Insight",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkNabzF6MXJSVi1ndGZlVlRWOHBkeFV2SjJ1WmtwREt2a2pKeVQ3dElrbFM4ZjYya2poaFVQQ3dxUHFQcVFuS0tCQko3Q1EzOHdKaFk4VHpHLS1kV3ByNjd6M3RORWt6Y3JRN2NuZHFQYnRJTnAxeVZfVUJBenVoenNCbEJoN2JlNGJ3NXFnZ0RiYjFjSmkzVnZmaG04MW9Ra0lqRWx4OFZKNksycVY2ZHp6LXNNM1B5ZG5na9IBygFBVV95cUxNdjFWTGdQOEo1UzZELUE5MXBpTmNXVUR6N2EzRVZhRnJxYldMcmlUQTlNNUhMS2dRWGJOd3VzX0VWMHR4V29oSzUxT09rYmhPZk1Yc0NFVy15alkxWG93MWE3YjMyRF8zYWE2YVBoR1l1aFViWmdoV1JVN0ZjMTJPc0NOTHdIRWJaaVFpUEhXUERhMDdSOTJDVDdzVHJpWDNtcW05bWRMN1YxQWdBdk43SGUyQndfUEdWNmxMSkZHRFljUkJmbHZyeDV3?oc=5"
+        },
+        {
+          "name": "KuCoin",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelBDNmxyVGZkX1BrcGZ5cTVsaDRpeTVRaVRJeEUyRkpmM1hwcnJ5RmxsM3cwMVB5QklIWUx3Y0ROdTZRaWlnYzg5Y1FZOXJmS3lCcjl6OUNPRTNialRuWDJhYVNlWllwV2V5MllFeTRCa20zc0tzeTZWQ1VlNFdSc0kzRHRERGtMSThaLXVHSmVXczk5a2cwYw?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5"
+        }
+      ],
       "eventUrls": [
-        "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yTUhLUjhIVnFiQnZiazAzZ3JDaTNNdE95Z2lrYUxNUWEtSzZYODhONWU0WHdhUTRra1JHNzdqRklHUzgwb0twaXBlOEVpSTAwQ1dCWU1uQzJIQVYteC1sZzByS3hwZGEtX1lxOVBtdi1VQk9Fc2c?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkNabzF6MXJSVi1ndGZlVlRWOHBkeFV2SjJ1WmtwREt2a2pKeVQ3dElrbFM4ZjYya2poaFVQQ3dxUHFQcVFuS0tCQko3Q1EzOHdKaFk4VHpHLS1kV3ByNjd6M3RORWt6Y3JRN2NuZHFQYnRJTnAxeVZfVUJBenVoenNCbEJoN2JlNGJ3NXFnZ0RiYjFjSmkzVnZmaG04MW9Ra0lqRWx4OFZKNksycVY2ZHp6LXNNM1B5ZG5na9IBygFBVV95cUxNdjFWTGdQOEo1UzZELUE5MXBpTmNXVUR6N2EzRVZhRnJxYldMcmlUQTlNNUhMS2dRWGJOd3VzX0VWMHR4V29oSzUxT09rYmhPZk1Yc0NFVy15alkxWG93MWE3YjMyRF8zYWE2YVBoR1l1aFViWmdoV1JVN0ZjMTJPc0NOTHdIRWJaaVFpUEhXUERhMDdSOTJDVDdzVHJpWDNtcW05bWRMN1YxQWdBdk43SGUyQndfUEdWNmxMSkZHRFljUkJmbHZyeDV3?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPelBDNmxyVGZkX1BrcGZ5cTVsaDRpeTVRaVRJeEUyRkpmM1hwcnJ5RmxsM3cwMVB5QklIWUx3Y0ROdTZRaWlnYzg5Y1FZOXJmS3lCcjl6OUNPRTNialRuWDJhYVNlWllwV2V5MllFeTRCa20zc0tzeTZWQ1VlNFdSc0kzRHRERGtMSThaLXVHSmVXczk5a2cwYw?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySm41VXNQNnI1V08yUFNUNlVkS0EtWGc5UFFyekk5bUNoWUp5ckdxbFZPMHFXTWVubS1JNGI3OE84SWJBT2liMzZiUXlUZ0RxZzRpT1VXSS04bmZLMUpPbjgtR2h4R3hJUHdmOUVwN0ZZWjlEZ2c?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1h3bjdWQ1BCaTJ4VFVYTTZCekR2b1NnYkxlRTVQaUczT1ZGV0t5T1RvdWJrVGhKN19HR0tPVzBQOFZPVVNpZVhISUFWeVkxS1VhS0w3U18wa1FKbnlvTjJfcmNTaDN3aFZ1ZEliTVdVc01KUmVrMXU4dFhhZjhGM1ptNkdpUXRnNmc1QXJB?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTdQc2NGc0sxc2xIQzNWR3NOWGw4N2lnNENvSHd6QmNobFp2YXJBLUVNdGx3RVM2OEU1ZVRMUWFkWHdmV2ctNjFLc2NMbklNODF6MkZ3Y0hvWldRQm9NamMwQ2l3OExGbGtRWTF0WTFTNUpLNUZQY1NfbTZnWko2eXZTZFBtSHdDRFUtOS0xRXdXYTctVFpQMzZlMUpXOXA5cnJGTy1HekxyM3lYVkoxRTMzdWdiQzJrZ0M5cXB1UEM?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0WVdVYXRyUFpIUlZfN0VXcjkxWW9UM0dtdDlaQVNjS2ZrN1VPZWVod1ZWSkRSS3hnSV9ZTlFwNEhZdDRSRDBkQ2hNT1RFMV9Ld3d6WEFoWUtsQUR2RHVfT2lrV2hENEhHZ0kyVHI5dFRfUmVQZkE?oc=5",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5"
       ],
       "eventTitles": [
-        "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア"
+        "DeepSeek Researcher Says Huawei Chips Have Arrived in Bulk, Operator MFU Optimized Above 95% - BigGo Finance",
+        "DeepSeek, Moonshot AI Embrace Huawei Chips as China Pushes to Cut NVIDIA Dependence - Analytics Insight",
+        "DeepSeek Researcher Predicts AI Will Surpass Humans by 2027 - KuCoin",
+        "DeepSeek Uses Huawei Chips for Model Training for the First Time as China's AI Push Accelerates Away From Nvidia - BigGo Finance",
+        "DeepSeek puts Huawei chips to work training its latest AI model - PRESS Insider",
+        "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO - digitimes",
+        "China's DeepSeek, Moonshot Adopt Huawei Chips to Cut Nvidia Reliance - Asia Business Outlook",
+        "DeepSeek, MiniMax and Moonshot AI post flurry of embodied intelligence job openings as Chinese LLM firms pivot to robotics - BigGo Finance",
+        "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-aiplus-article-2612-28-2000004409",
-      "rank": 7,
-      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
-      "originalTitle": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
-      "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-29-2000004459",
+      "rank": 10,
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "originalTitle": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
       "points": [
-        "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-27T23:00:00.000Z",
-      "url": "https://itmedia.co.jp/aiplus/article/2612/28/2000004409",
-      "impactScore": 62,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://itmedia.co.jp/aiplus/article/2612/28/2000004409"
-      ],
-      "eventTitles": [
-        "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-kn-itmedia-co-jp-kn-article-2612-28-2000004416",
-      "rank": 8,
-      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
-      "originalTitle": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
-      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
-      "points": [
-        "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+        "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネ",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
@@ -259,73 +331,17 @@
       "source": "ITmedia AI+",
       "sourceType": "media",
       "category": "モデル",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416",
-      "impactScore": 62,
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/29/2000004459",
+      "impactScore": 67,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416"
+        "https://itmedia.co.jp/news/article/2612/29/2000004459"
       ],
       "eventTitles": [
-        "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3203711",
-      "rank": 9,
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "points": [
-        "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal informat",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "impactScore": 60,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
-      ],
-      "eventTitles": [
-        "Asia-Pacific ends 2026 on high cyber alert"
-      ]
-    },
-    {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-27-2000004423",
-      "rank": 10,
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "originalTitle": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-      "points": [
-        "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Scre",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/27/2000004423",
-      "impactScore": 60,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://itmedia.co.jp/news/article/2612/27/2000004423"
-      ],
-      "eventTitles": [
-        "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究"
+        "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も"
       ]
     }
   ]
