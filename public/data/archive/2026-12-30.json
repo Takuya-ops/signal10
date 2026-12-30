@@ -1,0 +1,366 @@
+{
+  "edition": "2026-12-30T06:30:00+09:00",
+  "generatedAt": "2026-12-30T02:03:04.931Z",
+  "periodStart": "2026-12-27T14:03:04.931Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 36,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 740,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "github-ai-ml-https-github-blog-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-g",
+      "rank": 1,
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo an",
+      "points": [
+        "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system.",
+        "When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages.",
+        "There, from November 1998, was his own commit adding TCP selective and forward acknowledgements."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "GitHub AI & ML",
+      "sourceType": "official",
+      "category": "安全性",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+      ],
+      "eventTitles": [
+        "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026-",
+      "rank": 2,
+      "title": "60 of our biggest announcements in 2026",
+      "originalTitle": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "points": [
+        "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "モデル",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "impactScore": 78,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
+      ],
+      "eventTitles": [
+        "60 of our biggest announcements in 2026"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-ai-weekly-d3118d5e6a48f74b74b5",
+      "rank": 3,
+      "title": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
+      "originalTitle": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
+      "summary": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly",
+      "points": [
+        "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "AI Weekly",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-29T19:59:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
+      "impactScore": 77,
+      "impactLabel": "大",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn?oc=5"
+        },
+        {
+          "name": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5"
+      ],
+      "eventTitles": [
+        "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
+        "DeepSeek takes 56.3% of OpenRouter tokens as a Tencent model enters top 3 - MLQ.ai",
+        "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw - TechNode",
+        "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40 - shattered.io"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-30-2000004477",
+      "rank": 4,
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "originalTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+      "points": [
+        "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-29T22:29:31.000Z",
+      "url": "https://itmedia.co.jp/news/article/2612/30/2000004477",
+      "impactScore": 74,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://itmedia.co.jp/news/article/2612/30/2000004477",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5"
+      ],
+      "eventTitles": [
+        "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+        "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 - ITmedia"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203609",
+      "rank": 5,
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "originalTitle": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "points": [
+        "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+      ],
+      "eventTitles": [
+        "We dug, we pestered, we published: our favorite scoops of 2026"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-whistler-newspaper-8a572af1568d279004c6",
+      "rank": 6,
+      "title": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
+      "originalTitle": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
+      "summary": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation The Whistler Newspaper",
+      "points": [
+        "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation The Whistler Newspaper",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The Whistler Newspaper",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-30T00:24:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUdCQ1ZiRndXUmNRVzk5RU5ablRnTnJlWEgwSGE5WVJVTWRqUWtoNWdKeGh0UUt1aTUwb1VXU1RNdmR2M2Iyako0Z1NpVFJaZ0gwLWRQSW1qMHpJNHBEOHRoOFhuZWJmNFRhd0ZUdWoxYWZpUXNPTkNQN3hsdTBkeDJVaXJidWFvN2d0N19n?oc=5",
+      "impactScore": 71,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHBxdHpndEVGcFhwUER5VVJvR2VHQk5wUmNHNVhVVTU1TVZiLS10WFYxU3NiOFptak5zMjBHQTVGOHh6LXo5QUJEa2tSSGNsMnAtOUI1dUxfVU9fZUlncm0yTTMxbnlhYnBBVmM4OHBjWUh3TDNhWm1HYXFqSWFIbmFvSXNSa0VxOUkyVXRobWFCWldITnZ5UGlOWWZjWG1EdW5ZbE80anVGUko4WkNZTkgydGZoT2ly?oc=5"
+        },
+        {
+          "name": "ETLegalWorld",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVNvQ2RhVlBWNEU0UExTZUJJMFBZXzV3bzNXTUVrVHJaV1o5bUxwalJsZEJHRHFTVHdpZUJFX0VMWTVZNFFueFhNdVVxZGx1b2FBZ2oyUmZsUnJDX0MydDJmV0ZNZ2p0ODVDcTlLLWlQdWdvMDBuNjJDdENSU3o2UWlMQl9SNXZ6NVVldU95VXZ6YjBKRzUwOFNyd0FNb1J3bFc1d1JTa2g3QVV5dWFtWXM1RTAyMTNtbWFxMkRYcFY1U3PSAcgBQVVfeXFMUE9YSmRHVkVqUzNJNGhfYmZxUHF0MjZ3NW0yUi1TZERXRmJhc1FNaDhSR09BbGxibkpuTzBjcE9QRzd3dUtVeks3YkZjdjc2eXlFSlJDWnNyanZvUXpRXzdwTTNPZi1MVGw5VG5QZTh1TmI4aFB1cm01dEtfUldPR2lZVDYxVHJFQ3JlR0JXX0JScEs5NnlwTHgtUzdvcGNnbTQ0VzlfWVlpNDBiOTIxLUU1ajY4d2JfTU1IUXN0cHdnY1U1OS1pSXU?oc=5"
+        },
+        {
+          "name": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUdCQ1ZiRndXUmNRVzk5RU5ablRnTnJlWEgwSGE5WVJVTWRqUWtoNWdKeGh0UUt1aTUwb1VXU1RNdmR2M2Iyako0Z1NpVFJaZ0gwLWRQSW1qMHpJNHBEOHRoOFhuZWJmNFRhd0ZUdWoxYWZpUXNPTkNQN3hsdTBkeDJVaXJidWFvN2d0N19n?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHBxdHpndEVGcFhwUER5VVJvR2VHQk5wUmNHNVhVVTU1TVZiLS10WFYxU3NiOFptak5zMjBHQTVGOHh6LXo5QUJEa2tSSGNsMnAtOUI1dUxfVU9fZUlncm0yTTMxbnlhYnBBVmM4OHBjWUh3TDNhWm1HYXFqSWFIbmFvSXNSa0VxOUkyVXRobWFCWldITnZ5UGlOWWZjWG1EdW5ZbE80anVGUko4WkNZTkgydGZoT2ly?oc=5",
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVNvQ2RhVlBWNEU0UExTZUJJMFBZXzV3bzNXTUVrVHJaV1o5bUxwalJsZEJHRHFTVHdpZUJFX0VMWTVZNFFueFhNdVVxZGx1b2FBZ2oyUmZsUnJDX0MydDJmV0ZNZ2p0ODVDcTlLLWlQdWdvMDBuNjJDdENSU3o2UWlMQl9SNXZ6NVVldU95VXZ6YjBKRzUwOFNyd0FNb1J3bFc1d1JTa2g3QVV5dWFtWXM1RTAyMTNtbWFxMkRYcFY1U3PSAcgBQVVfeXFMUE9YSmRHVkVqUzNJNGhfYmZxUHF0MjZ3NW0yUi1TZERXRmJhc1FNaDhSR09BbGxibkpuTzBjcE9QRzd3dUtVeks3YkZjdjc2eXlFSlJDWnNyanZvUXpRXzdwTTNPZi1MVGw5VG5QZTh1TmI4aFB1cm01dEtfUldPR2lZVDYxVHJFQ3JlR0JXX0JScEs5NnlwTHgtUzdvcGNnbTQ0VzlfWVlpNDBiOTIxLUU1ajY4d2JfTU1IUXN0cHdnY1U1OS1pSXU?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjA4UFdwQ1RRY0UtZVY5MjlnR3lrNDhMUEpQZzdZUHdaeTNBa2hnaDl3SFRsOW9SNzlSMkJCbjV3V3BoQlVFaFI3czFOZzZUMkZVRGluOU1IM3JOQTN6RGdleS1NNEtQYWdNdlc0X05vTC1haV92LTBFUlo4TlI3MUZ3WDA0Q0FlMS1SUDQ2SlpQLWpZa0s0QnFiYU9UQnhKZlBtY0hXZEZ4UQ?oc=5"
+      ],
+      "eventTitles": [
+        "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
+        "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - The Business Times",
+        "Musk, Zuckerberg, Altman to face US Congress AI hearing - ETLegalWorld",
+        "Musk, Zuckerberg, and Altman to Face Congress Over the Future of AI Regulation - Barron's",
+        "Musk, Zuckerberg and Altman to testify before US Congress on AI regulation - BGNES"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-29-advent-calendar-retrospective-",
+      "rank": 7,
+      "title": "Datasette video advent calendar retrospective",
+      "originalTitle": "Datasette video advent calendar retrospective",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ",
+      "points": [
+        "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026.",
+        "I recorded 22 of these videos and Alex Garcia made the other 3.",
+        "Here's a retrospective on the Datasette advent calendar project."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+      ],
+      "eventTitles": [
+        "Datasette video advent calendar retrospective"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
+      "rank": 8,
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "originalTitle": "Reuse Layer: What compounds when AI engineers leave the room",
+      "summary": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, ",
+      "points": [
+        "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days.",
+        "The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, not only the one who did the work",
+        "In practice, when engineers rotate off, most of what they learned leaves with them."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-29T16:52:04.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room"
+      ],
+      "eventTitles": [
+        "Reuse Layer: What compounds when AI engineers leave the room"
+      ]
+    },
+    {
+      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026-",
+      "rank": 9,
+      "title": "The latest AI news we announced in December 2026",
+      "originalTitle": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "points": [
+        "Here are Google’s latest AI updates from December 2026",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "Google AI",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "impactScore": 69,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+      ],
+      "eventTitles": [
+        "The latest AI news we announced in December 2026"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-fello-ai-CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenF",
+      "rank": 10,
+      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+      "originalTitle": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
+      "points": [
+        "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "Fello AI",
+      "sourceType": "media",
+      "category": "研究",
+      "publishedAt": "2026-12-29T10:41:09.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
+      "impactScore": 67,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "remio",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5"
+        },
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5",
+        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZGI0OF9CLWRFU1VZNWVFUWR2YkZ2TXpPdEJiaEhkaHo2OGp4RnZlYVptMk16blgtQXNocHMxZWh1UjRWWm43cXVMSl9GZ29NVDFyelZtMDNBbkVaZ21fZlVLRkxOWjA5b3VUZGRxWFBJUGNf?oc=5"
+      ],
+      "eventTitles": [
+        "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+        "DeepSeek Agent Arena Result Puts V4.1-Flash Second - remio",
+        "Nutlope reports 1,200+ tokens a second with DeepSeek V4.1 Flash Fast - Digg",
+        "Mystery AI model suspected to be DeepSeek V4 is revealed to be from Xiaomi - DD News",
+        "LLaDA3.0-Live vs DeepSeek V4.1 Pro: no model card exists - OrcaRouter"
+      ]
+    }
+  ]
+}
