@@ -1,365 +1,387 @@
 {
-  "edition": "2026-12-30T06:30:00+09:00",
-  "generatedAt": "2026-12-30T02:03:04.931Z",
-  "periodStart": "2026-12-27T14:03:04.931Z",
+  "edition": "2026-12-31T06:30:00+09:00",
+  "generatedAt": "2026-12-31T01:51:14.118Z",
+  "periodStart": "2026-12-28T13:51:14.118Z",
   "status": "live",
   "checkedSources": 43,
-  "successfulSources": 39,
-  "freshSources": 36,
+  "successfulSources": 40,
+  "freshSources": 37,
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 11,
-  "candidateCount": 740,
+  "candidateCount": 1100,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "github-ai-ml-https-github-blog-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-g",
+      "id": "google-news-asia-models-arageek-6404083fc04a043068c8",
       "rank": 1,
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo an",
+      "title": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits - Arageek",
+      "originalTitle": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits - Arageek",
+      "summary": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits Arageek",
       "points": [
-        "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system.",
-        "When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages.",
-        "There, from November 1998, was his own commit adding TCP selective and forward acknowledgements."
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "GitHub AI & ML",
-      "sourceType": "official",
-      "category": "安全性",
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "impactScore": 78,
-      "impactLabel": "大",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
-      ],
-      "eventTitles": [
-        "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
-      ]
-    },
-    {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026-",
-      "rank": 2,
-      "title": "60 of our biggest announcements in 2026",
-      "originalTitle": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "points": [
-        "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits Arageek",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Google AI",
-      "sourceType": "official",
-      "category": "モデル",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "impactScore": 78,
-      "impactLabel": "大",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"
-      ],
-      "eventTitles": [
-        "60 of our biggest announcements in 2026"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-ai-weekly-d3118d5e6a48f74b74b5",
-      "rank": 3,
-      "title": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
-      "originalTitle": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
-      "summary": "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly",
-      "points": [
-        "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw AI Weekly",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "AI Weekly",
+      "source": "Arageek",
       "sourceType": "media",
-      "category": "政策・社会",
-      "publishedAt": "2026-12-29T19:59:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
-      "impactScore": 77,
-      "impactLabel": "大",
+      "category": "モデル",
+      "publishedAt": "2026-12-30T22:13:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
+      "impactScore": 87,
+      "impactLabel": "特大",
       "verification": "複数ソース",
       "relatedSources": [
+        {
+          "name": "Asianet Newsable",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pQmlFOG9KVlE4ZlhRdmRFaTZCYnZVY1BRWTNYNzVXRlRnQVFHa1NIdlVXQ3BvNms2Z2xsQTd4UDYwdw?oc=5"
+        },
         {
           "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5"
-        },
-        {
-          "name": "TechNode",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn?oc=5"
-        },
-        {
-          "name": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXRaZkxBMnBaRUF2TTBPcVViYW1zLUZoYmlWVkNKaVJKaTN2aHhQX0xKLW81b1Q3MEpKaWFEdzJEenVNV3lKMlFQendNWGJ0R3lVVGNuY2Q5Q0MtM2hka185eWVkVEdiMFZxLVd1OVkxTXZoX3VKMXpiZ3cyVV8zWW5fSC1lV1VoRFhnUmVZdUNOVnc?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlFzV21fNVJTOU9waS0yNTVmLVlKX2dvTFVBeElYVGlxZWU4eVFGRHBfdTctdmxUWnduTEZuVWUtWlBMYUtKaVctNUNwRzgtUm51ZU0yRFE4STUyeDBIdmhCZWJKMlZUT0ltaENEa1Z1eGRXUjdrUWFERURJVDA0R3k2elRpVnNoWk9IZDU1VXZ6QQ?oc=5",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3Z6bTBMNUpySTdMdWlxWXVtNnN6b1JFUkNjc0xwREUwSHNhMkRwVUV5UnQ4M1poX1g4MFFLVjB4TEZDQjlqSG9DUkUwallsTlFWcnhmckFXWTF2TkRFRXNmN0U1b2dLUndRSTNtZEFDXzRacVN0bXJtSmFMcHdNS1piWTRfbVVFbzM1Yk83Tmtvd2RuM0h3?oc=5",
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxPNnI0MFBTX09SR2xoT2xmc3Jjakl4dGZ5X0RnSThwTU9Xa05nVURSR01aSVRobWUwYlRPSzdHRDlhMnRaeU9pdnVwXzhHMzJkYng2R1MxckwxVnVFYjhBY1dndDUwVWVaNlRYRTd6UjZKWTZSNjlXSUpUQm9PbXM5NVN5WXNJZkl4MUF2Q0FqTU92OUpicjBLd2JmX0pGMEdJalpVMFRJVkpSb0ozY0tucDhlbFJZV2pMdDhn?oc=5",
-        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkhReVdhTkNhX3JSUEREcnV2bXRkblJMSE9yeURSaHBiMndyZzd6TFV6QWQ0T0k2dVg5aWZMQkpFNS1wa2R6dDh2REZ4eEx1VlA3TTVHM1ZZNDFOcWNWOVdjb2JrVEFqWUVZdkFTaDZYU0ppYmNNRFY5ZzRSVm1oMWx1dnFjbVFoYzVrVTY3eHAzT01od08ydzFZanlwVEN2TE5qbE5kWXlqa0JXZ0ZiTUh3ZGU5elc0U0pweUNKa2ZKUkJQNzYxNmVia1VqQdIB0wFBVV95cUxQSWNCd1NjcWR6OHF0REQtLXI1Zm1pWEJZQnRLS25YbktTYUs5aXlfRjJLaS12cFpxLTZYSWczcmJNbFJQa1VrWHZfLUo0UUs1Q3pyR1AwQTdnME1QWEhBbUUtTUdSeW5NLXI3djJxNlBOcFBfeFQ1ZUJJMVNYZmRGWC1TN0NGTllHZS1YLTlpVUZTYkthVnRwa0VVR2IycjR3UHZYdkUzNXN3cVpINTE3ZV96VE9jejJoZDNzWUR4SlJSdWpDdTl6dnl3TTVnZDZFNnIw?oc=5",
+        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pQmlFOG9KVlE4ZlhRdmRFaTZCYnZVY1BRWTNYNzVXRlRnQVFHa1NIdlVXQ3BvNms2Z2xsQTd4UDYwdw?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXRaZkxBMnBaRUF2TTBPcVViYW1zLUZoYmlWVkNKaVJKaTN2aHhQX0xKLW81b1Q3MEpKaWFEdzJEenVNV3lKMlFQendNWGJ0R3lVVGNuY2Q5Q0MtM2hka185eWVkVEdiMFZxLVd1OVkxTXZoX3VKMXpiZ3cyVV8zWW5fSC1lV1VoRFhnUmVZdUNOVnc?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSzlPaHB1dV9vWFppLUxBbDhSZUZmUkRFeTlqUThlYWJrcV9zN3VLRWJNSXpfNFVnZnhVakFmWVlQYkdwSDhhaE4zS242U3JaeWM2NVdmQTlCT2hJWDQ2bE5PNEM2M0VKWURLTkpwLXFGVWFtNmNpMmZOYkpsNTVTVjd5MF9ydUx0aGxOcjJhUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb00zZGYtVkd2bkFWMTMwYlhZR1d2YlpvcG44X1Bzd2xaU05MNGpwRUZES2Npd3Y0d01raDdma2JreWZsZU91M0xxT2VSUkwzRW9MWTBKNXlXZTFua21mVk5JNkxJRWF4YXpaUFpRZHh3SXlPbUlKQ1JfZ2RTUk5YeVVR?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2NlF1Yll4UVNaRUZocjVMRDJtTGdTcmNCcjRtSm9XYjZHZU5CaHBXQXI2X2V0MG5LRGx4VUlDOVFEekVDQkt0QlU2VQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pU1NLVnctSXJVMEU3NmpnRmR6aWRwb3I0TXN2OUllbEdFU3NSaEJHZVRqbWgzOFJiWDhJ?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUpWR05SdXprMDF0Y3Z3cUEzaUNFVnc5d1VtMVpfSDZrVnR2Z0VGbVBGS1E5RGpJZ08tNi01Qkg3UDIzVGNOOXU0TlliWVhhSElES1lmTktnN2w4TkN4T2lsR2lEUWtFRkpFMlpHb29vWmNrdVczcjlBSEJFamh4UlZYTlk?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmaDc2LWdnNGdfR2E3dWc0UkhUcURUN2lXcHVtRHc3SWxnZ3F3aTVabzhLMzFLelJaR09LY05ILUM1a1F1R0QyMkt6aFVVR002YzN1bEt3eDBfLXhTdDhPajQ3NzlWRDdpOXJEaGt4bFFDVlZKeFc1RnNB?oc=5",
+        "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVhiN2UxY25MVkNnX1dzVjlxeXFZNVVvQUlzRU1CTmg2WVpmVGZ4c1lQc3ROTmk4ekRXZGxIOHhyRUo1MXJQNXZwWDlWcnl6aFlyend0OHhmamFXaXZLNHlTWkxYb2I4NHlqRTl0eWViQWxyX0tqb215RFRzTTRVWF91TTlfTjVRTXEyelFSNkhHQnFZYndoclZOMXFNTHhkQUp4dl9sWFk?oc=5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVy1IRVVYcG5hMlFwQlhYVzVGLXB5NTJVMWtfcndPRDFYTHA5TDRrS0x0amhuNDd3NEZiMFNENGNvb3lsYV9UMTZzdUQ0cGF6U3hZanJQZG9CbEtMMXNoOHczX3hSODB5Z0w4b0JzbXp0MzY3SVRtUm4yV3lsbmM?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CYUtSWUFNOWZMUWJSTG9QY2tVYmVRQ3pWMDRTcWZSZjB3LUJaVXZKUlFLMlYzTWZnTXkxb19CVFI0Vl9xZ1NueUNheENJYjlXanhpd3VieWJFdnRtV3BYZDdMNGxWVHl1NlptcENaODZTTWc?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vR2dfWXUzZG9yMi1QQWk3RjMzeFFpMmtsTWhzZTJkR0ZKMHNsT1JweE5COG13czRfSFZFaWJiMkItZzdiUkpPV0VoVmpHYWZ3bmg1YXhtQmtnemd2bEJVNVFmazRDRTVtY2xQUnNKSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZUhjYkVJZWlEQm1RS05yRDRBODBZbFJTeHdjRVpwUmxTZGZMTHZRbzNKc2lOOTZNUEZjNVZkUkg2dFEzQUc3YlNaTnJESzVBX1RJWXJDR3drbjF6cEpCSmhNMjFTX2lQci1HZDNkWmpWY1E?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSm54dFcwaXpGNUxsRFRrY0dMd1ZFQmVFeUVCNHlfRVFPRE5CVjl2WUxXeW1UMm1odjd1U3JaZk1VQ0QxYmxBX2xWaXl1STZUcWxJZzRQMTZJMFVNb1BVRUdhc3lMRmxKa1dJMEtFUWI?oc=5",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
+        "https://arxiv.org/abs/2612.05890",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZkZHaUVOUm5nZDBZMVh4N0RzVVJPa1BRSDFJX2h1aVlELWNLb0FheDBhNDBrMzRSTnJ1ZmFNS0tXd1cxWEdWUVZ6N1RJc1JCXzl5Mi1CRmNTekVsWF96ajQxRkxaZjBiczNUVEpRSDIxR3ctOXBBZnJQZzBKOXhabm1ybXRIZ1lMN2hhWVh2RXdyMDBG?oc=5"
       ],
       "eventTitles": [
-        "Tencent Beta-Tests AI-Agent Cloud Drive for DeepSeek, OpenClaw - AI Weekly",
-        "DeepSeek takes 56.3% of OpenRouter tokens as a Tencent model enters top 3 - MLQ.ai",
-        "Tencent begins testing cloud storage built for AI agents, including DeepSeek and OpenClaw - TechNode",
-        "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40 - shattered.io"
+        "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits - Arageek",
+        "Alibaba Launches Qwen-Image-3.5 for Advanced Generative AI Capabilities - Asianet Newsable",
+        "Qwen-Image-3.5 elbows into a tie for third in Arena’s Image Edit rankings - Digg",
+        "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits - MLQ.ai",
+        "Qwen-Image-3.5 Maintains Image Consistency - Brief IA",
+        "Alibaba releases Qwen Image 3.5, an AI that creates and edits images - Pasquale Pillitteri",
+        "Qwen Image 3.5: Price, Access and the 100-Edit Claim Explained - Fello AI",
+        "Qwen-Image-3.5: 100 edits without drift - Howl.Link",
+        "Alibaba’s Qwen-Image-3.5 Targets Consistency Beyond 100 Edits - Unite.AI",
+        "Alibaba’s (BABA) New Image AI Makes 100 Photo Edits for $2 - FourWeekMBA",
+        "Alibaba says Qwen-Image-3.5 keeps image details intact across long editing chains - Crypto Briefing",
+        "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+        "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits - The Decoder",
+        "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits - The Defiant",
+        "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains - Emergent",
+        "Qwen-Image-3.5: 100+ Edit Rounds, 1481 Arena Score - explainx.ai",
+        "Qwen-Image-3.5 Ranks #5 for Image Editing: Price & Specs - OrcaRouter",
+        "Qwen-Image-3.5 vs Nano Banana 3: Cheaper Editor or Better? - OrcaRouter",
+        "Qwen-Image-3.5 vs Qwen-Image-3.0: 126 Elo More at 40% of the Price - OrcaRouter",
+        "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing - MarkTechPost",
+        "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion - BigGo Finance",
+        "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model - GuruFocus",
+        "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+        "CodeWM-RL Trains Qwen3.5-9B to Match DeepSeek-V3 on World Models - AI Weekly"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-news-article-2612-30-2000004477",
-      "rank": 4,
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "originalTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+      "id": "aws-machine-learning-d648ddeb83fbe3c5786c464d7e5c9f1eb1217d2e",
+      "rank": 2,
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "originalTitle": "Dropbox transforms product launch process with AWS Quick",
+      "summary": "Dropbox, a file sharing and collaboration company serving over 700 million registered users, used AWS Quick to transform the product launch process for its product teams. Content for each launch spanned more than 20 systems, including JIRA, Confluence, Figma, ",
       "points": [
-        "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "ITmedia AI+",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-29T22:29:31.000Z",
-      "url": "https://itmedia.co.jp/news/article/2612/30/2000004477",
-      "impactScore": 74,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://itmedia.co.jp/news/article/2612/30/2000004477",
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5"
-      ],
-      "eventTitles": [
-        "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-        "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 - ITmedia"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3203609",
-      "rank": 5,
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "originalTitle": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "points": [
-        "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "安全性",
-      "publishedAt": "2026-12-29T23:23:56.000Z",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "impactScore": 73,
-      "impactLabel": "大",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
-      ],
-      "eventTitles": [
-        "We dug, we pestered, we published: our favorite scoops of 2026"
-      ]
-    },
-    {
-      "id": "google-news-global-policy-the-whistler-newspaper-8a572af1568d279004c6",
-      "rank": 6,
-      "title": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
-      "originalTitle": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
-      "summary": "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation The Whistler Newspaper",
-      "points": [
-        "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation The Whistler Newspaper",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "The Whistler Newspaper",
-      "sourceType": "media",
-      "category": "政策・社会",
-      "publishedAt": "2026-12-30T00:24:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUdCQ1ZiRndXUmNRVzk5RU5ablRnTnJlWEgwSGE5WVJVTWRqUWtoNWdKeGh0UUt1aTUwb1VXU1RNdmR2M2Iyako0Z1NpVFJaZ0gwLWRQSW1qMHpJNHBEOHRoOFhuZWJmNFRhd0ZUdWoxYWZpUXNPTkNQN3hsdTBkeDJVaXJidWFvN2d0N19n?oc=5",
-      "impactScore": 71,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHBxdHpndEVGcFhwUER5VVJvR2VHQk5wUmNHNVhVVTU1TVZiLS10WFYxU3NiOFptak5zMjBHQTVGOHh6LXo5QUJEa2tSSGNsMnAtOUI1dUxfVU9fZUlncm0yTTMxbnlhYnBBVmM4OHBjWUh3TDNhWm1HYXFqSWFIbmFvSXNSa0VxOUkyVXRobWFCWldITnZ5UGlOWWZjWG1EdW5ZbE80anVGUko4WkNZTkgydGZoT2ly?oc=5"
-        },
-        {
-          "name": "ETLegalWorld",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVNvQ2RhVlBWNEU0UExTZUJJMFBZXzV3bzNXTUVrVHJaV1o5bUxwalJsZEJHRHFTVHdpZUJFX0VMWTVZNFFueFhNdVVxZGx1b2FBZ2oyUmZsUnJDX0MydDJmV0ZNZ2p0ODVDcTlLLWlQdWdvMDBuNjJDdENSU3o2UWlMQl9SNXZ6NVVldU95VXZ6YjBKRzUwOFNyd0FNb1J3bFc1d1JTa2g3QVV5dWFtWXM1RTAyMTNtbWFxMkRYcFY1U3PSAcgBQVVfeXFMUE9YSmRHVkVqUzNJNGhfYmZxUHF0MjZ3NW0yUi1TZERXRmJhc1FNaDhSR09BbGxibkpuTzBjcE9QRzd3dUtVeks3YkZjdjc2eXlFSlJDWnNyanZvUXpRXzdwTTNPZi1MVGw5VG5QZTh1TmI4aFB1cm01dEtfUldPR2lZVDYxVHJFQ3JlR0JXX0JScEs5NnlwTHgtUzdvcGNnbTQ0VzlfWVlpNDBiOTIxLUU1ajY4d2JfTU1IUXN0cHdnY1U1OS1pSXU?oc=5"
-        },
-        {
-          "name": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUdCQ1ZiRndXUmNRVzk5RU5ablRnTnJlWEgwSGE5WVJVTWRqUWtoNWdKeGh0UUt1aTUwb1VXU1RNdmR2M2Iyako0Z1NpVFJaZ0gwLWRQSW1qMHpJNHBEOHRoOFhuZWJmNFRhd0ZUdWoxYWZpUXNPTkNQN3hsdTBkeDJVaXJidWFvN2d0N19n?oc=5",
-        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHBxdHpndEVGcFhwUER5VVJvR2VHQk5wUmNHNVhVVTU1TVZiLS10WFYxU3NiOFptak5zMjBHQTVGOHh6LXo5QUJEa2tSSGNsMnAtOUI1dUxfVU9fZUlncm0yTTMxbnlhYnBBVmM4OHBjWUh3TDNhWm1HYXFqSWFIbmFvSXNSa0VxOUkyVXRobWFCWldITnZ5UGlOWWZjWG1EdW5ZbE80anVGUko4WkNZTkgydGZoT2ly?oc=5",
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVNvQ2RhVlBWNEU0UExTZUJJMFBZXzV3bzNXTUVrVHJaV1o5bUxwalJsZEJHRHFTVHdpZUJFX0VMWTVZNFFueFhNdVVxZGx1b2FBZ2oyUmZsUnJDX0MydDJmV0ZNZ2p0ODVDcTlLLWlQdWdvMDBuNjJDdENSU3o2UWlMQl9SNXZ6NVVldU95VXZ6YjBKRzUwOFNyd0FNb1J3bFc1d1JTa2g3QVV5dWFtWXM1RTAyMTNtbWFxMkRYcFY1U3PSAcgBQVVfeXFMUE9YSmRHVkVqUzNJNGhfYmZxUHF0MjZ3NW0yUi1TZERXRmJhc1FNaDhSR09BbGxibkpuTzBjcE9QRzd3dUtVeks3YkZjdjc2eXlFSlJDWnNyanZvUXpRXzdwTTNPZi1MVGw5VG5QZTh1TmI4aFB1cm01dEtfUldPR2lZVDYxVHJFQ3JlR0JXX0JScEs5NnlwTHgtUzdvcGNnbTQ0VzlfWVlpNDBiOTIxLUU1ajY4d2JfTU1IUXN0cHdnY1U1OS1pSXU?oc=5",
-        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5",
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjA4UFdwQ1RRY0UtZVY5MjlnR3lrNDhMUEpQZzdZUHdaeTNBa2hnaDl3SFRsOW9SNzlSMkJCbjV3V3BoQlVFaFI3czFOZzZUMkZVRGluOU1IM3JOQTN6RGdleS1NNEtQYWdNdlc0X05vTC1haV92LTBFUlo4TlI3MUZ3WDA0Q0FlMS1SUDQ2SlpQLWpZa0s0QnFiYU9UQnhKZlBtY0hXZEZ4UQ?oc=5"
-      ],
-      "eventTitles": [
-        "Musk, Zuckerberg, Altman To Face US Congress Over AI Regulation - The Whistler Newspaper",
-        "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - The Business Times",
-        "Musk, Zuckerberg, Altman to face US Congress AI hearing - ETLegalWorld",
-        "Musk, Zuckerberg, and Altman to Face Congress Over the Future of AI Regulation - Barron's",
-        "Musk, Zuckerberg and Altman to testify before US Congress on AI regulation - BGNES"
-      ]
-    },
-    {
-      "id": "simon-willison-https-simonwillison-net-2026-Dec-29-advent-calendar-retrospective-",
-      "rank": 7,
-      "title": "Datasette video advent calendar retrospective",
-      "originalTitle": "Datasette video advent calendar retrospective",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the ",
-      "points": [
-        "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026.",
-        "I recorded 22 of these videos and Alex Garcia made the other 3.",
-        "Here's a retrospective on the Datasette advent calendar project."
+        "Dropbox, a file sharing and collaboration company serving over 700 million registered users, used AWS Quick to transform the product launch process for its product teams.",
+        "Content for each launch spanned more than 20 systems, including JIRA, Confluence, Figma, internal wikis, Google Suite, Dropbox Paper, Slack threads, and API documentation",
+        "Creating release notes, FAQs, support guides, and training materials from these sources involved hours of collective effort per release."
       ],
       "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Simon Willison",
-      "sourceType": "media",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
       "category": "プロダクト",
-      "publishedAt": "2026-12-29T20:24:35.000Z",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
-      "impactScore": 70,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
+      "publishedAt": "2026-12-30T16:32:47.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru"
+        }
+      ],
       "eventUrls": [
-        "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+        "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+        "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru"
       ],
       "eventTitles": [
-        "Datasette video advent calendar retrospective"
+        "Dropbox transforms product launch process with AWS Quick",
+        "From first sign-in to working app: AWS Quick User Group – Bengaluru"
       ]
     },
     {
-      "id": "aws-machine-learning-1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
-      "rank": 8,
-      "title": "Reuse Layer: What compounds when AI engineers leave the room",
-      "originalTitle": "Reuse Layer: What compounds when AI engineers leave the room",
-      "summary": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, ",
+      "id": "aws-machine-learning-0910bd8fd98f74d154e7cdaa2e648b43947fcea8",
+      "rank": 3,
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "originalTitle": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "summary": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffic, with automated deployment and load testing. When you serve LLMs on an Amazon SageMaker HyperPod cluster, you pay for every inst",
       "points": [
-        "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days.",
-        "The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, not only the one who did the work",
-        "In practice, when engineers rotate off, most of what they learned leaves with them."
+        "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffic, with automated deployment and load te",
+        "When you serve LLMs on an Amazon SageMaker HyperPod cluster, you pay for every instance whether or not your serving setup uses its full capacity.",
+        "Throughput and response speed depend on five settings you choose per model: the serving container, the number of GPUs one model copy spans (tensor parallelism), whether t"
       ],
       "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
       "source": "AWS Machine Learning",
       "sourceType": "official",
       "category": "開発者向け",
-      "publishedAt": "2026-12-29T16:52:04.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
-      "impactScore": 69,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room"
-      ],
-      "eventTitles": [
-        "Reuse Layer: What compounds when AI engineers leave the room"
-      ]
-    },
-    {
-      "id": "google-ai-https-blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026-",
-      "rank": 9,
-      "title": "The latest AI news we announced in December 2026",
-      "originalTitle": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "points": [
-        "Here are Google’s latest AI updates from December 2026",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "Google AI",
-      "sourceType": "official",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "impactScore": 69,
-      "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
-      ],
-      "eventTitles": [
-        "The latest AI news we announced in December 2026"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-fello-ai-CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenF",
-      "rank": 10,
-      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
-      "originalTitle": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
-      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
-      "points": [
-        "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
-      "source": "Fello AI",
-      "sourceType": "media",
-      "category": "研究",
-      "publishedAt": "2026-12-29T10:41:09.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-      "impactScore": 67,
+      "publishedAt": "2026-12-30T23:30:18.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "impactScore": 71,
       "impactLabel": "中",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "remio",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5"
-        },
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5"
-        },
-        {
-          "name": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5"
+          "name": "Amazon Web Services",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVUVOUzYtT0RPbVlvSGlWblljSGJyZlRHMkdPTGRoQTQtM1JrOTdfdERLN3ZvNjc5eEZhNGttbTRycDN2SHhEYjl3STB3NmpTWTlTMGpvd2ExN19FZ012eWtXcU5ZbjBVNXk0aWF1S0hjdHNacWdfdGtMREpfOGMtcHlVN0dYb09sMFNhZzIzS2tLSml5TmxjQURUX3J3MlRsR0tmbnRkZnhWYjhqYlZESWVLSldfeGNMWlZ2ZUpsYVZzUVVENUEtOHRkZmdfcDAzbHNMNE1CeUNwWmdiaXk1MUhJSkVyWmNoWkZrYXJMMmkxOHRhc0tQY2ZfNWs5THdOZ2VaSA?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5",
-        "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5",
-        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHlhRF9YRThtZEZTM2JZdDlWTVpKY3JPb2xHSHJheXZjSGN3cVpndURZMUVtR0dSMDdmb1EyaEhTdFVlS2ZnMlhoVXdBNkVOTWtRZmRrckVQM1gtTXgxbDhRQzhUSFdKQ0RFeE1MSm9DSkFoNDlraUFNOXlKOWNIWG1Zd2gtajcwbWFKdERWVGUwQ0tOZXBWNWdGTnpZREJGWWc?oc=5",
-        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WZGI0OF9CLWRFU1VZNWVFUWR2YkZ2TXpPdEJiaEhkaHo2OGp4RnZlYVptMk16blgtQXNocHMxZWh1UjRWWm43cXVMSl9GZ29NVDFyelZtMDNBbkVaZ21fZlVLRkxOWjA5b3VUZGRxWFBJUGNf?oc=5"
+        "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+        "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVUVOUzYtT0RPbVlvSGlWblljSGJyZlRHMkdPTGRoQTQtM1JrOTdfdERLN3ZvNjc5eEZhNGttbTRycDN2SHhEYjl3STB3NmpTWTlTMGpvd2ExN19FZ012eWtXcU5ZbjBVNXk0aWF1S0hjdHNacWdfdGtMREpfOGMtcHlVN0dYb09sMFNhZzIzS2tLSml5TmxjQURUX3J3MlRsR0tmbnRkZnhWYjhqYlZESWVLSldfeGNMWlZ2ZUpsYVZzUVVENUEtOHRkZmdfcDAzbHNMNE1CeUNwWmdiaXk1MUhJSkVyWmNoWkZrYXJMMmkxOHRhc0tQY2ZfNWs5THdOZ2VaSA?oc=5"
       ],
       "eventTitles": [
-        "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
-        "DeepSeek Agent Arena Result Puts V4.1-Flash Second - remio",
-        "Nutlope reports 1,200+ tokens a second with DeepSeek V4.1 Flash Fast - Digg",
-        "Mystery AI model suspected to be DeepSeek V4 is revealed to be from Xiaomi - DD News",
-        "LLaDA3.0-Live vs DeepSeek V4.1 Pro: no model card exists - OrcaRouter"
+        "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+        "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters - Amazon Web Services"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-mlq-ai-d82b6a95f8310622e492",
+      "rank": 4,
+      "title": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips - MLQ.ai",
+      "originalTitle": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips - MLQ.ai",
+      "summary": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips MLQ.ai",
+      "points": [
+        "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips MLQ.ai",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "MLQ.ai",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-30T07:10:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
+      "impactScore": 70,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "TechNode",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5"
+        },
+        {
+          "name": "Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5"
+      ],
+      "eventTitles": [
+        "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips - MLQ.ai",
+        "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips - TechNode",
+        "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip - Tech in Asia"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-45009",
+      "rank": 5,
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "originalTitle": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the deve",
+      "points": [
+        "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound.",
+        "Users can control cameras, objects, and events with a mouse, keyboard, or voice commands.",
+        "In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-30T14:46:24.000Z",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds"
+      ],
+      "eventTitles": [
+        "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-30-helen-toner-",
+      "rank": 6,
+      "title": "Quoting Helen Toner",
+      "originalTitle": "Quoting Helen Toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &m",
+      "points": [
+        "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+        "The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+        "&mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , gen"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/30/helen-toner"
+      ],
+      "eventTitles": [
+        "Quoting Helen Toner"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-guardian-b9d5143b7a231461efc2",
+      "rank": 7,
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing - The Guardian",
+      "originalTitle": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing - The Guardian",
+      "summary": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing The Guardian",
+      "points": [
+        "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing The Guardian",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The Guardian",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-30T23:41:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWg1ZnAzZWItNnlPeDBhc0hWU3RMTk51VlB6eUlXLUF1cC1URFc1aTI4NnBVNUViTkVydjhZMFI3NU5ONDJGdHNqbFJyRHNiY1BydG9mVHU4RWRrNFE2MkhUcS03QlMyekU5bTN0OUpTd20yR0dlM0pobnpWUlM4UGtMbEFLc1JXMV9jdzJnaXFKMHFvTENVTnNQSV9JUm02ZlZfSThocmNVa202UjdJc29CSmtnMlhZOTdlZkZxNmVVYkNRQlNwRVJBRWZQUTVnelBtMWZpMGE5VU5NdFZvTnFELTQ?oc=5",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWg1ZnAzZWItNnlPeDBhc0hWU3RMTk51VlB6eUlXLUF1cC1URFc1aTI4NnBVNUViTkVydjhZMFI3NU5ONDJGdHNqbFJyRHNiY1BydG9mVHU4RWRrNFE2MkhUcS03QlMyekU5bTN0OUpTd20yR0dlM0pobnpWUlM4UGtMbEFLc1JXMV9jdzJnaXFKMHFvTENVTnNQSV9JUm02ZlZfSThocmNVa202UjdJc29CSmtnMlhZOTdlZkZxNmVVYkNRQlNwRVJBRWZQUTVnelBtMWZpMGE5VU5NdFZvTnFELTQ?oc=5"
+      ],
+      "eventTitles": [
+        "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing - The Guardian"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-the-detroit-news-ba9f647bc6b74c1f5faa",
+      "rank": 8,
+      "title": "Kiapi Launches: One API Platform for Every Frontier AI Model - The Detroit News",
+      "originalTitle": "Kiapi Launches: One API Platform for Every Frontier AI Model - The Detroit News",
+      "summary": "Kiapi Launches: One API Platform for Every Frontier AI Model The Detroit News",
+      "points": [
+        "Kiapi Launches: One API Platform for Every Frontier AI Model The Detroit News",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "The Detroit News",
+      "sourceType": "media",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-30T16:07:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0F5Y1poeU1FRlZTNzgxWVE1NmRaNElMQUpLdGVreDllbGJfeU1xX0M5ZE50WXRoTlVqVGpIdWpsbGRFRUk5cS1Gd1BFQkJCMUNucDViRTUxbms2SGxROFJOdW5kbU0tWWt4OE85QnhkcFdla2l4c0NyejQ2WGFxT0tQOVFoUTV1ZUdjZE9GNTk3aU0wem0wX2hzVVEwRVBOcTVUaU55cW9aeDUwU0dERFlDY2k3dw?oc=5",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0F5Y1poeU1FRlZTNzgxWVE1NmRaNElMQUpLdGVreDllbGJfeU1xX0M5ZE50WXRoTlVqVGpIdWpsbGRFRUk5cS1Gd1BFQkJCMUNucDViRTUxbms2SGxROFJOdW5kbU0tWWt4OE85QnhkcFdla2l4c0NyejQ2WGFxT0tQOVFoUTV1ZUdjZE9GNTk3aU0wem0wX2hzVVEwRVBOcTVUaU55cW9aeDUwU0dERFlDY2k3dw?oc=5"
+      ],
+      "eventTitles": [
+        "Kiapi Launches: One API Platform for Every Frontier AI Model - The Detroit News"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-44968",
+      "rank": 9,
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "originalTitle": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker acces",
+      "points": [
+        "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from",
+        "The company found no signs that the attacker accessed user data.",
+        "With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2026-12-30T10:08:23.000Z",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "impactScore": 60,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too"
+      ],
+      "eventTitles": [
+        "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-fox-business-8e41697200adcf0db444",
+      "rank": 10,
+      "title": "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns - Fox Business",
+      "originalTitle": "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns - Fox Business",
+      "summary": "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns Fox Business",
+      "points": [
+        "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns Fox Business",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Fox Business",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-30T19:32:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWU3bmYwb2U3ajZndkRCcE54MzlLZ0FJM01yd2VDcUtkQUtqNGFiZDN6ZkhUbURWTmVCd3FLdVMzQ3RIM2JTbjI2bHVtM3pxd3Jxb2hCVE1lVGM?oc=5",
+      "impactScore": 59,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWU3bmYwb2U3ajZndkRCcE54MzlLZ0FJM01yd2VDcUtkQUtqNGFiZDN6ZkhUbURWTmVCd3FLdVMzQ3RIM2JTbjI2bHVtM3pxd3Jxb2hCVE1lVGM?oc=5"
+      ],
+      "eventTitles": [
+        "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns - Fox Business"
       ]
     }
   ]
