@@ -1,0 +1,351 @@
+{
+  "edition": "2027-01-01T06:30:00+09:00",
+  "generatedAt": "2027-01-01T02:00:57.127Z",
+  "periodStart": "2026-12-29T14:00:57.127Z",
+  "status": "live",
+  "checkedSources": 43,
+  "successfulSources": 39,
+  "freshSources": 35,
+  "coreSources": 11,
+  "coreSuccessfulSources": 11,
+  "coreFreshSources": 11,
+  "candidateCount": 1011,
+  "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
+  "repositoryUrl": "https://github.com/Takuya-ops/signal10",
+  "enrichmentProvider": "feed-fallback",
+  "stories": [
+    {
+      "id": "simon-willison-https-simonwillison-net-2026-Dec-31-grok-5-river-1-",
+      "rank": 1,
+      "title": "Grok 5 and River-1-Base",
+      "originalTitle": "Grok 5 and River-1-Base",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just ann",
+      "points": [
+        "It's the last day of 2026 and two separate labs are rushing out one last model.",
+        "SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ",
+        "Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Simon Willison",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "impactScore": 66,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://simonwillison.net/2026/Dec/31/grok-5-river-1"
+      ],
+      "eventTitles": [
+        "Grok 5 and River-1-Base"
+      ]
+    },
+    {
+      "id": "aws-machine-learning-c71148d13c95c713e3699311591ec93d9943d401",
+      "rank": 2,
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "originalTitle": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "summary": "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyun from the Samsung Account SRE team at Samsung Electronics. Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devic",
+      "points": [
+        "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyun from the Samsung Account SRE team at Samsung Electronics.",
+        "Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devices and services, runs a multiagent AIOps system built on Amazon Bedrock AgentCor",
+        "Its site reliability engineering (SRE) team uses the system to help operate the service around the clock."
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "AWS Machine Learning",
+      "sourceType": "official",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-31T15:38:20.000Z",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
+      "impactScore": 64,
+      "impactLabel": "中",
+      "verification": "公式発表",
+      "relatedSources": [
+        {
+          "name": "AWS Machine Learning",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore"
+        }
+      ],
+      "eventUrls": [
+        "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
+        "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore"
+      ],
+      "eventTitles": [
+        "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+        "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
+      ]
+    },
+    {
+      "id": "the-decoder-https-the-decoder-com-p-45055",
+      "rank": 3,
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "originalTitle": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in ",
+      "points": [
+        "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role.",
+        "The company has moved some of its best developers into security roles and will make security its \"top priority\" next year.",
+        "Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft."
+      ],
+      "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "開発者向け",
+      "publishedAt": "2026-12-31T11:07:55.000Z",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
+      "impactScore": 62,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTMxdWszWVE0ck5PTWhBbTdzbjJobGNpOU8yNmY0T21jU3h2bW9LYm9IZ01CMmtON1ZRNWRicTU5WlhKMzlhMGV1NVF0Z1hoNks2MmxrLWJxRFNpaTJwUGI4VEQzYVluSlZWLTV0aWdIUXF1REhuenVXLVFLd25LcnpzSEdpdjlJQkZRRENpenprajhFVFI4dg?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTMxdWszWVE0ck5PTWhBbTdzbjJobGNpOU8yNmY0T21jU3h2bW9LYm9IZ01CMmtON1ZRNWRicTU5WlhKMzlhMGV1NVF0Z1hoNks2MmxrLWJxRFNpaTJwUGI4VEQzYVluSlZWLTV0aWdIUXF1REhuenVXLVFLd25LcnpzSEdpdjlJQkZRRENpenprajhFVFI4dg?oc=5",
+        "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+      ],
+      "eventTitles": [
+        "Anthropicへのハッキング攻撃を撃退、Amodei氏がセキュリティ強化を約束 - Pasquale Pillitteri",
+        "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\""
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3162590",
+      "rank": 4,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "points": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+      ],
+      "eventTitles": [
+        "The AI graveyard: a running list of projects and startups that didn’t make it"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-pasquale-pillitteri-9379e656219ca50ac867",
+      "rank": 5,
+      "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
+      "originalTitle": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
+      "summary": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
+      "points": [
+        "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Pasquale Pillitteri",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-31T12:10:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
+      "impactScore": 61,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9icnYtOWxFYWJ4Mmpod1d3V2JmRktuZkVkZVpUWnNialQ2TlgtQzNXckJ3ak5lNWJ3SlpZY241a2wxYno2eXpwN0xxMkpaanBpNjlWVTVLdFFxNml3REItZVdqZWlRbXlpSXJtNkRsU1NrdEUwVHc2TkJxX0NpQjQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9icnYtOWxFYWJ4Mmpod1d3V2JmRktuZkVkZVpUWnNialQ2TlgtQzNXckJ3ak5lNWJ3SlpZY241a2wxYno2eXpwN0xxMkpaanBpNjlWVTVLdFFxNml3REItZVdqZWlRbXlpSXJtNkRsU1NrdEUwVHc2TkJxX0NpQjQ?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUlhwNmhrTTFCdmtXdEpOR2w1NE1LdVJjcEJyQ0doZmc1TzN2aTZqdEJ3WFdkUVJ1M3FNZjAxM2F1WmtRem1NZGVycDRuLWRTdTl3bVk2UG1wMkhxQ0g1X2JZWkJOcEViNzJhaFMzSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5a3IyNXNGeV9xMS1IWHdLXzYwSm9HRzZTRXhxNmZ1TXhISnJoYmJ3YkRjajdqQXNUdU9hWTNUbGQ2eGtfMDNFc2k5bklvdGRqN0pLMFQ1dEUtWjRiLWtvMWlvZ3AtNXRwSjc5UkFwVHVqcm8?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HcTVwdzk1SWxST1R6NTdKek9uYU5PX1lIVjdZMGNjX0pQSUgxT3k2cERURmhXZDBfMndnVXFHQlRQcmNsQllTaTRJeDU2ZnlpeWpJVmhOMFF1YWlNVk9UZkJQMWxYM3I3Y1J0aDhPMEdFNXVDWURJ?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMHI1MnRISzNmNHZCNU84eXptakpZUy1fX1pMSzIyeUNMY1NvS2Z0RnQxWEc4ZlQwT1JSajFvNHhXSTA5ZkJDUU5qRnNKdmhHTjVKYV8wVVJCMzRZQkFYVkFXYWNibVR6VVVKVEtPMndvbWpyNkxF?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNGJkalgxY01Ta2hZVlEwWjZ2Uml1MHY2eEdLUjJmdUwxQW5lMUpzLXpId3I5VV93SFg4SDZKdjQzUEtway1GMDB5TlREelJfN2N5VzEzUDd0RnJrTXZWUFItSlpaNnM0djVPUDRudkZSVXc?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jVVdXTXMyeDViYThBc052akpGd21TTHhTTS1ER2tlb2hRX3hHNExRc3JMNEl3VU5uc3VKMUFfcnpqU1hHVGJMNGhmX3JFb0h1M2wzdko0RUdoSGFfaW9oeWxFVkppSUJhNUhEUFFxdHY2dXhYcXhv?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTUh3NkpfdVFzbVpUYVM4R2lqY2VaS0RaQ0VtQ0hQS1gyWFdLWVY2RElJLXUwaG1FMW8yTDhrUXJnbzVZcE1GUVN5bnB2V1phWEdiQW9KdkxPbFdHRGpmdHNRRFdjV1AxcUU2eHphaUZwQzQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5U0JJOWdYYnNoNXNkbUd2XzJkd2NjWGE0LWNkMHpucjVTU2NEUk1aZ01BUFBsczdZS3JDWEVUZTU0X2s3RDZBSUdDZmZQMlNKeEFXU3BpWmJUY0R6X0MzWlBzbkl1NDk2VzVPOUUtUEZsSW9ETHdUTkhZdXhwSlE?oc=5"
+      ],
+      "eventTitles": [
+        "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
+        "Qwen-Audio-4-Live vs Qwen-Audio-3.1-Live: Price, Scores - OrcaRouter",
+        "Qwen-Audio-4-ASR vs Voxtral 3.1: 1.58% vs 1.96% WER - OrcaRouter",
+        "Qwen-Audio-4-ASR Tops AA-WER at 1.58% for $0.11 an Hour - OrcaRouter",
+        "Qwen-Audio-4-TTS vs 3.1-TTS-Plus: Same Price, 60 Elo - OrcaRouter"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-caixin-global-cd504c69a96f5a587b03",
+      "rank": 6,
+      "title": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
+      "originalTitle": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
+      "summary": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards Caixin Global",
+      "points": [
+        "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards Caixin Global",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
+      "source": "Caixin Global",
+      "sourceType": "media",
+      "category": "モデル",
+      "publishedAt": "2026-12-31T16:07:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXA2UVI0RkpXYTl4bTkyYWZxdkJmS2MxZjNzd3RVWUJBZ21jRW12WDNBLUlkejZMWlhTaGVzR3Y2S1I3UGI2V0JkV3JfWnhBb09xcElEM3czNWszVHVteUoxQWZZUlNhYzRzdEVxNUQ2c1Zxc2VUSy1wYnhmUmFVZ0tHcjFRUmRUb0w3eEpVM3owdHZPRFRGR2U3WE8tOUZQUkc3Sk9XdzlVcng2VWRqVTNR?oc=5",
+      "impactScore": 57,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25iNHRxR3BqYWdOQ0JtV2haYl82NjFVRWlXdkxsbUVEZElyNHRhSk9vQ3pEMFdBUERQcmNjeGxHaTlnSXQ2U0tkN3RTMHBlSHE2Yk1tc1M2Sm5BRS1ReU1DbmhIUFh0bWxaMEhTcmtFVDVQZ1RNR250UmU1RWRIOEtya0l5eU9hOXRwZWJmUDQ?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXA2UVI0RkpXYTl4bTkyYWZxdkJmS2MxZjNzd3RVWUJBZ21jRW12WDNBLUlkejZMWlhTaGVzR3Y2S1I3UGI2V0JkV3JfWnhBb09xcElEM3czNWszVHVteUoxQWZZUlNhYzRzdEVxNUQ2c1Zxc2VUSy1wYnhmUmFVZ0tHcjFRUmRUb0w3eEpVM3owdHZPRFRGR2U3WE8tOUZQUkc3Sk9XdzlVcng2VWRqVTNR?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25iNHRxR3BqYWdOQ0JtV2haYl82NjFVRWlXdkxsbUVEZElyNHRhSk9vQ3pEMFdBUERQcmNjeGxHaTlnSXQ2U0tkN3RTMHBlSHE2Yk1tc1M2Sm5BRS1ReU1DbmhIUFh0bWxaMEhTcmtFVDVQZ1RNR250UmU1RWRIOEtya0l5eU9hOXRwZWJmUDQ?oc=5"
+      ],
+      "eventTitles": [
+        "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
+        "Alibaba Launches AI Data Center Powered by 10,000 Homegrown Chips - TechRepublic"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-business-journals-fcb238cd568b984eb11a",
+      "rank": 7,
+      "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
+      "originalTitle": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
+      "summary": "Shapiro joins four other Democratic governors calling for states to enact AI regulations The Business Journals",
+      "points": [
+        "Shapiro joins four other Democratic governors calling for states to enact AI regulations The Business Journals",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The Business Journals",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2026-12-31T14:16:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
+      "impactScore": 55,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [
+        {
+          "name": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5"
+      ],
+      "eventTitles": [
+        "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
+        "Shapiro joins four other Democratic governors calling for states to enact AI regulations - Pittsburgh Business Times - The Business Journals"
+      ]
+    },
+    {
+      "id": "google-news-asia-models-mlq-ai-ef6ec4b737e2048f624f",
+      "rank": 8,
+      "title": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
+      "originalTitle": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
+      "summary": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 MLQ.ai",
+      "points": [
+        "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 MLQ.ai",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
+      "source": "MLQ.ai",
+      "sourceType": "media",
+      "category": "研究",
+      "publishedAt": "2026-12-31T11:35:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUk1xXzRGMjhJNUppbU93R294M0RwZXRYQkFEWXhkTkpLQXZRYTFqMm1zeG9WYUQ5UzlQTXNOOERYUjN4MFFidElDcUJ3b2ZsdjNId2pnLWJDRXZ5NElDcWUtU09fNVRtc3pfU0FINUV5cDA2bkNUX2lMeVpoanFXeUNLQlg3NFJzdnViZ2QtLVdIZw?oc=5",
+      "impactScore": 55,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUk1xXzRGMjhJNUppbU93R294M0RwZXRYQkFEWXhkTkpLQXZRYTFqMm1zeG9WYUQ5UzlQTXNOOERYUjN4MFFidElDcUJ3b2ZsdjNId2pnLWJDRXZ5NElDcWUtU09fNVRtc3pfU0FINUV5cDA2bkNUX2lMeVpoanFXeUNLQlg3NFJzdnViZ2QtLVdIZw?oc=5",
+        "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+      ],
+      "eventTitles": [
+        "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
+        "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-business-articles-2701-01-news005-html",
+      "rank": 9,
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "originalTitle": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "points": [
+        "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
+      "source": "ITmedia AI+",
+      "sourceType": "media",
+      "category": "プロダクト",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "url": "https://itmedia.co.jp/business/articles/2701/01/news005.html",
+      "impactScore": 54,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://itmedia.co.jp/business/articles/2701/01/news005.html"
+      ],
+      "eventTitles": [
+        "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-https-techcrunch-com-p-3203975",
+      "rank": 10,
+      "title": "AI is coming up with math that even experts find strange",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "points": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
+      "source": "TechCrunch",
+      "sourceType": "media",
+      "category": "ビジネス",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "impactScore": 53,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+      ],
+      "eventTitles": [
+        "AI is coming up with math that even experts find strange"
+      ]
+    }
+  ]
+}
