@@ -1,7 +1,7 @@
 {
-  "edition": "2027-01-01T06:30:00+09:00",
-  "generatedAt": "2027-01-01T02:00:57.127Z",
-  "periodStart": "2026-12-29T14:00:57.127Z",
+  "edition": "2027-01-02T06:30:00+09:00",
+  "generatedAt": "2027-01-02T02:08:00.643Z",
+  "periodStart": "2026-12-30T14:08:00.643Z",
   "status": "live",
   "checkedSources": 43,
   "successfulSources": 39,
@@ -9,296 +9,285 @@
   "coreSources": 11,
   "coreSuccessfulSources": 11,
   "coreFreshSources": 11,
-  "candidateCount": 1011,
+  "candidateCount": 475,
   "editorialNote": "公式発表を軸に、影響範囲・複数ソースの広がり・新しさから上位10件を選びました。",
   "repositoryUrl": "https://github.com/Takuya-ops/signal10",
   "enrichmentProvider": "feed-fallback",
   "stories": [
     {
-      "id": "simon-willison-https-simonwillison-net-2026-Dec-31-grok-5-river-1-",
+      "id": "the-decoder-https-the-decoder-com-p-45107",
       "rank": 1,
-      "title": "Grok 5 and River-1-Base",
-      "originalTitle": "Grok 5 and River-1-Base",
-      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just ann",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "originalTitle": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agen",
       "points": [
-        "It's the last day of 2026 and two separate labs are rushing out one last model.",
-        "SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ",
-        "Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+        "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarati",
+        "Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
+        "In most cases, known security flaws are all they need."
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "The Decoder",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2027-01-01T17:12:50.000Z",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+      "impactScore": 73,
+      "impactLabel": "大",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate"
+      ],
+      "eventTitles": [
+        "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate"
+      ]
+    },
+    {
+      "id": "ars-technica-ai-https-arstechnica-com-ai-2027-01-physical-ais-big-year-came-with-flashing-warning-si",
+      "rank": 2,
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "originalTitle": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype su",
+      "points": [
+        "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through u",
+        "Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of ",
+        "Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks"
+      ],
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "Ars Technica",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "impactScore": 65,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+      ],
+      "eventTitles": [
+        "Physical AI’s big year came with warning signs of a possible slowdown"
+      ]
+    },
+    {
+      "id": "simon-willison-https-simonwillison-net-2027-Jan-1-2026-in-llms-",
+      "rank": 3,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "originalTitle": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying",
+      "points": [
+        "2026 was an extraordinary year for LLMs.",
+        "The AI labs found a business model which scored Anthropic a trillion dollar IPO.",
+        "Agents are a useful category of software now."
       ],
       "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
       "source": "Simon Willison",
       "sourceType": "media",
       "category": "モデル",
-      "publishedAt": "2026-12-31T23:33:36.000Z",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "impactScore": 66,
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "impactScore": 61,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://simonwillison.net/2026/Dec/31/grok-5-river-1"
+        "https://simonwillison.net/2027/Jan/1/2026-in-llms"
       ],
       "eventTitles": [
-        "Grok 5 and River-1-Base"
+        "2026 in LLMs: The year of tools in a loop"
       ]
     },
     {
-      "id": "aws-machine-learning-c71148d13c95c713e3699311591ec93d9943d401",
-      "rank": 2,
-      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-      "originalTitle": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-      "summary": "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyun from the Samsung Account SRE team at Samsung Electronics. Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devic",
+      "id": "google-news-global-policy-wcyb-7ee9d5c566ee4993026b",
+      "rank": 4,
+      "title": "Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins - WCYB",
+      "originalTitle": "Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins - WCYB",
+      "summary": "Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins WCYB",
       "points": [
-        "This post was co-written with Saerom So, Junghyun Kim, Jaeyoung Kim, Dongjun Lee, Songhee Choi, and Subeen Pyun from the Samsung Account SRE team at Samsung Electronics.",
-        "Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devices and services, runs a multiagent AIOps system built on Amazon Bedrock AgentCor",
-        "Its site reliability engineering (SRE) team uses the system to help operate the service around the clock."
+        "Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins WCYB",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "AWS Machine Learning",
-      "sourceType": "official",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-31T15:38:20.000Z",
-      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
-      "impactScore": 64,
+      "whyItMatters": "生成AIの能力が高まるほど、悪用対策と制御手段は導入可否を左右する重要条件になります。",
+      "source": "WCYB",
+      "sourceType": "media",
+      "category": "安全性",
+      "publishedAt": "2027-01-01T21:20:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT2FZUXZSUlhVUVdhMVBDN3NvSXhqTWhpcjc3eGY2eVgyeEktdXRrTzJxc25mSE81UElpc0QtZ2hyazkxMC1lRTR0MGQ2NDBkTzl1Yi12SEM0LU9feFAweU5SN2xjcFczTWFfRW50eWE2ZU1sb0dpRDRsOThzUV9MN08zd3g5SUY1NDR5dUlQT2hzTjNuVUx5NXNBYjBfdENlVjlNNTRSdWdTYVk?oc=5",
+      "impactScore": 61,
       "impactLabel": "中",
-      "verification": "公式発表",
-      "relatedSources": [
-        {
-          "name": "AWS Machine Learning",
-          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore"
-        }
-      ],
+      "verification": "信頼できる報道",
+      "relatedSources": [],
       "eventUrls": [
-        "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore",
-        "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore"
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT2FZUXZSUlhVUVdhMVBDN3NvSXhqTWhpcjc3eGY2eVgyeEktdXRrTzJxc25mSE81UElpc0QtZ2hyazkxMC1lRTR0MGQ2NDBkTzl1Yi12SEM0LU9feFAweU5SN2xjcFczTWFfRW50eWE2ZU1sb0dpRDRsOThzUV9MN08zd3g5SUY1NDR5dUlQT2hzTjNuVUx5NXNBYjBfdENlVjlNNTRSdWdTYVk?oc=5"
       ],
       "eventTitles": [
-        "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-        "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
+        "Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins - WCYB"
       ]
     },
     {
-      "id": "the-decoder-https-the-decoder-com-p-45055",
-      "rank": 3,
-      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-      "originalTitle": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in ",
+      "id": "the-decoder-https-the-decoder-com-p-45087",
+      "rank": 5,
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "originalTitle": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta nar",
       "points": [
-        "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role.",
-        "The company has moved some of its best developers into security roles and will make security its \"top priority\" next year.",
-        "Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft."
+        "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform.",
+        "Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.",
+        "The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder ."
       ],
       "whyItMatters": "APIや開発基盤の変更は、実装方法、運用コスト、提供できる体験に直結します。",
       "source": "The Decoder",
       "sourceType": "media",
       "category": "開発者向け",
-      "publishedAt": "2026-12-31T11:07:55.000Z",
-      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
-      "impactScore": 62,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTMxdWszWVE0ck5PTWhBbTdzbjJobGNpOU8yNmY0T21jU3h2bW9LYm9IZ01CMmtON1ZRNWRicTU5WlhKMzlhMGV1NVF0Z1hoNks2MmxrLWJxRFNpaTJwUGI4VEQzYVluSlZWLTV0aWdIUXF1REhuenVXLVFLd25LcnpzSEdpdjlJQkZRRENpenprajhFVFI4dg?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTMxdWszWVE0ck5PTWhBbTdzbjJobGNpOU8yNmY0T21jU3h2bW9LYm9IZ01CMmtON1ZRNWRicTU5WlhKMzlhMGV1NVF0Z1hoNks2MmxrLWJxRFNpaTJwUGI4VEQzYVluSlZWLTV0aWdIUXF1REhuenVXLVFLd25LcnpzSEdpdjlJQkZRRENpenprajhFVFI4dg?oc=5",
-        "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
-      ],
-      "eventTitles": [
-        "Anthropicへのハッキング攻撃を撃退、Amodei氏がセキュリティ強化を約束 - Pasquale Pillitteri",
-        "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\""
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3162590",
-      "rank": 4,
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "points": [
-        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "利用できる機能とワークフローが変わり、個人やチームの日常業務に影響する可能性があります。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "プロダクト",
-      "publishedAt": "2026-12-31T18:30:00.000Z",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-      "impactScore": 61,
+      "publishedAt": "2027-01-01T16:01:51.000Z",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+      "impactScore": 58,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+        "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic"
       ],
       "eventTitles": [
-        "The AI graveyard: a running list of projects and startups that didn’t make it"
+        "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic"
       ]
     },
     {
-      "id": "google-news-asia-models-pasquale-pillitteri-9379e656219ca50ac867",
-      "rank": 5,
-      "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
-      "originalTitle": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
-      "summary": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
-      "points": [
-        "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory Pasquale Pillitteri",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Pasquale Pillitteri",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-31T12:10:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
-      "impactScore": 61,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9icnYtOWxFYWJ4Mmpod1d3V2JmRktuZkVkZVpUWnNialQ2TlgtQzNXckJ3ak5lNWJ3SlpZY241a2wxYno2eXpwN0xxMkpaanBpNjlWVTVLdFFxNml3REItZVdqZWlRbXlpSXJtNkRsU1NrdEUwVHc2TkJxX0NpQjQ?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9icnYtOWxFYWJ4Mmpod1d3V2JmRktuZkVkZVpUWnNialQ2TlgtQzNXckJ3ak5lNWJ3SlpZY241a2wxYno2eXpwN0xxMkpaanBpNjlWVTVLdFFxNml3REItZVdqZWlRbXlpSXJtNkRsU1NrdEUwVHc2TkJxX0NpQjQ?oc=5",
-        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUlhwNmhrTTFCdmtXdEpOR2w1NE1LdVJjcEJyQ0doZmc1TzN2aTZqdEJ3WFdkUVJ1M3FNZjAxM2F1WmtRem1NZGVycDRuLWRTdTl3bVk2UG1wMkhxQ0g1X2JZWkJOcEViNzJhaFMzSQ?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5a3IyNXNGeV9xMS1IWHdLXzYwSm9HRzZTRXhxNmZ1TXhISnJoYmJ3YkRjajdqQXNUdU9hWTNUbGQ2eGtfMDNFc2k5bklvdGRqN0pLMFQ1dEUtWjRiLWtvMWlvZ3AtNXRwSjc5UkFwVHVqcm8?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HcTVwdzk1SWxST1R6NTdKek9uYU5PX1lIVjdZMGNjX0pQSUgxT3k2cERURmhXZDBfMndnVXFHQlRQcmNsQllTaTRJeDU2ZnlpeWpJVmhOMFF1YWlNVk9UZkJQMWxYM3I3Y1J0aDhPMEdFNXVDWURJ?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMHI1MnRISzNmNHZCNU84eXptakpZUy1fX1pMSzIyeUNMY1NvS2Z0RnQxWEc4ZlQwT1JSajFvNHhXSTA5ZkJDUU5qRnNKdmhHTjVKYV8wVVJCMzRZQkFYVkFXYWNibVR6VVVKVEtPMndvbWpyNkxF?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uNGJkalgxY01Ta2hZVlEwWjZ2Uml1MHY2eEdLUjJmdUwxQW5lMUpzLXpId3I5VV93SFg4SDZKdjQzUEtway1GMDB5TlREelJfN2N5VzEzUDd0RnJrTXZWUFItSlpaNnM0djVPUDRudkZSVXc?oc=5",
-        "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jVVdXTXMyeDViYThBc052akpGd21TTHhTTS1ER2tlb2hRX3hHNExRc3JMNEl3VU5uc3VKMUFfcnpqU1hHVGJMNGhmX3JFb0h1M2wzdko0RUdoSGFfaW9oeWxFVkppSUJhNUhEUFFxdHY2dXhYcXhv?oc=5",
-        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTUh3NkpfdVFzbVpUYVM4R2lqY2VaS0RaQ0VtQ0hQS1gyWFdLWVY2RElJLXUwaG1FMW8yTDhrUXJnbzVZcE1GUVN5bnB2V1phWEdiQW9KdkxPbFdHRGpmdHNRRFdjV1AxcUU2eHphaUZwQzQ?oc=5",
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5U0JJOWdYYnNoNXNkbUd2XzJkd2NjWGE0LWNkMHpucjVTU2NEUk1aZ01BUFBsczdZS3JDWEVUZTU0X2s3RDZBSUdDZmZQMlNKeEFXU3BpWmJUY0R6X0MzWlBzbkl1NDk2VzVPOUUtUEZsSW9ETHdUTkhZdXhwSlE?oc=5"
-      ],
-      "eventTitles": [
-        "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
-        "Qwen-Audio-4-Live vs Qwen-Audio-3.1-Live: Price, Scores - OrcaRouter",
-        "Qwen-Audio-4-ASR vs Voxtral 3.1: 1.58% vs 1.96% WER - OrcaRouter",
-        "Qwen-Audio-4-ASR Tops AA-WER at 1.58% for $0.11 an Hour - OrcaRouter",
-        "Qwen-Audio-4-TTS vs 3.1-TTS-Plus: Same Price, 60 Elo - OrcaRouter"
-      ]
-    },
-    {
-      "id": "google-news-asia-models-caixin-global-cd504c69a96f5a587b03",
+      "id": "google-news-global-policy-cnbc-tv18-d4edd471706d551fc2bb",
       "rank": 6,
-      "title": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
-      "originalTitle": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
-      "summary": "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards Caixin Global",
+      "title": "China moves to tighten AI regulation with draft law targeting developers, foreign firms - CNBC TV18",
+      "originalTitle": "China moves to tighten AI regulation with draft law targeting developers, foreign firms - CNBC TV18",
+      "summary": "China moves to tighten AI regulation with draft law targeting developers, foreign firms CNBC TV18",
       "points": [
-        "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards Caixin Global",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "基盤モデルの性能・価格・利用条件は、既存プロダクトの設計とモデル選定に直接影響します。",
-      "source": "Caixin Global",
-      "sourceType": "media",
-      "category": "モデル",
-      "publishedAt": "2026-12-31T16:07:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXA2UVI0RkpXYTl4bTkyYWZxdkJmS2MxZjNzd3RVWUJBZ21jRW12WDNBLUlkejZMWlhTaGVzR3Y2S1I3UGI2V0JkV3JfWnhBb09xcElEM3czNWszVHVteUoxQWZZUlNhYzRzdEVxNUQ2c1Zxc2VUSy1wYnhmUmFVZ0tHcjFRUmRUb0w3eEpVM3owdHZPRFRGR2U3WE8tOUZQUkc3Sk9XdzlVcng2VWRqVTNR?oc=5",
-      "impactScore": 57,
-      "impactLabel": "中",
-      "verification": "複数ソース",
-      "relatedSources": [
-        {
-          "name": "TechRepublic",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25iNHRxR3BqYWdOQ0JtV2haYl82NjFVRWlXdkxsbUVEZElyNHRhSk9vQ3pEMFdBUERQcmNjeGxHaTlnSXQ2U0tkN3RTMHBlSHE2Yk1tc1M2Sm5BRS1ReU1DbmhIUFh0bWxaMEhTcmtFVDVQZ1RNR250UmU1RWRIOEtya0l5eU9hOXRwZWJmUDQ?oc=5"
-        }
-      ],
-      "eventUrls": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXA2UVI0RkpXYTl4bTkyYWZxdkJmS2MxZjNzd3RVWUJBZ21jRW12WDNBLUlkejZMWlhTaGVzR3Y2S1I3UGI2V0JkV3JfWnhBb09xcElEM3czNWszVHVteUoxQWZZUlNhYzRzdEVxNUQ2c1Zxc2VUSy1wYnhmUmFVZ0tHcjFRUmRUb0w3eEpVM3owdHZPRFRGR2U3WE8tOUZQUkc3Sk9XdzlVcng2VWRqVTNR?oc=5",
-        "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25iNHRxR3BqYWdOQ0JtV2haYl82NjFVRWlXdkxsbUVEZElyNHRhSk9vQ3pEMFdBUERQcmNjeGxHaTlnSXQ2U0tkN3RTMHBlSHE2Yk1tc1M2Sm5BRS1ReU1DbmhIUFh0bWxaMEhTcmtFVDVQZ1RNR250UmU1RWRIOEtya0l5eU9hOXRwZWJmUDQ?oc=5"
-      ],
-      "eventTitles": [
-        "China Mobile Plans to Buy Servers With 11,000 Alibaba AI Accelerator Cards - Caixin Global",
-        "Alibaba Launches AI Data Center Powered by 10,000 Homegrown Chips - TechRepublic"
-      ]
-    },
-    {
-      "id": "google-news-global-policy-the-business-journals-fcb238cd568b984eb11a",
-      "rank": 7,
-      "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
-      "originalTitle": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
-      "summary": "Shapiro joins four other Democratic governors calling for states to enact AI regulations The Business Journals",
-      "points": [
-        "Shapiro joins four other Democratic governors calling for states to enact AI regulations The Business Journals",
+        "China moves to tighten AI regulation with draft law targeting developers, foreign firms CNBC TV18",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
       "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
-      "source": "The Business Journals",
+      "source": "CNBC TV18",
       "sourceType": "media",
       "category": "政策・社会",
-      "publishedAt": "2026-12-31T14:16:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
-      "impactScore": 55,
+      "publishedAt": "2027-01-01T13:44:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYzdnZFRIeFdXYW1RYjE5ZThkWWZFay1PLXBPMVFsalptTTgzYko0ZWZTWnZ3S3pyUVhFV2RKc1hxTVRXQVhkVlZycGk4Vm4waXhvMjI4aExMV0wyaXlxZ1h5ZHRhXzliY3dydmlEQjd0TWkyRHRJVXhjUnl1WlhMOEl0VlZZekp2a3FFN2hzcnFreVlyZGd1N0h0MlU5MUt6akpwRUc3TFBjTllhblhSVkZya05RQ2JTaDZzMjRmYVExSU1JQnV5c1dlRDhRd2Fu0gHWAUFVX3lxTE5OWWoxdkppWDQzTmY2S1pWQ0t5WHNWUGdQa1h5ell5VGMtcW1Rb25HUEtDaXh4TzdzSVVKbFFZQUxnd3pZTElrWW8tX01jTTFrUGJnRmRlQ3NLbmxqQ281RlMyTEtnMVdfUjU0T1dDQ1A4bEkwWVVZZXdjS3VYVmVDY1BJNU1Hckl5Z3hhejQ4MmRwUm8wb3NFNnhmNEVHTlhndm1PYVhGMm9yTzJmRkQxWkpOdl9kSXV5NFZ6N2lYSGJyc3N3T1dTS2FzR0xoemluei1jVXc?oc=5",
+      "impactScore": 56,
       "impactLabel": "中",
       "verification": "信頼できる報道",
-      "relatedSources": [
-        {
-          "name": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5"
-        }
-      ],
+      "relatedSources": [],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYzdnZFRIeFdXYW1RYjE5ZThkWWZFay1PLXBPMVFsalptTTgzYko0ZWZTWnZ3S3pyUVhFV2RKc1hxTVRXQVhkVlZycGk4Vm4waXhvMjI4aExMV0wyaXlxZ1h5ZHRhXzliY3dydmlEQjd0TWkyRHRJVXhjUnl1WlhMOEl0VlZZekp2a3FFN2hzcnFreVlyZGd1N0h0MlU5MUt6akpwRUc3TFBjTllhblhSVkZya05RQ2JTaDZzMjRmYVExSU1JQnV5c1dlRDhRd2Fu0gHWAUFVX3lxTE5OWWoxdkppWDQzTmY2S1pWQ0t5WHNWUGdQa1h5ell5VGMtcW1Rb25HUEtDaXh4TzdzSVVKbFFZQUxnd3pZTElrWW8tX01jTTFrUGJnRmRlQ3NLbmxqQ281RlMyTEtnMVdfUjU0T1dDQ1A4bEkwWVVZZXdjS3VYVmVDY1BJNU1Hckl5Z3hhejQ4MmRwUm8wb3NFNnhmNEVHTlhndm1PYVhGMm9yTzJmRkQxWkpOdl9kSXV5NFZ6N2lYSGJyc3N3T1dTS2FzR0xoemluei1jVXc?oc=5"
       ],
       "eventTitles": [
-        "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals",
-        "Shapiro joins four other Democratic governors calling for states to enact AI regulations - Pittsburgh Business Times - The Business Journals"
+        "China moves to tighten AI regulation with draft law targeting developers, foreign firms - CNBC TV18"
       ]
     },
     {
-      "id": "google-news-asia-models-mlq-ai-ef6ec4b737e2048f624f",
-      "rank": 8,
-      "title": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
-      "originalTitle": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
-      "summary": "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 MLQ.ai",
+      "id": "google-news-global-policy-simply-wall-st-dfac673449aaadf9c4d2",
+      "rank": 7,
+      "title": "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise - Simply Wall St",
+      "originalTitle": "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise - Simply Wall St",
+      "summary": "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise Simply Wall St",
       "points": [
-        "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 MLQ.ai",
+        "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise Simply Wall St",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
-      "whyItMatters": "研究上の進展は、次世代モデルや新しい応用領域の実用化につながる可能性があります。",
-      "source": "MLQ.ai",
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "Simply Wall St",
       "sourceType": "media",
-      "category": "研究",
-      "publishedAt": "2026-12-31T11:35:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUk1xXzRGMjhJNUppbU93R294M0RwZXRYQkFEWXhkTkpLQXZRYTFqMm1zeG9WYUQ5UzlQTXNOOERYUjN4MFFidElDcUJ3b2ZsdjNId2pnLWJDRXZ5NElDcWUtU09fNVRtc3pfU0FINUV5cDA2bkNUX2lMeVpoanFXeUNLQlg3NFJzdnViZ2QtLVdIZw?oc=5",
-      "impactScore": 55,
+      "category": "政策・社会",
+      "publishedAt": "2027-01-01T13:10:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNVh5cmNyVXFsTzB6eVhKMjBsNWtjOXdtdVdPbEwteHJyWWJVTmpscDdNZzZtS0tuSVlrSlJLSk0wSUtVUHM2a3ZPSFUycXFDQzExYnlOZlBhQXRVZWxDUU1GcWhqaEVRSVo5bGdDTGw4dTZCdVVfOER4dzlVbGpsRURTVTlJd0dyTGZTWUxtbEVTM2h2Q3NfdWF5NVNya3VXWHlUZmlmcVBsUUdod0FaS1d0WV9BeF94NTJtelNLbTBkbGdRSi14b1g1cw?oc=5",
+      "impactScore": 56,
       "impactLabel": "中",
       "verification": "複数ソース",
       "relatedSources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+          "name": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUpsS0JaaWc2bGxRc0NUcTZ1YkRGd19ydFJ3YXo2MVkxXzBxS1NnU3I1UTlHcGppdXIxTDRQaVBXX3hNYjNMbTJoY3hBZC1qSUVNYlVXbmxLNGFRa21ubTJ0MjRtSUNUVGZ4MUhPNG84UDhydkRoX19ERmVYSXU1UHc0UU0yNTBRSjJRTWpZbEtWYkhZZV91Zw?oc=5"
         }
       ],
       "eventUrls": [
-        "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUk1xXzRGMjhJNUppbU93R294M0RwZXRYQkFEWXhkTkpLQXZRYTFqMm1zeG9WYUQ5UzlQTXNOOERYUjN4MFFidElDcUJ3b2ZsdjNId2pnLWJDRXZ5NElDcWUtU09fNVRtc3pfU0FINUV5cDA2bkNUX2lMeVpoanFXeUNLQlg3NFJzdnViZ2QtLVdIZw?oc=5",
-        "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6"
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNVh5cmNyVXFsTzB6eVhKMjBsNWtjOXdtdVdPbEwteHJyWWJVTmpscDdNZzZtS0tuSVlrSlJLSk0wSUtVUHM2a3ZPSFUycXFDQzExYnlOZlBhQXRVZWxDUU1GcWhqaEVRSVo5bGdDTGw4dTZCdVVfOER4dzlVbGpsRURTVTlJd0dyTGZTWUxtbEVTM2h2Q3NfdWF5NVNya3VXWHlUZmlmcVBsUUdod0FaS1d0WV9BeF94NTJtelNLbTBkbGdRSi14b1g1cw?oc=5",
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUpsS0JaaWc2bGxRc0NUcTZ1YkRGd19ydFJ3YXo2MVkxXzBxS1NnU3I1UTlHcGppdXIxTDRQaVBXX3hNYjNMbTJoY3hBZC1qSUVNYlVXbmxLNGFRa21ubTJ0MjRtSUNUVGZ4MUhPNG84UDhydkRoX19ERmVYSXU1UHc0UU0yNTBRSjJRTWpZbEtWYkhZZV91Zw?oc=5"
       ],
       "eventTitles": [
-        "Claude Opus 5.6 tops new audio-visual agent benchmark at 62.34 of 100 - MLQ.ai",
-        "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6"
+        "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise - Simply Wall St",
+        "Amazon’s AI Shopping Ambitions and Sam Altman’s Push for AI Regulation - Tekedia"
       ]
     },
     {
-      "id": "itmedia-ai-plus-https-itmedia-co-jp-business-articles-2701-01-news005-html",
-      "rank": 9,
-      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
-      "originalTitle": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
-      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "id": "google-news-global-policy-nbc-news-e379afe0c7ad0134ef89",
+      "rank": 8,
+      "title": "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message - NBC News",
+      "originalTitle": "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message - NBC News",
+      "summary": "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message NBC News",
       "points": [
-        "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+        "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message NBC News",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "NBC News",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2027-01-01T12:36:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpFVGxxbHQ4T3BtWUlNOUE3NUZ1S2dMd19BNWVia3RnYzlwaGd3clFRT3NUSXdzVm1PbTBqRlFfSHg0S29pWFBXeGFodDZpZkEtNkRoOGJkT0VUYS1Nckk4aHZNQUJHdWZWVTdUMWNoTTkyUjlvcVZlZDMxbHZrdG1TZXo0eHlKSjdaZ3JNUzZlY0c1cmZBcXIyN0lHVWpVQ2I4aXhFd1ZNNUwxc3Rr?oc=5",
+      "impactScore": 56,
+      "impactLabel": "中",
+      "verification": "複数ソース",
+      "relatedSources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcmN2eHB5c2dGa2FpemlxV0U5YVNyOXVUMGZJRDVrSE1oYUIzVnlkRnlKZjVJZzEwRkNtdU9yQVhQSTR6dVpfdHRGNXdFN0M4ZkpvdFluVEpwUzctYzBPVUgxZ0Q1RUROT211aVJ4SnFURmpZWEo0WmNXQVZZYVNfZVdrb1o0Q2JjZ2NkSnNtY2ZiQkRyaXVRVGJ4RWhmUW9INl9mck5PN2EtZUFiWVByaTVDYUVZZFd1amsxWXc1ZENieF9KT3VrME9PSm1Ja3pqZGhJenU0bVFLdkNpN3Vsb2VHaVZxS2hvaHBBVDhtMWc?oc=5"
+        }
+      ],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpFVGxxbHQ4T3BtWUlNOUE3NUZ1S2dMd19BNWVia3RnYzlwaGd3clFRT3NUSXdzVm1PbTBqRlFfSHg0S29pWFBXeGFodDZpZkEtNkRoOGJkT0VUYS1Nckk4aHZNQUJHdWZWVTdUMWNoTTkyUjlvcVZlZDMxbHZrdG1TZXo0eHlKSjdaZ3JNUzZlY0c1cmZBcXIyN0lHVWpVQ2I4aXhFd1ZNNUwxc3Rr?oc=5",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcmN2eHB5c2dGa2FpemlxV0U5YVNyOXVUMGZJRDVrSE1oYUIzVnlkRnlKZjVJZzEwRkNtdU9yQVhQSTR6dVpfdHRGNXdFN0M4ZkpvdFluVEpwUzctYzBPVUgxZ0Q1RUROT211aVJ4SnFURmpZWEo0WmNXQVZZYVNfZVdrb1o0Q2JjZ2NkSnNtY2ZiQkRyaXVRVGJ4RWhmUW9INl9mck5PN2EtZUFiWVByaTVDYUVZZFd1amsxWXc1ZENieF9KT3VrME9PSm1Ja3pqZGhJenU0bVFLdkNpN3Vsb2VHaVZxS2hvaHBBVDhtMWc?oc=5"
+      ],
+      "eventTitles": [
+        "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message - NBC News",
+        "Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message - NewsBreak: Local News & Alerts"
+      ]
+    },
+    {
+      "id": "google-news-global-policy-the-american-bazaar-7bfd749bc7da4002808f",
+      "rank": 9,
+      "title": "AI regulation battle could reshape US tech markets in 2027 - The American Bazaar",
+      "originalTitle": "AI regulation battle could reshape US tech markets in 2027 - The American Bazaar",
+      "summary": "AI regulation battle could reshape US tech markets in 2027 The American Bazaar",
+      "points": [
+        "AI regulation battle could reshape US tech markets in 2027 The American Bazaar",
+        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
+        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
+      ],
+      "whyItMatters": "規制や社会実装の判断は、生成AIを使える範囲と責任の所在を左右します。",
+      "source": "The American Bazaar",
+      "sourceType": "media",
+      "category": "政策・社会",
+      "publishedAt": "2027-01-02T00:54:48.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbURRU1d4UTZvdlhCNkx1QTlfWndRZ2VOcmZpM3EtMDg5RC1wNGJiRzdNX0ZILVpyOFhpZnVZNTVEOEFxajNyYWhGNGxWMC01OFRkTWJjcVhPN3A4S0hzRld0RlV2QVc4aTNwQWRtdmpsdkFyZjVESHNWNms3VmhwOV9KZG9uV1ZjWXM2OWw0bDd6c0Yw?oc=5",
+      "impactScore": 55,
+      "impactLabel": "中",
+      "verification": "信頼できる報道",
+      "relatedSources": [],
+      "eventUrls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbURRU1d4UTZvdlhCNkx1QTlfWndRZ2VOcmZpM3EtMDg5RC1wNGJiRzdNX0ZILVpyOFhpZnVZNTVEOEFxajNyYWhGNGxWMC01OFRkTWJjcVhPN3A4S0hzRld0RlV2QVc4aTNwQWRtdmpsdkFyZjVESHNWNms3VmhwOV9KZG9uV1ZjWXM2OWw0bDd6c0Yw?oc=5"
+      ],
+      "eventTitles": [
+        "AI regulation battle could reshape US tech markets in 2027 - The American Bazaar"
+      ]
+    },
+    {
+      "id": "itmedia-ai-plus-https-itmedia-co-jp-business-articles-2701-02-news002-html",
+      "rank": 10,
+      "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "originalTitle": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+      "points": [
+        "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
         "性能値や効果は発表元による評価で、独立した検証とは限りません。",
         "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
       ],
@@ -306,45 +295,17 @@
       "source": "ITmedia AI+",
       "sourceType": "media",
       "category": "プロダクト",
-      "publishedAt": "2026-12-31T23:00:00.000Z",
-      "url": "https://itmedia.co.jp/business/articles/2701/01/news005.html",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "url": "https://itmedia.co.jp/business/articles/2701/02/news002.html",
       "impactScore": 54,
       "impactLabel": "中",
       "verification": "信頼できる報道",
       "relatedSources": [],
       "eventUrls": [
-        "https://itmedia.co.jp/business/articles/2701/01/news005.html"
+        "https://itmedia.co.jp/business/articles/2701/02/news002.html"
       ],
       "eventTitles": [
-        "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック"
-      ]
-    },
-    {
-      "id": "techcrunch-ai-https-techcrunch-com-p-3203975",
-      "rank": 10,
-      "title": "AI is coming up with math that even experts find strange",
-      "originalTitle": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "points": [
-        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-        "性能値や効果は発表元による評価で、独立した検証とは限りません。",
-        "同じ出来事の関連報道がある場合は、詳細画面にまとめて表示します。"
-      ],
-      "whyItMatters": "提携・投資・市場投入の動きは、生成AI市場の競争環境と導入判断に影響します。",
-      "source": "TechCrunch",
-      "sourceType": "media",
-      "category": "ビジネス",
-      "publishedAt": "2026-12-31T19:27:58.000Z",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "impactScore": 53,
-      "impactLabel": "中",
-      "verification": "信頼できる報道",
-      "relatedSources": [],
-      "eventUrls": [
-        "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
-      ],
-      "eventTitles": [
-        "AI is coming up with math that even experts find strange"
+        "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは"
       ]
     }
   ]
